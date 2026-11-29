@@ -1,15 +1,20 @@
 {
   "source": "content/feeds.json",
   "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
-  "fetchedAt": "2026-11-29T14:54:16.694Z",
+  "fetchedAt": "2026-11-29T23:37:25.169Z",
   "date": "2026-11-29",
   "feedCount": 3,
-  "itemCount": 20,
+  "itemCount": 0,
   "locale": {
     "summaryDefault": "zh",
     "translated": true
   },
-  "errors": [],
+  "errors": [
+    {
+      "id": "hacker-news",
+      "error": "fetch failed"
+    }
+  ],
   "feeds": [
     {
       "id": "hacker-news",
@@ -17,230 +22,10 @@
       "url": "https://hnrss.org/frontpage",
       "home": "https://news.ycombinator.com/",
       "group": "community",
-      "fetchedAt": "2026-11-29T14:54:00.394Z",
-      "count": 20,
-      "items": [
-        {
-          "id": "https://news.ycombinator.com/item?id=50687973",
-          "title": "Google account banned due to Gemini usage",
-          "titleZh": "谷歌帐户因 Gemini 使用而被禁止",
-          "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-          "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581\n\n Comments URL: https://news.ycombinator.com/item?id=50687973\n\n Points: 80\n\n # Comments: 40",
-          "summaryZh": "文章网址：https://twitter.com/complex_maths/status/2126864616538165581\n\n 评论网址：https://news.ycombinator.com/item?id=50687973\n\n 积分：80\n\n # 评论: 40",
-          "publishedAt": "2026-11-29T14:01:07.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50687973",
-          "author": "tarr11"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50687817",
-          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-          "titleZh": "众包人工智能代理来解决 P 等于 NP",
-          "link": "https://pequalnp.com/pnp",
-          "summary": "Article URL: https://pequalnp.com/pnp\n\n Comments URL: https://news.ycombinator.com/item?id=50687817\n\n Points: 41\n\n # Comments: 25",
-          "summaryZh": "文章网址：https://pequalnp.com/pnp\n\n 评论网址：https://news.ycombinator.com/item?id=50687817\n\n 积分：41\n\n # 评论: 25",
-          "publishedAt": "2026-11-29T13:43:04.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50687817",
-          "author": "whatisthiseven"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50687448",
-          "title": "Borland's DOS compilers, rebuilt from their own binaries",
-          "titleZh": "Borland 的 DOS 编译器，从自己的二进制文件重建",
-          "link": "https://github.com/abedegno/borland-reborn",
-          "summary": "Article URL: https://github.com/abedegno/borland-reborn\n\n Comments URL: https://news.ycombinator.com/item?id=50687448\n\n Points: 43\n\n # Comments: 5",
-          "summaryZh": "文章网址：https://github.com/abedegno/borland-reborn\n\n 评论网址：https://news.ycombinator.com/item?id=50687448\n\n 积分：43\n\n # 评论: 5",
-          "publishedAt": "2026-11-29T12:51:39.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50687448",
-          "author": "frostbyte7"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50687017",
-          "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-          "titleZh": "所以你想构建一种主流的、可正式验证的语言",
-          "link": "https://danilafe.com/blog/verifiable_language/",
-          "summary": "Article URL: https://danilafe.com/blog/verifiable_language/\n\n Comments URL: https://news.ycombinator.com/item?id=50687017\n\n Points: 20\n\n # Comments: 5",
-          "summaryZh": "文章网址：https://danilafe.com/blog/verifying_language/\n\n 评论网址：https://news.ycombinator.com/item?id=50687017\n\n 积分：20\n\n # 评论: 5",
-          "publishedAt": "2026-11-29T11:37:24.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50687017",
-          "author": "mpweiher"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50686688",
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "titleZh": "使用“自定义代理”的 Google Antigravity ACP 每个令牌消耗 4 倍配额",
-          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-          "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890\n\n Comments URL: https://news.ycombinator.com/item?id=50686688\n\n Points: 264\n\n # Comments: 120",
-          "summaryZh": "文章网址：https://github.com/google-antigravity/antigravity-cli/issues/1890\n\n 评论网址：https://news.ycombinator.com/item?id=50686688\n\n 积分：264\n\n # 评论: 120",
-          "publishedAt": "2026-11-29T10:46:31.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50686688",
-          "author": "bloopernova"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50686603",
-          "title": "Domes",
-          "titleZh": "圆顶",
-          "link": "https://www.shelterpub.com/domes",
-          "summary": "Article URL: https://www.shelterpub.com/domes\n\n Comments URL: https://news.ycombinator.com/item?id=50686603\n\n Points: 23\n\n # Comments: 7",
-          "summaryZh": "文章网址：https://www.shelterpub.com/domes\n\n 评论网址：https://news.ycombinator.com/item?id=50686603\n\n 积分：23\n\n # 评论: 7",
-          "publishedAt": "2026-11-29T10:27:46.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50686603",
-          "author": "tosh"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50686093",
-          "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-          "titleZh": "“巨大的恐惧”：尽管有原始文件记录，科学家仍被 ICE 逮捕",
-          "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-          "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail\n\n Comments URL: https://news.ycombinator.com/item?id=50686093\n\n Points: 305\n\n # Comments: 239",
-          "summaryZh": "文章网址：https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail\n\n 评论网址：https://news.ycombinator.com/item?id=50686093\n\n 积分：305\n\n # 评论：239",
-          "publishedAt": "2026-11-29T08:41:43.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50686093",
-          "author": "Alien1Being"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50686078",
-          "title": "Get a Cable Modem Go to Jail (1999)",
-          "titleZh": "买个电缆调制解调器进监狱 (1999)",
-          "link": "http://telecom.csail.mit.edu/judy-sammel.html",
-          "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html\n\n Comments URL: https://news.ycombinator.com/item?id=50686078\n\n Points: 89\n\n # Comments: 41",
-          "summaryZh": "文章网址：http://telecom.csail.mit.edu/judy-sammel.html\n\n 评论网址：https://news.ycombinator.com/item?id=50686078\n\n 积分：89\n\n # 评论: 41",
-          "publishedAt": "2026-11-29T08:37:49.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50686078",
-          "author": "romania1"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50685643",
-          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-          "titleZh": "FP64 满足您的需求，INT8 满足您的需求，FP4/6/8 满足您的所有需求",
-          "link": "https://arxiv.org/abs/2609.37693",
-          "summary": "Article URL: https://arxiv.org/abs/2609.37693\n\n Comments URL: https://news.ycombinator.com/item?id=50685643\n\n Points: 149\n\n # Comments: 46",
-          "summaryZh": "文章网址：https://arxiv.org/abs/2609.37693\n\n 评论网址：https://news.ycombinator.com/item?id=50685643\n\n 积分：149\n\n # 评论: 46",
-          "publishedAt": "2026-11-29T06:58:25.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50685643",
-          "author": "peter_d_sherman"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50685334",
-          "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-          "titleZh": "在它自己的游戏中击败浮点：Posit Arithmetic [pdf]",
-          "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-          "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf\n\n Comments URL: https://news.ycombinator.com/item?id=50685334\n\n Points: 72\n\n # Comments: 27",
-          "summaryZh": "文章网址：http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf\n\n 评论网址：https://news.ycombinator.com/item?id=50685334\n\n 积分：72\n\n # 评论: 27",
-          "publishedAt": "2026-11-29T05:43:28.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50685334",
-          "author": "xenophonf"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50685105",
-          "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-          "titleZh": "显示 HN：运行未修改的 Armbian 映像的 RK3588 QEMU 模拟器",
-          "link": "https://github.com/petabyt/clanker-rkqemu",
-          "summary": "Article URL: https://github.com/petabyt/clanker-rkqemu\n\n Comments URL: https://news.ycombinator.com/item?id=50685105\n\n Points: 47\n\n # Comments: 18",
-          "summaryZh": "文章网址：https://github.com/petabyt/clanker-rkqemu\n\n 评论网址：https://news.ycombinator.com/item?id=50685105\n\n 积分：47\n\n # 评论: 18",
-          "publishedAt": "2026-11-29T04:52:21.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50685105",
-          "author": "petabyt"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50684792",
-          "title": "Hacker Laws",
-          "titleZh": "黑客法",
-          "link": "https://github.com/dwmkerr/hacker-laws",
-          "summary": "Article URL: https://github.com/dwmkerr/hacker-laws\n\n Comments URL: https://news.ycombinator.com/item?id=50684792\n\n Points: 87\n\n # Comments: 14",
-          "summaryZh": "文章网址：https://github.com/dwmkerr/hacker-laws\n\n 评论网址：https://news.ycombinator.com/item?id=50684792\n\n 积分：87\n\n # 评论: 14",
-          "publishedAt": "2026-11-29T03:42:13.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50684792",
-          "author": "Olshansky"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50684400",
-          "title": "Attention Kmart shoppers – music played over the store PA",
-          "titleZh": "凯马特购物者请注意——商店 PA 播放音乐",
-          "link": "https://www.attentionshoppers.net/",
-          "summary": "Article URL: https://www.attentionshoppers.net/\n\n Comments URL: https://news.ycombinator.com/item?id=50684400\n\n Points: 385\n\n # Comments: 100",
-          "summaryZh": "文章网址：https://www.attentionshoppers.net/\n\n 评论网址：https://news.ycombinator.com/item?id=50684400\n\n 积分：385\n\n # 评论：100",
-          "publishedAt": "2026-11-29T02:24:23.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50684400",
-          "author": "ChrisArchitect"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50683972",
-          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-          "titleZh": "服务器机房里的大象：> 50% 的 WordPress 网站运行 PHP，Jan 已停产",
-          "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
-          "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/\n\n Comments URL: https://news.ycombinator.com/item?id=50683972\n\n Points: 189\n\n # Comments: 86",
-          "summaryZh": "文章网址：https://adamgreenough.net/blog/wordpress-php-versions/\n\n 评论网址：https://news.ycombinator.com/item?id=50683972\n\n 积分：189\n\n # 评论: 86",
-          "publishedAt": "2026-11-29T01:14:32.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50683972",
-          "author": "xadz"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50682659",
-          "title": "PocketBase has moved off GitHub",
-          "titleZh": "PocketBase 已从 GitHub 上移出",
-          "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-          "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872\n\n Comments URL: https://news.ycombinator.com/item?id=50682659\n\n Points: 367\n\n # Comments: 176",
-          "summaryZh": "文章网址：https://github.com/pocketbase/pocketbase/issues/7872\n\n 评论网址：https://news.ycombinator.com/item?id=50682659\n\n 积分：367\n\n # 评论: 176",
-          "publishedAt": "2026-11-28T22:12:15.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50682659",
-          "author": "p2detar"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50681616",
-          "title": "Show HN: I made a tiny live replica of SFO",
-          "titleZh": "Show HN：我做了一个 SFO 的小型实时复制品",
-          "link": "https://tinysfo.com/",
-          "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!\n\n Comments URL: https://news.ycombinator.com/item?id=50681616\n\n Points: 503\n\n # Comments: 154",
-          "summaryZh": "嘿大家！在过去的几周里，我一直在开发一个在浏览器中运行的 SFO 小型副本。它有现场飞机、真正的 ATC、定制制服、AirTrain、BART 和大量的复活节彩蛋！我在湾区长大，在这个机场度过了很多时间，所以感觉这是一个向这个几乎感觉像第二个家的地方致敬的好方法。我欢迎反馈，并希望您探索愉快！\n\n 评论网址：https://news.ycombinator.com/item?id=50681616\n\n 积分：503\n\n # 评论：154",
-          "publishedAt": "2026-11-28T20:19:37.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50681616",
-          "author": "eiiot"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50681509",
-          "title": "Gmail \"Send as\" ends January 2027",
-          "titleZh": "Gmail“发送方式”将于 2027 年 1 月结束",
-          "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-          "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\n\n Comments URL: https://news.ycombinator.com/item?id=50681509\n\n Points: 503\n\n # Comments: 273",
-          "summaryZh": "文章网址：https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\n\n 评论网址：https://news.ycombinator.com/item?id=50681509\n\n 积分：503\n\n # 评论：273",
-          "publishedAt": "2026-11-28T20:07:37.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50681509",
-          "author": "tombakerbuilds"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50679708",
-          "title": "Computer Disease (2020)",
-          "titleZh": "电脑病 (2020)",
-          "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-          "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\n\n Comments URL: https://news.ycombinator.com/item?id=50679708\n\n Points: 252\n\n # Comments: 101",
-          "summaryZh": "文章网址：https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\n\n 评论网址：https://news.ycombinator.com/item?id=50679708\n\n 积分：252\n\n # 评论: 101",
-          "publishedAt": "2026-11-28T17:12:25.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50679708",
-          "author": "jvanderbot"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50678901",
-          "title": "Silently degrading the model's capabilities is sabotage",
-          "titleZh": "默默地降低模型的能力是破坏行为",
-          "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-          "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063\n\n Comments URL: https://news.ycombinator.com/item?id=50678901\n\n Points: 928\n\n # Comments: 366",
-          "summaryZh": "文章网址：https://twitter.com/TimSweeneyEpic/status/2126682647862862063\n\n 评论网址：https://news.ycombinator.com/item?id=50678901\n\n 积分：928\n\n # 评论: 366",
-          "publishedAt": "2026-11-28T15:55:54.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50678901",
-          "author": "tosh"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50678242",
-          "title": "An exhaustive review of design tool hover areas",
-          "titleZh": "对设计工具悬停区域的详尽审查",
-          "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-          "summary": "Article URL: https://tldraw.dev/blog/a-review-of-design-tool-hover-areas\n\n Comments URL: https://news.ycombinator.com/item?id=50678242\n\n Points: 21\n\n # Comments: 2",
-          "summaryZh": "文章网址：https://tldraw.dev/blog/a-review-of-design-tool-hover-areas\n\n 评论网址：https://news.ycombinator.com/item?id=50678242\n\n 积分：21\n\n # 评论: 2",
-          "publishedAt": "2026-11-28T14:49:00.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50678242",
-          "author": "bpierre"
-        }
-      ]
+      "fetchedAt": "2026-11-29T23:37:24.258Z",
+      "count": 0,
+      "items": [],
+      "error": "fetch failed"
     },
     {
       "id": "arxiv-cs-ai",
@@ -248,7 +33,7 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "home": "https://arxiv.org/list/cs.AI/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-11-29T14:54:00.889Z",
+      "fetchedAt": "2026-11-29T23:37:24.764Z",
       "count": 0,
       "items": []
     },
@@ -258,7 +43,7 @@
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "home": "https://arxiv.org/list/cs.LG/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-11-29T14:54:01.298Z",
+      "fetchedAt": "2026-11-29T23:37:25.169Z",
       "count": 0,
       "items": []
     }
