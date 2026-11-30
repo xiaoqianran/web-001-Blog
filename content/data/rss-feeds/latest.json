@@ -1,20 +1,15 @@
 {
   "source": "content/feeds.json",
   "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
-  "fetchedAt": "2026-11-29T23:37:25.169Z",
-  "date": "2026-11-29",
+  "fetchedAt": "2026-11-30T05:44:40.266Z",
+  "date": "2026-11-30",
   "feedCount": 3,
-  "itemCount": 0,
+  "itemCount": 20,
   "locale": {
     "summaryDefault": "zh",
     "translated": true
   },
-  "errors": [
-    {
-      "id": "hacker-news",
-      "error": "fetch failed"
-    }
-  ],
+  "errors": [],
   "feeds": [
     {
       "id": "hacker-news",
@@ -22,10 +17,230 @@
       "url": "https://hnrss.org/frontpage",
       "home": "https://news.ycombinator.com/",
       "group": "community",
-      "fetchedAt": "2026-11-29T23:37:24.258Z",
-      "count": 0,
-      "items": [],
-      "error": "fetch failed"
+      "fetchedAt": "2026-11-30T05:44:26.796Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=50695689",
+          "title": "Emulator for Symbolics XL-1200 Lisp machine",
+          "titleZh": "Symbolics XL-1200 Lisp 机器的模拟器",
+          "link": "https://unya.github.io/xl1200-emu/",
+          "summary": "Article URL: https://unya.github.io/xl1200-emu/\n\n Comments URL: https://news.ycombinator.com/item?id=50695689\n\n Points: 4\n\n # Comments: 1",
+          "summaryZh": "文章网址：https://unya.github.io/xl1200-emu/\n\n 评论网址：https://news.ycombinator.com/item?id=50695689\n\n 积分：4\n\n # 评论: 1",
+          "publishedAt": "2026-11-30T04:17:15.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50695689",
+          "author": "p_l"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50695539",
+          "title": "Sudoku's Hidden Rule",
+          "titleZh": "数独的隐藏规则",
+          "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+          "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/\n\n Comments URL: https://news.ycombinator.com/item?id=50695539\n\n Points: 59\n\n # Comments: 24",
+          "summaryZh": "文章网址：https://cyrusjavan.com/posts/solving-with-uniqueness/\n\n 评论网址：https://news.ycombinator.com/item?id=50695539\n\n 积分：59\n\n # 评论: 24",
+          "publishedAt": "2026-11-30T03:49:48.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50695539",
+          "author": "multifasciatus"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50694650",
+          "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+          "titleZh": "查理·芒格哈佛毕业典礼演讲的教训",
+          "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+          "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech\n\n Comments URL: https://news.ycombinator.com/item?id=50694650\n\n Points: 43\n\n # Comments: 5",
+          "summaryZh": "文章网址：https://www.umr.io/blog/charlie-munger-harvard-speech\n\n 评论网址：https://news.ycombinator.com/item?id=50694650\n\n 积分：43\n\n # 评论: 5",
+          "publishedAt": "2026-11-30T01:40:11.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50694650",
+          "author": "umerf"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50694426",
+          "title": "Looped Models are Fast Multi-Token Predictors",
+          "titleZh": "循环模型是快速的多标记预测器",
+          "link": "https://arxiv.org/abs/2611.33896",
+          "summary": "Article URL: https://arxiv.org/abs/2611.33896\n\n Comments URL: https://news.ycombinator.com/item?id=50694426\n\n Points: 76\n\n # Comments: 12",
+          "summaryZh": "文章网址：https://arxiv.org/abs/2611.33896\n\n 评论网址：https://news.ycombinator.com/item?id=50694426\n\n 积分：76\n\n # 评论: 12",
+          "publishedAt": "2026-11-30T01:08:47.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50694426",
+          "author": "ComputedCamp995"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50694304",
+          "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+          "titleZh": "据报道 Nvidia 第四季度游戏 GPU 供应量再削减 20-30%",
+          "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+          "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\n\n Comments URL: https://news.ycombinator.com/item?id=50694304\n\n Points: 118\n\n # Comments: 58",
+          "summaryZh": "文章网址：https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\n\n 评论网址：https://news.ycombinator.com/item?id=50694304\n\n 积分：118\n\n # 评论: 58",
+          "publishedAt": "2026-11-30T00:53:27.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50694304",
+          "author": "extasetoi12"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50693701",
+          "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+          "titleZh": "Ozempic 间接提高生育能力，导致意外怀孕",
+          "link": "https://health.clevelandclinic.org/ozempic-babies",
+          "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies\n\n Comments URL: https://news.ycombinator.com/item?id=50693701\n\n Points: 74\n\n # Comments: 23",
+          "summaryZh": "文章网址：https://health.clevelandclinic.org/ozempic-babies\n\n 评论网址：https://news.ycombinator.com/item?id=50693701\n\n 积分：74\n\n # 评论: 23",
+          "publishedAt": "2026-11-29T23:42:42.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50693701",
+          "author": "illidan1000"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50693649",
+          "title": "Claude and I found a dwarf planet candidate",
+          "titleZh": "克劳德和我找到了一颗矮行星候选者",
+          "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "summary": "https://www.scientificamerican.com/article/amateur-astronome...\n\n Comments URL: https://news.ycombinator.com/item?id=50693649\n\n Points: 240\n\n # Comments: 106",
+          "summaryZh": "https://www.scientificamerican.com/article/amateur-astronome...\n\n 评论网址：https://news.ycombinator.com/item?id=50693649\n\n 积分：240\n\n # 评论: 106",
+          "publishedAt": "2026-11-29T23:39:37.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50693649",
+          "author": "nhatcher"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50693631",
+          "title": "Porting Old Llamasoft Games to iOS",
+          "titleZh": "将旧的 Llamasoft 游戏移植到 iOS",
+          "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+          "summary": "Article URL: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/\n\n Comments URL: https://news.ycombinator.com/item?id=50693631\n\n Points: 26\n\n # Comments: 7",
+          "summaryZh": "文章网址：https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/\n\n 评论网址：https://news.ycombinator.com/item?id=50693631\n\n 积分：26\n\n # 评论: 7",
+          "publishedAt": "2026-11-29T23:37:49.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50693631",
+          "author": "ingve"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50693623",
+          "title": "Cyanobacterium can adapt to simulated Martian conditions",
+          "titleZh": "蓝藻可以适应模拟的火星条件",
+          "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+          "summary": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/\n\n Comments URL: https://news.ycombinator.com/item?id=50693623\n\n Points: 69\n\n # Comments: 19",
+          "summaryZh": "文章网址：https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/\n\n 评论网址：https://news.ycombinator.com/item?id=50693623\n\n 积分：69\n\n # 评论: 19",
+          "publishedAt": "2026-11-29T23:36:54.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50693623",
+          "author": "hackthemack"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50693617",
+          "title": "Self-hosted software development factory",
+          "titleZh": "自托管软件开发工厂",
+          "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+          "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/\n\n Comments URL: https://news.ycombinator.com/item?id=50693617\n\n Points: 92\n\n # Comments: 41",
+          "summaryZh": "文章网址：https://kudmitry.com/articles/self-hosted-software-development-factory/\n\n 评论网址：https://news.ycombinator.com/item?id=50693617\n\n 积分：92\n\n # 评论: 41",
+          "publishedAt": "2026-11-29T23:36:19.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50693617",
+          "author": "ingve"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50693569",
+          "title": "Post-quantum encryption adoption",
+          "titleZh": "后量子加密的采用",
+          "link": "https://radar.cloudflare.com/post-quantum",
+          "summary": "Article URL: https://radar.cloudflare.com/post-quantum\n\n Comments URL: https://news.ycombinator.com/item?id=50693569\n\n Points: 178\n\n # Comments: 76",
+          "summaryZh": "文章网址：https://radar.cloudflare.com/post-quantum\n\n 评论网址：https://news.ycombinator.com/item?id=50693569\n\n 积分：178\n\n # 评论: 76",
+          "publishedAt": "2026-11-29T23:31:48.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50693569",
+          "author": "mfiguiere"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50693315",
+          "title": "Banned from Google?",
+          "titleZh": "被谷歌禁止？",
+          "link": "https://bannedfromgoogle.com/",
+          "summary": "Article URL: https://bannedfromgoogle.com/\n\n Comments URL: https://news.ycombinator.com/item?id=50693315\n\n Points: 413\n\n # Comments: 189",
+          "summaryZh": "文章网址：https://bannedfromgoogle.com/\n\n 评论网址：https://news.ycombinator.com/item?id=50693315\n\n 积分：413\n\n # 评论：189",
+          "publishedAt": "2026-11-29T23:02:27.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50693315",
+          "author": "ondas"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50692592",
+          "title": "The End of Robot Learning and the Last Research Agenda",
+          "titleZh": "机器人学习的终结和最后的研究议程",
+          "link": "https://vedder.io/misc/end_of_robot_learning.html",
+          "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html\n\n Comments URL: https://news.ycombinator.com/item?id=50692592\n\n Points: 61\n\n # Comments: 31",
+          "summaryZh": "文章网址：https://vedder.io/misc/end_of_robot_learning.html\n\n 评论网址：https://news.ycombinator.com/item?id=50692592\n\n 积分：61\n\n # 评论: 31",
+          "publishedAt": "2026-11-29T21:48:10.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50692592",
+          "author": "gmays"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50691466",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "titleZh": "Anthropic在理论密码分析领域取得重大突破",
+          "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864\n\n Comments URL: https://news.ycombinator.com/item?id=50691466\n\n Points: 354\n\n # Comments: 298",
+          "summaryZh": "文章网址：https://twitter.com/AndrewCurran_/status/2127127873802911864\n\n 评论网址：https://news.ycombinator.com/item?id=50691466\n\n 积分：354\n\n # 评论：298",
+          "publishedAt": "2026-11-29T19:54:02.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50691466",
+          "author": "bifftastic"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50690685",
+          "title": "Why I can't sell you a €1 email inbox",
+          "titleZh": "为什么我不能卖给你 1 欧元的电子邮件收件箱",
+          "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+          "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\n\n Comments URL: https://news.ycombinator.com/item?id=50690685\n\n Points: 735\n\n # Comments: 331",
+          "summaryZh": "文章网址：https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\n\n 评论网址：https://news.ycombinator.com/item?id=50690685\n\n 积分：735\n\n # 评论: 331",
+          "publishedAt": "2026-11-29T18:35:02.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50690685",
+          "author": "amaccuish"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50690625",
+          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+          "titleZh": "四起联邦案件追踪价值 9.74 亿美元的 Nvidia 芯片和服务器流向中国",
+          "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china\n\n Comments URL: https://news.ycombinator.com/item?id=50690625\n\n Points: 276\n\n # Comments: 117",
+          "summaryZh": "文章网址：https://ailately.com/articles/chip-smuggling-route-to-china\n\n 评论网址：https://news.ycombinator.com/item?id=50690625\n\n 积分：276\n\n # 评论: 117",
+          "publishedAt": "2026-11-29T18:28:11.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50690625",
+          "author": "ryanedennis"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50690404",
+          "title": "Underrated reasons to be thankful VI",
+          "titleZh": "被低估的感恩理由 VI",
+          "link": "https://dynomight.net/thanks-6/",
+          "summary": "Article URL: https://dynomight.net/thanks-6/\n\n Comments URL: https://news.ycombinator.com/item?id=50690404\n\n Points: 164\n\n # Comments: 51",
+          "summaryZh": "文章网址：https://dynomight.net/thanks-6/\n\n 评论网址：https://news.ycombinator.com/item?id=50690404\n\n 积分：164\n\n # 评论: 51",
+          "publishedAt": "2026-11-29T18:03:47.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50690404",
+          "author": "Curiositry"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50690267",
+          "title": "Microplastics in household dust",
+          "titleZh": "家庭灰尘中的微塑料",
+          "link": "https://idw-online.de/en/news881452",
+          "summary": "Article URL: https://idw-online.de/en/news881452\n\n Comments URL: https://news.ycombinator.com/item?id=50690267\n\n Points: 170\n\n # Comments: 175",
+          "summaryZh": "文章网址：https://idw-online.de/en/news881452\n\n 评论网址：https://news.ycombinator.com/item?id=50690267\n\n 积分：170\n\n # 评论: 175",
+          "publishedAt": "2026-11-29T17:48:42.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50690267",
+          "author": "randycupertino"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50690043",
+          "title": "Nearly 2B credentials exposed in a publicly accessible database",
+          "titleZh": "近 2B 凭证暴露在可公开访问的数据库中",
+          "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+          "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed\n\n Comments URL: https://news.ycombinator.com/item?id=50690043\n\n Points: 221\n\n # Comments: 105",
+          "summaryZh": "文章网址：https://www.expressvpn.com/research/2billion-credentials-expose\n\n 评论网址：https://news.ycombinator.com/item?id=50690043\n\n 积分：221\n\n # 评论: 105",
+          "publishedAt": "2026-11-29T17:26:09.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50690043",
+          "author": "basilgohar"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50689903",
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "titleZh": "TrojanMaxxing：具有权重空间编程的一次性 VLM 后门",
+          "link": "https://arxiv.org/abs/2611.27425",
+          "summary": "Article URL: https://arxiv.org/abs/2611.27425\n\n Comments URL: https://news.ycombinator.com/item?id=50689903\n\n Points: 212\n\n # Comments: 70",
+          "summaryZh": "文章网址：https://arxiv.org/abs/2611.27425\n\n 评论网址：https://news.ycombinator.com/item?id=50689903\n\n 积分：212\n\n # 评论: 70",
+          "publishedAt": "2026-11-29T17:12:02.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50689903",
+          "author": "hvp1621"
+        }
+      ]
     },
     {
       "id": "arxiv-cs-ai",
@@ -33,7 +248,7 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "home": "https://arxiv.org/list/cs.AI/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-11-29T23:37:24.764Z",
+      "fetchedAt": "2026-11-30T05:44:27.275Z",
       "count": 0,
       "items": []
     },
@@ -43,7 +258,7 @@
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "home": "https://arxiv.org/list/cs.LG/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-11-29T23:37:25.169Z",
+      "fetchedAt": "2026-11-30T05:44:27.684Z",
       "count": 0,
       "items": []
     }
