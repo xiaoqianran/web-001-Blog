@@ -1,0 +1,418 @@
+{
+  "source": "huggingface.co/api/daily_papers",
+  "attribution": "Data from Hugging Face Daily Papers (community curation). All rights belong to the original authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-11-30T20:50:25.649Z",
+  "date": "2026-11-30",
+  "sort": "trending",
+  "count": 15,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "papers": [
+    {
+      "id": "2604.05018",
+      "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+      "summary": "Synthesizing unstructured research materials into manuscripts is an essential yet under-explored challenge in AI-driven scientific discovery. Existing autonomous writers are rigidly coupled to specific experimental pipelines, and produce superficial literature reviews. We introduce PaperOrchestra, a multi-agent framework for automated AI research paper writing. It flexibly transforms unconstrained pre-writing materials into submission-ready LaTeX manuscripts, including comprehensive literature synthesis and generated visuals, such as plots and conceptual diagrams. To evaluate performance, we present PaperWritingBench, the first standardized benchmark of reverse-engineered raw materials from 200 top-tier AI conference papers, alongside a comprehensive suite of automated evaluators. In side-by-side human evaluations, PaperOrchestra significantly outperforms autonomous baselines, achieving an absolute win rate margin of 50%-68% in literature review quality, and 14%-38% in overall manuscript quality.",
+      "summaryZh": "将非结构化研究材料合成手稿是人工智能驱动的科学发现中一个重要但尚未充分探索的挑战。现有的自主作家与特定的实验流程严格耦合，并产生肤浅的文献评论。我们介绍 PaperOrchestra，一个用于自动化 AI 研究论文写作的多代理框架。它灵活地将不受约束的预写作材料转换为可供提交的 LaTeX 手稿，包括全面的文献综合和生成的视觉效果，例如图表和概念图。为了评估性能，我们推出了 PaperWritingBench，这是第一个对 200 篇顶级 AI 会议论文进行逆向工程原材料的标准化基准，以及一整套自动化评估器。在并行人类评估中，PaperOrchestra 显着优于自主基线，在文献综述质量方面实现了 50%-68% 的绝对胜率，在总体稿件质量方面实现了 14%-38% 的绝对胜率。",
+      "titleZh": "PaperOrchestra：用于自动化人工智能研究论文写作的多代理框架",
+      "authors": [
+        "Yiwen Song",
+        "Yale Song",
+        "Tomas Pfister",
+        "Jinsung Yoon"
+      ],
+      "publishedAt": "2026-04-06T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-04-05T20:00:00.000Z",
+      "submitter": null,
+      "upvotes": 24,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2604.05018",
+        "arxiv": "https://arxiv.org/abs/2604.05018",
+        "pdf": "https://arxiv.org/pdf/2604.05018"
+      }
+    },
+    {
+      "id": "2610.14224",
+      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+      "summary": "LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, open-world tasks are typically unseen during the harness design phase and novel at test time, leaving no ground-truth verifiers to reliably guide online harness edits. Second, the RSI process remains highly task-specific and fails to generalize to novel scenarios. We introduce Harness^2, a plug-and-play, recursive agent harnessing framework that addresses these challenges through two connected levels of recursion. Task-level recursion refines the current task's harness using a contrastive Propose-Probe-Compose step that reliably guides edits without ground-truth verifiers, and can be scaled further via parallel or sequential recursion. Harnessing-level recursion then extracts experience from these edits to update a continual improvement harness, enabling the agent to better adapt to future tasks. Across three professional benchmarks and four model-harness configurations, a single step consistently improves GLM-5 and Gemini 3.5 Flash over their base harnesses, yielding gains of up to 11.5 points on WorkBuddy-Bench, 4.5 points on JobBench, and 11.8 percentage points on LAB, with further gains as the task-level recursion budget increases.",
+      "summaryZh": "LLM 代理的能力不仅取决于其底层模型，还取决于其执行工具。递归自我改进（RSI）提供了一种有前途的方法来自动改进这些工具。然而，在开放世界环境中部署 RSI 仍然面临两个关键挑战。首先，开放世界任务通常在线束设计阶段是看不见的，并且在测试时是新颖的，因此没有真实的验证者来可靠地指导在线线束编辑。其次，RSI 过程仍然高度特定于任务，无法推广到新场景。我们引入了 Harness^2，这是一个即插即用的递归代理利用框架，它通过两个连接的递归级别来解决这些挑战。任务级递归使用对比性的 Propose-Probe-Compose 步骤来细化当前任务的控制，该步骤可以在没有真实验证器的情况下可靠地指导编辑，并且可以通过并行或顺序递归进一步扩展。然后，利用级递归从这些编辑中提取经验，以更新持续改进的利用，使代理能够更好地适应未来的任务。在三个专业基准测试和四种模型线束配置中，一步即可持续改进 GLM-5 和 Gemini 3.5 Flash 的基本线束，在 WorkBuddy-Bench 上获得高达 11.5 个百分点的收益，在 JobBench 上获得 4.5 个百分点，在 LAB 上获得 11.8 个百分点，并且随着任务级递归预算的增加，收益还会进一步增加。",
+      "titleZh": "Harness^2：开放世界的递归代理利用",
+      "authors": [
+        "Ruiyao Xu",
+        "Yanfei Chen",
+        "Zhongying CuiZhu",
+        "Bhavana Dalvi Mishra",
+        "Yifei Ming",
+        "Han Yu",
+        "Rujun Han",
+        "Chen-Yu Lee",
+        "Tomas Pfister"
+      ],
+      "publishedAt": "2026-10-09T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-10-14T00:00:00.000Z",
+      "submitter": "ruiyaox",
+      "upvotes": 75,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2610.14224",
+        "arxiv": "https://arxiv.org/abs/2610.14224",
+        "pdf": "https://arxiv.org/pdf/2610.14224"
+      }
+    },
+    {
+      "id": "2611.32172",
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, easily lost in transcoding and team hand-offs. A colorist then has to try candidate curves one by one against a waveform scope, and a wrong choice shifts the tones and colors of the whole clip. Recovering the curve from the image alone is challenging, because vendor curves cluster tightly in code value and are coupled with unknown exposure. CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct option to expose guessing from priors. Because every candidate curve is strictly defined by a published vendor formula, we derive four controls from one implementation of these formulas: graded negatives, synthetic frames of identical scenes, in-context specification digests, and a training-free formula baseline, which together decouple semantic priors from photometric measurement. Across 11 models, real-footage accuracy barely exceeds always guessing the most frequent curve; when the correct option is removed, models almost never abstain, revealing heavy reliance on scene and brand priors. Supplying the vendor specification sharply improves recognition on calibrated charts but hardly helps on natural images without a photometric reference, exposing a gap between reading a specification and measuring pixels.",
+      "summaryZh": "MediaStormBench 是现实世界电影和电视制作的多模式基准，每个子集都取自 MediaStorm 的日常工作。我们发布了它的第一个子集 MediaStormBench-CameraLog (CameraLogBench)，用于素材摄取和初始颜色分级中的常见基础任务：识别没有元数据的剪辑的 Log 曲线。摄像机通过使用供应商定义的对数曲线将各种场景光压缩为代码值来记录日志镜头，并且只有在已知该曲线后才能正确恢复颜色。然而，该曲线仅记录在文件元数据中，很容易在转码和团队交接中丢失。然后，调色师必须在波形范围内逐条尝试候选曲线，错误的选择会改变整个剪辑的色调和颜色。仅从图像中恢复曲线具有挑战性，因为供应商曲线在代码值中紧密聚集，并且与未知的暴露相结合。 CameraLogBench 基于专业拍摄的镜头构建，并测试多模态模型是否可以识别曲线，并使用探针删除正确的选项以暴露先验的猜测。由于每条候选曲线都是由已发布的供应商公式严格定义的，因此我们从这些公式的一个实现中得出四种控制：分级负片、相同场景的合成帧、上下文规范摘要和免训练公式基线，它们一起将语义先验与光度测量解耦。在 11 个模型中，真实镜头的准确度勉强超过了总是猜测最频繁的曲线；当正确的选项被删除时，模特几乎从不放弃，这表明他们对场景和品牌先验的严重依赖。提供供应商规格极大地提高了对校准图表的识别，但对没有光度参考的自然图像几乎没有帮助，暴露了读取规格和测量像素之间的差距。",
+      "titleZh": "MediaStormBench-CameraLog：多模态模型能否识别相机的对数曲线？",
+      "authors": [
+        "Ming Ma",
+        "Wenhao Hu",
+        "Qichao Wang",
+        "Yuhao Wang",
+        "Junpeng Zhao",
+        "Qiyi Wang",
+        "Fangrui Zhang",
+        "Zhiqian Lai",
+        "Shanxin Guan",
+        "Haoyi Pei",
+        "Hongan Chen",
+        "Rui Gong"
+      ],
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-11-30T00:00:00.000Z",
+      "submitter": "MBJinX",
+      "upvotes": 50,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2611.32172",
+        "arxiv": "https://arxiv.org/abs/2611.32172",
+        "pdf": "https://arxiv.org/pdf/2611.32172"
+      }
+    },
+    {
+      "id": "2412.20138",
+      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "summary": "Significant progress has been made in automated problem-solving using\nsocieties of agents powered by large language models (LLMs). In finance,\nefforts have largely focused on single-agent systems handling specific tasks or\nmulti-agent frameworks independently gathering data. However, the multi-agent\nsystems' potential to replicate real-world trading firms' collaborative\ndynamics remains underexplored. TradingAgents proposes a novel stock trading\nframework inspired by trading firms, featuring LLM-powered agents in\nspecialized roles such as fundamental analysts, sentiment analysts, technical\nanalysts, and traders with varied risk profiles. The framework includes Bull\nand Bear researcher agents assessing market conditions, a risk management team\nmonitoring exposure, and traders synthesizing insights from debates and\nhistorical data to make informed decisions. By simulating a dynamic,\ncollaborative trading environment, this framework aims to improve trading\nperformance. Detailed architecture and extensive experiments reveal its\nsuperiority over baseline models, with notable improvements in cumulative\nreturns, Sharpe ratio, and maximum drawdown, highlighting the potential of\nmulti-agent LLM frameworks in financial trading. TradingAgents is available at\nhttps://github.com/TauricResearch/TradingAgents.",
+      "summaryZh": "使用自动化解决问题取得了重大进展\n由大型语言模型 (LLM) 提供支持的代理协会。在金融领域，\n工作主要集中在处理特定任务的单代理系统或\n多代理框架独立收集数据。然而，多代理\n系统复制现实世界贸易公司协作的潜力\n动力学仍有待探索。 TradingAgents 提出了一种新颖的股票交易方式\n受贸易公司启发的框架，以法学硕士支持的代理为特色\n专业角色，例如基本面分析师、情绪分析师、技术分析师\n具有不同风险状况的分析师和交易员。该框架包括 Bull\n贝尔斯登研究人员评估市场状况，风险管理团队\n监控风险敞口，交易者从辩论中综合见解\n历史数据以做出明智的决策。通过模拟动态，\n协作交易环境，该框架旨在改善交易\n性能。详细的架构和广泛的实验揭示了它的\n优于基线模型，累积显着改进\n回报率、夏普比率和最大回撤，凸显了\n金融交易中的多代理法学硕士框架。交易代理可在\nhttps://github.com/TauricResearch/TradingAgents。",
+      "titleZh": "TradingAgents：多代理LLM金融交易框架",
+      "authors": [
+        "Yijia Xiao",
+        "Edward Sun",
+        "Di Luo",
+        "Wei Wang"
+      ],
+      "publishedAt": "2024-12-28T12:54:06.000Z",
+      "submittedOnDailyAt": "2024-12-28T07:54:06.000Z",
+      "submitter": null,
+      "upvotes": 171,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2412.20138",
+        "arxiv": "https://arxiv.org/abs/2412.20138",
+        "pdf": "https://arxiv.org/pdf/2412.20138"
+      }
+    },
+    {
+      "id": "2309.06180",
+      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
+      "summary": "High throughput serving of large language models (LLMs) requires batching\nsufficiently many requests at a time. However, existing systems struggle\nbecause the key-value cache (KV cache) memory for each request is huge and\ngrows and shrinks dynamically. When managed inefficiently, this memory can be\nsignificantly wasted by fragmentation and redundant duplication, limiting the\nbatch size. To address this problem, we propose PagedAttention, an attention\nalgorithm inspired by the classical virtual memory and paging techniques in\noperating systems. On top of it, we build vLLM, an LLM serving system that\nachieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV\ncache within and across requests to further reduce memory usage. Our\nevaluations show that vLLM improves the throughput of popular LLMs by\n2-4times with the same level of latency compared to the state-of-the-art\nsystems, such as FasterTransformer and Orca. The improvement is more pronounced\nwith longer sequences, larger models, and more complex decoding algorithms.\nvLLM's source code is publicly available at\nhttps://github.com/vllm-project/vllm",
+      "summaryZh": "大型语言模型 (LLM) 的高吞吐量服务需要批处理\n一次有足够多的请求。然而，现有系统却举步维艰\n因为每个请求的键值缓存（KV缓存）内存巨大并且\n动态增长和收缩。当管理效率低下时，该内存可能会被\n碎片和冗余重复造成了极大的浪费，限制了\n批量大小。为了解决这个问题，我们提出PagedAttention，一个注意力机制\n算法的灵感来自经典的虚拟内存和分页技术\n操作系统。在此基础上，我们构建了 vLLM，一个 LLM 服务系统，\n实现 (1) KV 缓存内存近乎零浪费和 (2) KV 灵活共享\n在请求内和请求之间进行缓存，以进一步减少内存使用。我们的\n评估表明，vLLM 通过以下方式提高了流行 LLM 的吞吐量：\n与最先进的技术相比，相同延迟水平下的 2-4 倍\n系统，例如 FasterTransformer 和 Orca。改善效果更加明显\n具有更长的序列、更大的模型和更复杂的解码算法。\nvLLM 的源代码可在以下位置公开获取：\nhttps://github.com/vllm-project/vllm",
+      "titleZh": "大型语言模型的高效内存管理\n  分页注意力",
+      "authors": [
+        "Woosuk Kwon",
+        "Zhuohan Li",
+        "Siyuan Zhuang",
+        "Ying Sheng",
+        "Lianmin Zheng",
+        "Cody Hao Yu",
+        "Joseph E. Gonzalez",
+        "Hao Zhang",
+        "Ion Stoica"
+      ],
+      "publishedAt": "2023-09-12T12:50:04.000Z",
+      "submittedOnDailyAt": "2023-09-13T00:00:00.000Z",
+      "submitter": "akhaliq",
+      "upvotes": 78,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2309.06180",
+        "arxiv": "https://arxiv.org/abs/2309.06180",
+        "pdf": "https://arxiv.org/pdf/2309.06180"
+      }
+    },
+    {
+      "id": "2603.16790",
+      "title": "InCoder-32B: Code Foundation Model for Industrial Scenarios",
+      "summary": "Recent code large language models have achieved remarkable progress on general programming tasks. Nevertheless, their performance degrades significantly in industrial scenarios that require reasoning about hardware semantics, specialized language constructs, and strict resource constraints. To address these challenges, we introduce InCoder-32B (Industrial-Coder-32B), the first 32B-parameter code foundation model unifying code intelligence across chip design, GPU kernel optimization, embedded systems, compiler optimization, and 3D modeling. By adopting an efficient architecture, we train InCoder-32B from scratch with general code pre-training, curated industrial code annealing, mid-training that progressively extends context from 8K to 128K tokens with synthetic industrial reasoning data, and post-training with execution-grounded verification. We conduct extensive evaluation on 14 mainstream general code benchmarks and 9 industrial benchmarks spanning 4 specialized domains. Results show InCoder-32B achieves highly competitive performance on general tasks while establishing strong open-source baselines across industrial domains.",
+      "summaryZh": "最近的代码大语言模型在通用编程任务上取得了显着的进展。然而，在需要推理硬件语义、专门语言结构和严格资源限制的工业场景中，它们的性能会显着下降。为了应对这些挑战，我们推出了 InCoder-32B (Induscial-Coder-32B)，这是第一个 32B 参数代码基础模型，统一了跨芯片设计、GPU 内核优化、嵌入式系统、编译器优化和 3D 建模的代码智能。通过采用高效的架构，我们从头开始训练 InCoder-32B，包括通用代码预训练、策划的工业代码退火、使用合成工业推理数据将上下文从 8K 逐步扩展到 128K 令牌的训练中期，以及基于执行验证的训练后。我们对 14 个主流通用代码基准测试和跨越 4 个专业领域的 9 个工业基准测试进行了广泛的评估。结果表明，InCoder-32B 在一般任务上实现了极具竞争力的性能，同时在整个工业领域建立了强大的开源基线。",
+      "titleZh": "InCoder-32B：工业场景代码基础模型",
+      "authors": [
+        "Jian Yang",
+        "Wei Zhang",
+        "Jiajun Wu",
+        "Junhang Cheng",
+        "Shawn Guo",
+        "Haowen Wang",
+        "Weicheng Gu",
+        "Yaxin Du",
+        "Joseph Li",
+        "Fanglin Xu",
+        "Yizhi Li",
+        "Lin Jing"
+      ],
+      "publishedAt": "2026-03-17T17:01:35.000Z",
+      "submittedOnDailyAt": "2026-03-18T00:00:00.000Z",
+      "submitter": "csjiaya",
+      "upvotes": 172,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2603.16790",
+        "arxiv": "https://arxiv.org/abs/2603.16790",
+        "pdf": "https://arxiv.org/pdf/2603.16790"
+      }
+    },
+    {
+      "id": "2606.23050",
+      "title": "Unlimited OCR Works",
+      "summary": "Recently, end-to-end OCR models, exemplified by DeepSeek OCR, have once again thrust OCR into the spotlight. A widely held view is that employing a large language model (LLM) as the decoder allows the model to leverage the prior distribution of language, leading to improved OCR performance. However, the downside is equally evident: as the output sequence lengthens, the accumulated KV cache drives up memory consumption and progressively slows down generation. This stands in stark contrast to humans, who exhibit no such decline in efficiency during long-horizon copying tasks. In this technical report, we propose Unlimited OCR, a model designed to emulate human parsing working memory. Taking DeepSeek OCR as the baseline, we replace all attention layers in the decoder with our proposed Reference Sliding Window Attention (R-SWA), which reduces attention computation costs while maintaining a constant KV cache throughout the entire decoding process. By combining the high compression rate of DeepSeek OCR's encoder with our constant KV cache design, Unlimited OCR can transcribe dozens of pages of documents in a single forward pass under a standard maximum length of 32K. More importantly, R-SWA is a general-purpose parsing attention mechanism - beyond OCR, it is equally applicable to tasks such as ASR, translation, etc. Codes and model weights are publicly available at http://github.com/baidu/Unlimited-OCR.",
+      "summaryZh": "最近，以DeepSeek OCR为代表的端到端OCR模型再次将OCR推向了人们的视线。一种广泛持有的观点是，采用大型语言模型 (LLM) 作为解码器允许模型利用语言的先验分布，从而提高 OCR 性能。然而，缺点也同样明显：随着输出序列的延长，累积的 KV 缓存会增加内存消耗并逐渐减慢生成速度。这与人类形成鲜明对比，人类在执行长视距复制任务时并没有表现出效率下降的情况。在这份技术报告中，我们提出了 Unlimited OCR，一种旨在模拟人类解析工作记忆的模型。以 DeepSeek OCR 为基准，我们用我们提出的参考滑动窗口注意力（R-SWA）替换解码器中的所有注意力层，这降低了注意力计算成本，同时在整个解码过程中保持恒定的 KV 缓存。通过将 DeepSeek OCR 编码器的高压缩率与我们的恒定 KV 缓存设计相结合，Unlimited OCR 可以在标准最大长度 32K 的情况下在单次前向传递中转录数十页文档。更重要的是，R-SWA 是一种通用的解析注意力机制——除了 OCR 之外，它同样适用于 ASR、翻译等任务。代码和模型权重可在 http://github.com/baidu/Unlimited-OCR 上公开。",
+      "titleZh": "无限 OCR 作品",
+      "authors": [
+        "Youyang Yin",
+        "Huanhuan Liu",
+        "YY",
+        "Qunyi Xie",
+        "Chaorun Liu",
+        "Shiqi Yang",
+        "Shaohua Wang",
+        "Zhanlong Liu",
+        "Hao Zou",
+        "Jinyue Chen",
+        "Shu Wei",
+        "Jingjing Wu"
+      ],
+      "publishedAt": "2026-06-22T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-06-23T00:00:00.000Z",
+      "submitter": "taesiri",
+      "upvotes": 113,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2606.23050",
+        "arxiv": "https://arxiv.org/abs/2606.23050",
+        "pdf": "https://arxiv.org/pdf/2606.23050"
+      }
+    },
+    {
+      "id": "2407.16741",
+      "title": "OpenDevin: An Open Platform for AI Software Developers as Generalist\n  Agents",
+      "summary": "Software is one of the most powerful tools that we humans have at our\ndisposal; it allows a skilled programmer to interact with the world in complex\nand profound ways. At the same time, thanks to improvements in large language\nmodels (LLMs), there has also been a rapid development in AI agents that\ninteract with and affect change in their surrounding environments. In this\npaper, we introduce OpenDevin, a platform for the development of powerful and\nflexible AI agents that interact with the world in similar ways to those of a\nhuman developer: by writing code, interacting with a command line, and browsing\nthe web. We describe how the platform allows for the implementation of new\nagents, safe interaction with sandboxed environments for code execution,\ncoordination between multiple agents, and incorporation of evaluation\nbenchmarks. Based on our currently incorporated benchmarks, we perform an\nevaluation of agents over 15 challenging tasks, including software engineering\n(e.g., SWE-Bench) and web browsing (e.g., WebArena), among others. Released\nunder the permissive MIT license, OpenDevin is a community project spanning\nacademia and industry with more than 1.3K contributions from over 160\ncontributors and will improve going forward.",
+      "summaryZh": "软件是我们人类拥有的最强大的工具之一\n处置；它允许熟练的程序员与复杂的世界进行交互\n和深刻的方法。同时得益于大语言的改进\n模型（法学硕士），人工智能代理也得到了快速发展，\n与周围环境的变化相互作用并影响其变化。在这个\n论文中，我们介绍了 OpenDevin，一个用于开发功能强大且\n灵活的人工智能代理，以类似于人类的方式与世界互动\n人类开发人员：通过编写代码、与命令行交互和浏览\n网络。我们描述了该平台如何允许实施新的\n代理，与沙盒环境安全交互以执行代码，\n多个主体之间的协调以及评估的结合\n基准。根据我们目前纳入的基准，我们执行\n对代理进行超过 15 项挑战性任务的评估，包括软件工程\n（例如，SWE-Bench）和网页浏览（例如，WebArena）等。已发布\n在 MIT 许可下，OpenDevin 是一个社区项目，涵盖\n学术界和工业界超过 160 人做出了超过 1,300 份贡献\n贡献者并将继续改进。",
+      "titleZh": "OpenDevin：面向多面手的人工智能软件开发人员的开放平台\n  代理商",
+      "authors": [
+        "Xingyao Wang",
+        "Boxuan Li",
+        "Yufan Song",
+        "Frank F. Xu",
+        "Xiangru Tang",
+        "Mingchen Zhuge",
+        "Jiayi Pan",
+        "Yueqi Song",
+        "Bowen Li",
+        "Jaskirat Singh",
+        "Hoang H. Tran",
+        "Fuqiang Li"
+      ],
+      "publishedAt": "2024-07-23T17:50:43.000Z",
+      "submittedOnDailyAt": "2024-07-25T00:00:00.000Z",
+      "submitter": "akhaliq",
+      "upvotes": 88,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2407.16741",
+        "arxiv": "https://arxiv.org/abs/2407.16741",
+        "pdf": "https://arxiv.org/pdf/2407.16741"
+      }
+    },
+    {
+      "id": "2605.03042",
+      "title": "ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration",
+      "summary": "This report describes ARIS (Auto-Research-in-sleep), an open-source research harness for autonomous research, including its architecture, assurance mechanisms, and early deployment experience. The performance of agent systems built on LLMs depends on both the model weights and the harness around them, which governs what information to store, retrieve, and present to the model. For long-horizon research workflows, the central failure mode is not a visible breakdown but a plausible unsupported success: a long-running agent can produce claims whose evidential support is incomplete, misreported, or silently inherited from the executor's framing. Therefore, we present ARIS as a research harness that coordinates machine-learning research workflows through cross-model adversarial collaboration as a default configuration: an executor model drives forward progress while a reviewer from a different model family is recommended to critique intermediate artifacts and request revisions. ARIS has three architectural layers. The execution layer provides more than 65 reusable Markdown-defined skills, model integrations via MCP, a persistent research wiki for iterative reuse of prior findings, and deterministic figure generation. The orchestration layer coordinates five end-to-end workflows with adjustable effort settings and configurable routing to reviewer models. The assurance layer includes a three-stage process for checking whether experimental claims are supported by evidence: integrity verification, result-to-claim mapping, and claim auditing that cross-checks manuscript statements against the claim ledger and raw evidence, as well as a five-pass scientific-editing pipeline, mathematical-proof checks, and visual inspection of the rendered PDF. A prototype self-improvement loop records research traces and proposes harness improvements that are adopted only after reviewer approval.",
+      "summaryZh": "本报告介绍了 ARIS（睡眠中自动研究），这是一种用于自主研究的开源研究工具，包括其架构、保证机制和早期部署经验。基于 LLM 构建的代理系统的性能取决于模型权重及其周围的工具，这控制着要存储、检索和呈现给模型的信息。对于长期研究工作流程，中心失败模式不是可见的故障，而是看似合理且不受支持的成功：长期运行的代理可以产生其证据支持不完整、误报或从执行者的框架中悄悄继承的主张。因此，我们将 ARIS 作为一种研究工具，通过跨模型对抗性协作作为默认配置来协调机器学习研究工作流程：执行器模型推动进展，同时建议来自不同模型系列的审阅者批评中间工件并请求修订。 ARIS 具有三个架构层。执行层提供超过 65 种可重用的 Markdown 定义的技能、通过 MCP 的模型集成、用于迭代重用先前发现的持久研究 wiki 以及确定性图形生成。编排层通过可调整的工作量设置和可配置的路由到审阅者模型来协调五个端到端工作流程。保证层包括一个用于检查实验索赔是否得到证据支持的三阶段流程：完整性验证、结果到索赔映射和索赔审计（根据索赔分类账和原始证据交叉检查手稿陈述），以及五遍科学编辑管道、数学证明检查和对渲染的 PDF 进行目视检查。原型自我改进循环记录研究痕迹并提出仅在审阅者批准后才采用的安全措施改进。",
+      "titleZh": "ARIS：通过对抗性多智能体协作进行自主研究",
+      "authors": [
+        "Ruofeng Yang",
+        "Yongcan Li",
+        "Shuai Li"
+      ],
+      "publishedAt": "2026-05-04T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-05-06T00:00:00.000Z",
+      "submitter": "RuofengYang",
+      "upvotes": 159,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2605.03042",
+        "arxiv": "https://arxiv.org/abs/2605.03042",
+        "pdf": "https://arxiv.org/pdf/2605.03042"
+      }
+    },
+    {
+      "id": "2604.14141",
+      "title": "Geometric Context Transformer for Streaming 3D Reconstruction",
+      "summary": "Streaming 3D reconstruction aims to recover 3D information, such as camera poses and point clouds, from a video stream, which necessitates geometric accuracy, temporal\n  consistency, and computational efficiency. Motivated by the principles of Simultaneous Localization and Mapping (SLAM), we introduce LingBot-Map, a feed-forward 3D foundation\n  model for reconstructing scenes from streaming data, built upon a geometric context transformer (GCT) architecture. A defining aspect of LingBot-Map lies in its carefully\n  designed attention mechanism, which integrates an anchor context, a pose-reference window, and a trajectory memory to address coordinate grounding, dense geometric cues, and\n  long-range drift correction, respectively. This design keeps the streaming state compact while retaining rich geometric context, enabling stable efficient inference at around\n  20 FPS on 518 x 378 resolution inputs over long sequences exceeding 10,000 frames. Extensive evaluations across a variety of benchmarks demonstrate that our approach\n  achieves superior performance compared to both existing streaming and iterative optimization-based approaches.",
+      "summaryZh": "流式 3D 重建旨在从视频流中恢复 3D 信息，例如相机姿态和点云，这需要几何精度、时间精度\n  一致性和计算效率。受同步定位与建图 (SLAM) 原理的启发，我们推出了 LingBot-Map，一种前馈 3D 基础\n  用于从流数据重建场景的模型，建立在几何上下文变换器（GCT）架构之上。 LingBot-Map 的一个决定性方面在于它的精心设计\n  设计了注意力机制，它集成了锚上下文、姿势参考窗口和轨迹记忆来解决坐标基础、密集的几何线索和\n  分别进行长程漂移校正。这种设计保持流状态紧凑，同时保留丰富的几何上下文，从而能够在大约\n  在超过 10,000 帧的长序列上，在 518 x 378 分辨率输入上达到 20 FPS。跨各种基准的广泛评估表明我们的方法\n  与现有的流式传输和基于迭代优化的方法相比，实现了卓越的性能。",
+      "titleZh": "用于流式 3D 重建的几何上下文转换器",
+      "authors": [
+        "Lin-Zhuo Chen",
+        "Jian Gao",
+        "Yihang Chen",
+        "Ka Leong Cheng",
+        "Yipengjing Sun",
+        "Liangxiao Hu",
+        "Nan Xue",
+        "Xing Zhu",
+        "Yujun Shen",
+        "Yao Yao",
+        "Yinghao Xu"
+      ],
+      "publishedAt": "2026-04-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-04-16T00:00:00.000Z",
+      "submitter": "nielsr",
+      "upvotes": 40,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2604.14141",
+        "arxiv": "https://arxiv.org/abs/2604.14141",
+        "pdf": "https://arxiv.org/pdf/2604.14141"
+      }
+    },
+    {
+      "id": "2511.09540",
+      "title": "vMFCoOp: Towards Equilibrium on a Unified Hyperspherical Manifold for Prompting Biomedical VLMs",
+      "summary": "Recent advances in context optimization (CoOp) guided by large language model (LLM)-distilled medical semantic priors offer a scalable alternative to manual prompt engineering and full fine-tuning for adapting biomedical CLIP-based vision-language models (VLMs). However, prompt learning in this context is challenged by semantic misalignment between LLMs and CLIP variants due to divergent training corpora and model architectures; it further lacks scalability across continuously evolving families of foundation models. More critically, pairwise multimodal alignment via conventional Euclidean-space optimization lacks the capacity to model unified representations or apply localized geometric constraints, which tends to amplify modality gaps in complex biomedical imaging and destabilize few-shot adaptation. In this work, we propose vMFCoOp, a framework that inversely estimates von Mises-Fisher (vMF) distributions on a shared Hyperspherical Manifold, aligning semantic biases between arbitrary LLMs and CLIP backbones via Unified Semantic Anchors to achieve robust biomedical prompting and superior few-shot classification. Grounded in three complementary constraints, vMFCoOp demonstrates consistent improvements across 14 medical datasets, 12 medical imaging modalities, and 13 anatomical regions, outperforming state-of-the-art methods in accuracy, generalization, and clinical applicability. This work aims to continuously expand to encompass more downstream applications, and the corresponding resources are intended to be shared through https://github.com/VinyehShaw/UniEqui.",
+      "summaryZh": "由大语言模型 (LLM) 提取的医学语义先验引导的上下文优化 (CoOp) 的最新进展为手动提示工程提供了可扩展的替代方案，并为适应基于 CLIP 的生物医学视觉语言模型 (VLM) 进行了全面微调。然而，由于训练语料库和模型架构不同，LLM 和 CLIP 变体之间的语义不一致给这种背景下的即时学习带来了挑战；它还缺乏在不断发展的基础模型系列中的可扩展性。更关键的是，通过传统欧几里得空间优化的成对多模态对齐缺乏对统一表示进行建模或应用局部几何约束的能力，这往往会放大复杂生物医学成像中的模态差距并破坏少量镜头适应的稳定性。在这项工作中，我们提出了 vMFCoOp，这是一个框架，可逆估计共享超球流形上的​​ von Mises-Fisher (vMF) 分布，通过统一语义锚调整任意 LLM 和 CLIP 主干之间的语义偏差，以实现强大的生物医学提示和出色的少样本分类。基于三个互补的约束，vMFCoOp 在 14 个医学数据集、12 个医学成像模式和 13 个解剖区域中表现出一致的改进，在准确性、泛化性和临床适用性方面优于最先进的方法。这项工作旨在不断扩展以涵盖更多下游应用，相应的资源拟通过 https://github.com/VinyehShaw/UniEqui 共享。",
+      "titleZh": "vMFCoOp：在统一超球面流形上实现平衡，促进生物医学 VLM",
+      "authors": [
+        "Minye Shao",
+        "Sihan Guo",
+        "Xinrun Li",
+        "Xingyu Miao",
+        "Haoran Duan",
+        "Yang Long"
+      ],
+      "publishedAt": "2025-11-12T18:38:33.000Z",
+      "submittedOnDailyAt": "2025-11-12T13:38:33.000Z",
+      "submitter": null,
+      "upvotes": 1,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2511.09540",
+        "arxiv": "https://arxiv.org/abs/2511.09540",
+        "pdf": "https://arxiv.org/pdf/2511.09540"
+      }
+    },
+    {
+      "id": "2611.34232",
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
+      "summaryZh": "人们越来越期望使用计算机的代理完成实际的用户目标，而不是孤立的 GUI 操作。然而，现有的基准测试通常隔离 Web、移动或桌面环境，因此不清楚单个通用代理是否可以执行跨越多个操作系统和持久应用程序状态的长期工作流。我们推出了 OS-Omni，这是一个实时跨平台基准测试和执行环境，用于跨 Windows、Ubuntu、macOS、iOS、Android 和 Web 环境评估使用计算机的代理。 OS-Omni 分版本发布，每波包含 300 个任务；本文重点介绍第一个版本 v1，其中每个平台包含 48 个任务以及 12 个将桌面与 Android 手机配对的跨平台工作流程。 OS-Omni 提供可重复的初始化、特定于平台的适配器、轨迹记录和可执行的最终状态评估器，并包括用于涉及帐户、购物车、预算、日历、消息和其他持久状态的工作流程的受控服务支持的应用程序。人类研究表明，OS-Omni 任务需要 67.54 个交互步骤，大大超过 OSWorld 参考的 15.0 个步骤。在 v1 上，评估最强的智能体 Claude Opus 5.5 达到了 68.5% 的平均成功率，落后人类参考值 77.3% 8.8 个百分点；不同平台上的差距并不均衡，前沿模型在 Linux 上超过了人类，但在 iOS 和 macOS 上落后人类超过 25 个百分点。这些结果表明，当前的智能体距离平台稳健、长期的计算机使用还很远，特别是当成功需要持续的状态跟踪和持久的最终状态变化时。",
+      "titleZh": "OS-Omni：在跨平台的长期工作流上对通用计算机使用代理进行基准测试",
+      "authors": [
+        "Hui Shen",
+        "Yunta Hsieh",
+        "Jianing Ma",
+        "Zhuoran Yin",
+        "Zhuhan Bao",
+        "Ziyuan Liu",
+        "Qi Han",
+        "Xiuqi Xu",
+        "Xianbang Wang",
+        "Wenhao Chai",
+        "Sihan Xu",
+        "Chenyang Zhao"
+      ],
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-11-27T00:00:00.000Z",
+      "submitter": "Cloudriver",
+      "upvotes": 123,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2611.34232",
+        "arxiv": "https://arxiv.org/abs/2611.34232",
+        "pdf": "https://arxiv.org/pdf/2611.34232"
+      }
+    },
+    {
+      "id": "2510.12323",
+      "title": "RAG-Anything: All-in-One RAG Framework",
+      "summary": "Retrieval-Augmented Generation (RAG) has emerged as a fundamental paradigm\nfor expanding Large Language Models beyond their static training limitations.\nHowever, a critical misalignment exists between current RAG capabilities and\nreal-world information environments. Modern knowledge repositories are\ninherently multimodal, containing rich combinations of textual content, visual\nelements, structured tables, and mathematical expressions. Yet existing RAG\nframeworks are limited to textual content, creating fundamental gaps when\nprocessing multimodal documents. We present RAG-Anything, a unified framework\nthat enables comprehensive knowledge retrieval across all modalities. Our\napproach reconceptualizes multimodal content as interconnected knowledge\nentities rather than isolated data types. The framework introduces dual-graph\nconstruction to capture both cross-modal relationships and textual semantics\nwithin a unified representation. We develop cross-modal hybrid retrieval that\ncombines structural knowledge navigation with semantic matching. This enables\neffective reasoning over heterogeneous content where relevant evidence spans\nmultiple modalities. RAG-Anything demonstrates superior performance on\nchallenging multimodal benchmarks, achieving significant improvements over\nstate-of-the-art methods. Performance gains become particularly pronounced on\nlong documents where traditional approaches fail. Our framework establishes a\nnew paradigm for multimodal knowledge access, eliminating the architectural\nfragmentation that constrains current systems. Our framework is open-sourced\nat: https://github.com/HKUDS/RAG-Anything.",
+      "summaryZh": "检索增强生成（RAG）已成为一种基本范式\n用于扩展大型语言模型超越其静态训练限制。\n然而，当前的 RAG 能力与\n真实世界的信息环境。现代知识库是\n本质上是多模式的，包含文本内容、视觉内容的丰富组合\n元素、结构化表格和数学表达式。但现有的 RAG\n框架仅限于文本内容，在\n处理多式联运文件。我们推出 RAG-Anything，一个统一的框架\n这使得能够跨所有模式进行全面的知识检索。我们的\n方法将多模态内容重新概念化为相互关联的知识\n实体而不是孤立的数据类型。该框架引入了双图\n构建捕获跨模式关系和文本语义\n在统一的表示形式内。我们开发跨模式混合检索\n将结构知识导航与语义匹配相结合。这使得\n对相关证据跨越的异构内容进行有效推理\n多种方式。 RAG-Anything 表现出卓越的性能\n挑战多式联运基准，实现显着改进\n最先进的方法。性能提升尤其明显\n传统方法失败的长文档。我们的框架建立了一个\n多模式知识获取的新范式，消除了架构\n限制当前系统的碎片化。我们的框架是开源的\n网址：https://github.com/HKUDS/RAG-Anything。",
+      "titleZh": "RAG-Anything: All-in-One RAG Framework",
+      "authors": [
+        "Zirui Guo",
+        "Xubin Ren",
+        "Lingrui Xu",
+        "Jiahao Zhang",
+        "Chao Huang"
+      ],
+      "publishedAt": "2025-10-14T09:25:35.000Z",
+      "submittedOnDailyAt": "2025-10-15T00:00:00.000Z",
+      "submitter": "Rbin",
+      "upvotes": 86,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2510.12323",
+        "arxiv": "https://arxiv.org/abs/2510.12323",
+        "pdf": "https://arxiv.org/pdf/2510.12323"
+      }
+    },
+    {
+      "id": "2604.18394",
+      "title": "OpenGame: Open Agentic Coding for Games",
+      "summary": "Game development sits at the intersection of creative design and intricate software engineering, demanding the joint orchestration of game engines, real-time loops, and tightly coupled state across many files. While Large Language Models (LLMs) and code agents now solve isolated programming tasks with ease, they consistently stumble when asked to produce a fully playable game from a high-level design, collapsing under cross-file inconsistencies, broken scene wiring, and logical incoherence. We bridge this gap with OpenGame, the first open-source agentic framework explicitly designed for end-to-end web game creation. At its core lies Game Skill, a reusable, evolving capability composed of a Template Skill that grows a library of project skeletons from experience and a Debug Skill that maintains a living protocol of verified fixes - together enabling the agent to scaffold stable architectures and systematically repair integration errors rather than patch isolated syntax bugs. Powering this framework is GameCoder-27B, a code LLM specialized for game engine mastery through a three-stage pipeline of continual pre-training, supervised fine-tuning, and execution-grounded reinforcement learning. Since verifying interactive playability is fundamentally harder than checking static code, we further introduce OpenGame-Bench, an evaluation pipeline that scores agentic game generation along Build Health, Visual Usability, and Intent Alignment via headless browser execution and VLM judging. Across 150 diverse game prompts, OpenGame establishes a new state-of-the-art. We hope OpenGame pushes code agents beyond discrete software engineering problems and toward building complex, interactive real-world applications. Our framework will be fully open-sourced.",
+      "summaryZh": "游戏开发处于创意设计和复杂软件工程的交叉点，需要游戏引擎、实时循环以及跨多个文件的紧密耦合状态的联合编排。虽然大型语言模型 (LLM) 和代码代理现在可以轻松解决孤立的编程任务，但当被要求从高级设计中生成完全可玩的游戏时，它们始终会陷入困境，在跨文件不一致、场景连线损坏和逻辑不连贯的情况下崩溃。我们通过 OpenGame 弥补了这一差距，这是第一个专门为端到端网页游戏创建而设计的开源代理框架。其核心在于游戏技能，这是一种可重用的、不断发展的功能，由模板技能和调试技能组成，模板技能根据经验发展项目框架库，调试技能维护已验证修复的实时协议，共同使代理能够构建稳定的架构并系统地修复集成错误，而不是修补孤立的语法错误。为这个框架提供动力的是 GameCoder-27B，这是一个代码法学硕士，专门通过持续预训练、监督微调和基于执行的强化学习的三阶段管道来掌握游戏引擎。由于验证交互式可玩性从根本上来说比检查静态代码更困难，因此我们进一步引入了 OpenGame-Bench，这是一个评估管道，可通过无头浏览器执行和 VLM 判断，对构建健康、视觉可用性和意图对齐等代理游戏生成进行评分。 OpenGame 跨越 150 种不同的游戏提示，建立了新的最先进水平。我们希望 OpenGame 能够推动代码代理超越离散的软件工程问题，并构建复杂的交互式现实应用程序。我们的框架将完全开源。",
+      "titleZh": "OpenGame：游戏的开放代理编码",
+      "authors": [
+        "Yilei Jiang",
+        "Jinyuan Hu",
+        "Qianyin Xiao",
+        "Yaozhi Zheng",
+        "Ruize Ma",
+        "Kaituo Feng",
+        "Jiaming Han",
+        "Tianshuo Peng",
+        "Kaixuan Fan",
+        "Manyuan Zhang",
+        "Xiangyu Yue"
+      ],
+      "publishedAt": "2026-04-20T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-04-21T00:00:00.000Z",
+      "submitter": "csuhan",
+      "upvotes": 86,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2604.18394",
+        "arxiv": "https://arxiv.org/abs/2604.18394",
+        "pdf": "https://arxiv.org/pdf/2604.18394"
+      }
+    },
+    {
+      "id": "2606.03264",
+      "title": "PaddleOCR-VL-1.6: Expanding the Frontier of Document Parsing with Under-Optimized Region Refinement and Progressive Post-Training",
+      "summary": "We introduce PaddleOCR-VL-1.6, an upgraded compact document parsing model built upon PaddleOCR-VL-1.5. Although PaddleOCR-VL-1.5 establishes a strong 0.9B baseline, its remaining errors concentrate in under-optimized regions where model behavior is unstable, data coverage is sparse, or supervision is unreliable. Rather than expanding the training corpus indiscriminately, PaddleOCR-VL-1.6 introduces a region-aware data optimization framework that identifies weak regions from the previous model, applies targeted enhancement to these regions, and improves the reliability of supervision signals. It further adopts a progressive post-training recipe based on curated data selection and reinforcement learning, pushing model performance to a higher level through staged optimization. PaddleOCR-VL-1.6 achieves a new state-of-the-art score of 96.33% on OmniDocBench v1.6, demonstrates strong competitiveness against top-tier VLMs, and provides a practical post-training recipe for the PaddleOCR-VL series.",
+      "summaryZh": "我们推出了 PaddleOCR-VL-1.6，这是一个基于 PaddleOCR-VL-1.5 构建的升级版紧凑文档解析模型。 Although PaddleOCR-VL-1.5 establishes a strong 0.9B baseline, its remaining errors concentrate in under-optimized regions where model behavior is unstable, data coverage is sparse, or supervision is unreliable. Rather than expanding the training corpus indiscriminately, PaddleOCR-VL-1.6 introduces a region-aware data optimization framework that identifies weak regions from the previous model, applies targeted enhancement to these regions, and improves the reliability of supervision signals. It further adopts a progressive post-training recipe based on curated data selection and reinforcement learning, pushing model performance to a higher level through staged optimization. PaddleOCR-VL-1.6 achieves a new state-of-the-art score of 96.33% on OmniDocBench v1.6, demonstrates strong competitiveness against top-tier VLMs, and provides a practical post-training recipe for the PaddleOCR-VL series.",
+      "titleZh": "PaddleOCR-VL-1.6：通过欠优化区域细化和渐进式后训练扩展文档解析的前沿",
+      "authors": [
+        "Zelun Zhang",
+        "Hongen Liu",
+        "Suyin Liang",
+        "Yubo Zhang",
+        "Yiqing Xiang",
+        "Jiaxuan Liu",
+        "Ting Sun",
+        "Manhui Lin",
+        "Yue Zhang",
+        "Changda Zhou",
+        "Tingquan Gao",
+        "Cheng Cui"
+      ],
+      "publishedAt": "2026-06-02T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-06-03T00:00:00.000Z",
+      "submitter": "ChengCui",
+      "upvotes": 28,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2606.03264",
+        "arxiv": "https://arxiv.org/abs/2606.03264",
+        "pdf": "https://arxiv.org/pdf/2606.03264"
+      }
+    }
+  ]
+}
