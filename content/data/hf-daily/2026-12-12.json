@@ -1,0 +1,420 @@
+{
+  "source": "huggingface.co/api/daily_papers",
+  "attribution": "Data from Hugging Face Daily Papers (community curation). All rights belong to the original authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-12T01:11:08.973Z",
+  "date": "2026-12-12",
+  "sort": "trending",
+  "count": 15,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "papers": [
+    {
+      "id": "2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+      "summaryZh": "语言通过字符传达含义，图像和视频捕捉像素的外观和运动，音频将声音记录为波形。在这些表示中，只有语言在单词和短语层面具有明确的语义。多模态模型通常将视觉和听觉信号压缩为潜在表示，然后学习将它们与语言对齐。为了弥合不同表示中的语义差距，我们提出将可执行代码作为共享表示。它的元素指定要渲染的内容并公开控制结果的参数。基于这一见解，我们引入了 Qwen-SVG，它将视觉、语言和音频生成统一在一个代码生成问题中。 CodeLanguage 将多语言文本表示为排版字符或书法轮廓。 CodeImage 用路径和渐变描述对象，CodeVideo 指定这些对象如何移动。为了将语音、音效和音乐纳入同一代码文档中，我们引入了 CodeAudio，这是一种基于改进的离散余弦变换的紧凑表示形式。 JavaScript 渲染器根据代码中存储的量化余弦系数、可调增益和频带能量合成波形。通过九项任务，我们演示了通用代码生成公式如何支持统一的多模式生成。主页链接为https://github.com/QwenLM/Qwen-SVG",
+      "titleZh": "Qwen-SVG：通过纯代码表示统一视觉-语言-音频生成",
+      "authors": [
+        "Zekai Zhang",
+        "Yanran Zhang",
+        "Shengming Yin",
+        "Kun Yan",
+        "Xiao Xu",
+        "Dayiheng Liu",
+        "Bo Zheng",
+        "Chenfei Wu"
+      ],
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+      "submitter": "Yanran21",
+      "upvotes": 47,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.15631",
+        "arxiv": "https://arxiv.org/abs/2612.15631",
+        "pdf": "https://arxiv.org/pdf/2612.15631"
+      }
+    },
+    {
+      "id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "summaryZh": "惨痛的教训认为，我们在人工智能系统中构建的知识最初会有所帮助，但最终会被通用方法所超越。我们表明，这一教训现在已经涉及到代理安全带。主流工具代表模型决定了很多事情——提示规定了如何处理任务，工具套件和超时确定了如何行动，阈值压缩决定了要记住什么——并且每一个这样的决定都是在模型看到任务之前确定的。对于较弱的模型，这些预设是一个拐杖；对于前沿模型来说，它们变成了一个笼子。我们推出了 Freehand，这是一种建立在一个规则之上的通用工具：给模型一个外壳、它自己的内存和一个仪表，然后让它决定其他一切。 Freehand 跨越五个领域和三个前沿模型系列，同时性能更好、更便宜且更快。它在所有 11 种设置中比每个模型（Codex、Claude Code 和 Gemini CLI）的第一方工具的得分平均高出 5.1 分，成本降低 49%，并且平均运行速度最快：在受控的并排重新运行中，其他每个工具的时间要长 17-62%。它还优于 OpenCode、Pi、DeepSeek Harness 和仅 bash 的 Harness，但仍修复了其工作流程和超时，而对于较低层的模型，第一方 Harness 再次获胜。随着模型变得越来越强大，最好的工具就是决定性最小的工具。代码：https://github.com/microsoft/FreeHand",
+      "titleZh": "写意：特工安全带的惨痛教训",
+      "authors": [
+        "Zezi Zeng",
+        "Yuke Zhao",
+        "Muzhao Tian",
+        "Yifan Yang",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Bohan Zhuang",
+        "Jihua Zhu",
+        "Chong Luo"
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+      "submitter": "Yif29",
+      "upvotes": 120,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.02442",
+        "arxiv": "https://arxiv.org/abs/2612.02442",
+        "pdf": "https://arxiv.org/pdf/2612.02442"
+      }
+    },
+    {
+      "id": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
+      "summaryZh": "我们推出 Vidu S3，这是一个用于角色交互、视频编辑和代码驱动游戏的模型系列。每个都使用大型混合专家主干，并在消费级 GPU 上实时输出 1080p 视频。 Vidu S3-Avatar 根据语音、文本指令和视觉参考生成角色视频。用户可以要求角色在直播期间移动、处理物体或更换衣服和背景。 Vidu S3-Editing对传入的视频流进行编辑，包括服装变化、风格转换、背景替换、主题替换、本地编辑和视觉效果。 Vidu S3-Game 将游戏描述转变为可玩的世界：代理编写和更新游戏代码，而流视频模型以选定的视觉风格呈现低保真 RGB 游戏玩法。所有三种型号都支持同步左眼和右眼视图以进行空间交互。从 2026 年 12 月 7 日开始，模型权重将在 Hugging Face (https://huggingface.co/GensPI/Vidu-S3) 和 GitHub (https://github.com/shengshu-ai/Vidu-S3) 上提供代码。",
+      "titleZh": "Vidu S3：实时交互、编辑和代码驱动游戏",
+      "authors": [
+        "Jintao Zhang",
+        "Kai Jiang",
+        "Jintao Chen",
+        "Deyuan Liu",
+        "Yaole Wang",
+        "Xu Wang",
+        "Jungang Li",
+        "Zinan Guo",
+        "Qi Jia",
+        "Kunyan Dai",
+        "Xiaohang Wang",
+        "Yangshuai Liu"
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+      "submitter": "jt-zhang",
+      "upvotes": 194,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.05429",
+        "arxiv": "https://arxiv.org/abs/2612.05429",
+        "pdf": "https://arxiv.org/pdf/2612.05429"
+      }
+    },
+    {
+      "id": "2612.10354",
+      "title": "Nanolize Code with Agents",
+      "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
+      "summaryZh": "现代开源库积累了多年的可选功能、兼容性层和分散的抽象，而代理编写的代码加速了这种增长。这种膨胀增加了认知负担，直接导致编码代理理解、修改和运行代码的代币成本更高。简单地压缩行数并不能消除这种结构混乱。我们提出了 nanolize，它将跨不同领域和编程语言的软件存储库（保留所有功能或选定的子集）重写为紧凑的、行为保留的实现，从而降低了下游代币成本。 nanolize 将重写与验证分开。代理使用原始存储库的行为规范从头开始重写存储库。在测试任何新代码之前，原始存储库上的测试和基线输出将作为行为检查得到加强和冻结，以验证重写是否保留了选定的行为。在包括著名的大型计算机视觉框架 Detectron2 在内的 9 个开源存储库中，nanolize 将以代币衡量的代码大小平均减少了 45.3%，同时通过了所有 715 项冻结行为检查。在涵盖 7 种语言（包括 C、C++、Rust 和 Go）的 14 个额外存储库中，代码大小平均下降了 58.8%，通过了全部 603 项冻结检查。在单独的下游 Detectron2 理解任务中，代理使用重写后的标记比原始标记少 36.5%。",
+      "titleZh": "使用代理纳米化代码",
+      "authors": [
+        "Yukang Chen",
+        "Weian Mao",
+        "Yi Ge",
+        "Tianhe Ren",
+        "Wei Huang",
+        "Bohan Zhang",
+        "Shuai Yang",
+        "Zhengqin Li",
+        "Shaoteng Liu",
+        "Zeming Li",
+        "Haotong Lin",
+        "Xihui Liu"
+      ],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+      "submitter": "AaronHuangWei",
+      "upvotes": 24,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.10354",
+        "arxiv": "https://arxiv.org/abs/2612.10354",
+        "pdf": "https://arxiv.org/pdf/2612.10354"
+      }
+    },
+    {
+      "id": "2610.14224",
+      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+      "summary": "LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, open-world tasks are typically unseen during the harness design phase and novel at test time, leaving no ground-truth verifiers to reliably guide online harness edits. Second, the RSI process remains highly task-specific and fails to generalize to novel scenarios. We introduce Harness^2, a plug-and-play, recursive agent harnessing framework that addresses these challenges through two connected levels of recursion. Task-level recursion refines the current task's harness using a contrastive Propose-Probe-Compose step that reliably guides edits without ground-truth verifiers, and can be scaled further via parallel or sequential recursion. Harnessing-level recursion then extracts experience from these edits to update a continual improvement harness, enabling the agent to better adapt to future tasks. Across three professional benchmarks and four model-harness configurations, a single step consistently improves GLM-5 and Gemini 3.5 Flash over their base harnesses, yielding gains of up to 11.5 points on WorkBuddy-Bench, 4.5 points on JobBench, and 11.8 percentage points on LAB, with further gains as the task-level recursion budget increases.",
+      "summaryZh": "LLM 代理的能力不仅取决于其底层模型，还取决于其执行工具。递归自我改进（RSI）提供了一种有前途的方法来自动改进这些工具。然而，在开放世界环境中部署 RSI 仍然面临两个关键挑战。首先，开放世界任务通常在线束设计阶段是看不见的，并且在测试时是新颖的，因此没有真实的验证者来可靠地指导在线线束编辑。其次，RSI 过程仍然高度特定于任务，无法推广到新场景。我们引入了 Harness^2，这是一个即插即用的递归代理利用框架，它通过两个连接的递归级别来解决这些挑战。任务级递归使用对比性的 Propose-Probe-Compose 步骤来细化当前任务的控制，该步骤可以在没有真实验证器的情况下可靠地指导编辑，并且可以通过并行或顺序递归进一步扩展。然后，利用级递归从这些编辑中提取经验，以更新持续改进的利用，使代理能够更好地适应未来的任务。在三个专业基准测试和四种模型线束配置中，一步即可持续改进 GLM-5 和 Gemini 3.5 Flash 的基本线束，在 WorkBuddy-Bench 上获得高达 11.5 个百分点的收益，在 JobBench 上获得 4.5 个百分点，在 LAB 上获得 11.8 个百分点，并且随着任务级递归预算的增加，收益还会进一步增加。",
+      "titleZh": "Harness^2：开放世界的递归代理利用",
+      "authors": [
+        "Ruiyao Xu",
+        "Yanfei Chen",
+        "Zhongying CuiZhu",
+        "Bhavana Dalvi Mishra",
+        "Yifei Ming",
+        "Han Yu",
+        "Rujun Han",
+        "Chen-Yu Lee",
+        "Tomas Pfister"
+      ],
+      "publishedAt": "2026-10-09T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-10-14T00:00:00.000Z",
+      "submitter": "ruiyaox",
+      "upvotes": 82,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2610.14224",
+        "arxiv": "https://arxiv.org/abs/2610.14224",
+        "pdf": "https://arxiv.org/pdf/2610.14224"
+      }
+    },
+    {
+      "id": "2612.02332",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.",
+      "summaryZh": "我们介绍 Lumine 2，这是一个开放的多面手代理，可以实时完成完整的现代 AAA 游戏，并概括可见和未见的世界。 Lumine 2 直接从原始像素到键盘和鼠标操作进行操作，将 24 秒的最近历史记录与多分钟的情景历史记录配对。与自定义服务引擎一起，我们的滑动锯齿混合 (SASH) 推理可在任意长的会话中维护这种两个时间尺度的内存，同时在与游戏共享的单个消费级 RTX 5090 GPU 上实时运行。据我们所知，Lumine 2 经过 134 款游戏超过 10,000 小时的游戏训练，是第一个完成现代 AAA 游戏整个主要故事情节的特工，在 23.7 小时内完成《赛博朋克 2077》，在约 23 小时内完成《漫威蜘蛛侠 2》。从一个新的帐户开始，它在 14.3 小时内完成了《原神》的蒙德故事情节。值得注意的是，它还完成了《赛博朋克 2077：幻影自由》资料片的主要故事情节，这是训练期间从未见过的。除了这些游戏之外，Lumine 2 还提供了强大的性能，并在 30 多款跨不同类型的游戏中取得了有意义的进步，包括《魔兽世界》、《黑神话：悟空》、《巫师 3》、《暗黑破坏神 IV》和《死亡搁浅 2》，以及《崩坏：星轨》和《幻刃零》等前所未见的游戏。我们的分析表明，低级控制不再是主要瓶颈；相反，反复出现的失败表明多模式记忆和情境学习是下一个前沿领域。我们公开发布模型权重、游戏玩法数据、训练配方和推理引擎，作为实现连续世界中多模式智能的共享基础。",
+      "titleZh": "Lumine 2：用于完成全长 AAA 游戏的开放式多面手代理",
+      "authors": [
+        "Weihao Tan",
+        "Zhiyuan Hu",
+        "Bairen Yi",
+        "Longtao Zheng",
+        "Yuze Ma",
+        "Wentao Zhang",
+        "Liyuan Tan",
+        "Rundong Wang",
+        "Huihui Li",
+        "Qi Xiong",
+        "Rui Huang",
+        "Hongnan Ma"
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+      "submitter": "zhiyuanhucs",
+      "upvotes": 15,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.02332",
+        "arxiv": "https://arxiv.org/abs/2612.02332",
+        "pdf": "https://arxiv.org/pdf/2612.02332"
+      }
+    },
+    {
+      "id": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+      "summaryZh": "传统的计算机图形学将构建场景的布局和几何图形与将其渲染为像素分开。相比之下，扩散和流匹配模型主导图像生成和编辑，但在文本、布局和结构方面却遇到了困难。自然语言提示无法指定精确的字形、计数或空间坐标。先前的工作通过反转、速度编辑或注意力操纵来引导潜在空间的生成，但纠缠的潜在表示仍然难以控制。我们认为精确控制属于显式像素空间，并引入了 Code as Pixels，这是一种无需训练的框架，可通过语言模型程序指导图像扩散。在中间步骤中，我们对编码代理的一步干净潜在估计进行解码以检查和编辑像素，然后仅对修改的区域进行重新编码和去噪。在单轮文本到图像生成中，Code as Pixels 在七个基准测试中的六个上设置了开源技术水平，整体超过了 Qwen-Image 和 Nano-Banana-Pro。在三轮细化内，它使冻结的文本到图像模型无需微调即可执行单轮和无漂移多轮编辑，超越了 Nano-Banana-2 和 GPT-Image-2。扩展测试时间计算进一步将冻结的 MiniMax-H3-Image 提升到超过专有的 Nano-Banana-3。因此，“代码即像素”将用于精确控制的确定性代码与用于实际生成和编辑的扩散相结合。",
+      "titleZh": "代码即像素：用于更好图像扩散的语言模型程序",
+      "authors": [
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Cheng Wan",
+        "Xiaoyan Cong",
+        "Shihang Gui",
+        "Shitian Zhao",
+        "Vitor Guizilini",
+        "Chen Wei",
+        "Junjie Ye",
+        "Yue Wang"
+      ],
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+      "submitter": "Hongyang-Du",
+      "upvotes": 30,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.17346",
+        "arxiv": "https://arxiv.org/abs/2612.17346",
+        "pdf": "https://arxiv.org/pdf/2612.17346"
+      }
+    },
+    {
+      "id": "2412.20138",
+      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "summary": "Significant progress has been made in automated problem-solving using\nsocieties of agents powered by large language models (LLMs). In finance,\nefforts have largely focused on single-agent systems handling specific tasks or\nmulti-agent frameworks independently gathering data. However, the multi-agent\nsystems' potential to replicate real-world trading firms' collaborative\ndynamics remains underexplored. TradingAgents proposes a novel stock trading\nframework inspired by trading firms, featuring LLM-powered agents in\nspecialized roles such as fundamental analysts, sentiment analysts, technical\nanalysts, and traders with varied risk profiles. The framework includes Bull\nand Bear researcher agents assessing market conditions, a risk management team\nmonitoring exposure, and traders synthesizing insights from debates and\nhistorical data to make informed decisions. By simulating a dynamic,\ncollaborative trading environment, this framework aims to improve trading\nperformance. Detailed architecture and extensive experiments reveal its\nsuperiority over baseline models, with notable improvements in cumulative\nreturns, Sharpe ratio, and maximum drawdown, highlighting the potential of\nmulti-agent LLM frameworks in financial trading. TradingAgents is available at\nhttps://github.com/TauricResearch/TradingAgents.",
+      "summaryZh": "使用自动化解决问题取得了重大进展\n由大型语言模型 (LLM) 提供支持的代理协会。在金融领域，\n工作主要集中在处理特定任务的单代理系统或\n多代理框架独立收集数据。然而，多代理\n系统复制现实世界贸易公司协作的潜力\n动力学仍有待探索。 TradingAgents 提出了一种新颖的股票交易方式\n受贸易公司启发的框架，以法学硕士支持的代理为特色\n专业角色，例如基本面分析师、情绪分析师、技术分析师\n具有不同风险状况的分析师和交易员。该框架包括 Bull\n贝尔斯登研究人员评估市场状况，风险管理团队\n监控风险敞口，交易者从辩论中综合见解\n历史数据以做出明智的决策。通过模拟动态，\n协作交易环境，该框架旨在改善交易\n性能。详细的架构和广泛的实验揭示了它的\n优于基线模型，累积显着改进\n回报率、夏普比率和最大回撤，凸显了\n金融交易中的多代理法学硕士框架。交易代理可在\nhttps://github.com/TauricResearch/TradingAgents。",
+      "titleZh": "TradingAgents：多代理LLM金融交易框架",
+      "authors": [
+        "Yijia Xiao",
+        "Edward Sun",
+        "Di Luo",
+        "Wei Wang"
+      ],
+      "publishedAt": "2024-12-28T12:54:06.000Z",
+      "submittedOnDailyAt": "2024-12-28T07:54:06.000Z",
+      "submitter": null,
+      "upvotes": 177,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2412.20138",
+        "arxiv": "https://arxiv.org/abs/2412.20138",
+        "pdf": "https://arxiv.org/pdf/2412.20138"
+      }
+    },
+    {
+      "id": "2612.13700",
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
+      "summaryZh": "除了低延迟和高保真服装渲染之外，流式虚拟试穿框架还需要对用户服装交互进行建模（例如打开夹克、提起引擎盖），以更好地反映人们在实践中试穿衣服的方式。在这项工作中，我们展示了 WearAct，一个流式、高质量、交互式试穿框架。首先，我们开发了一个高效的管道，构建由源视频、服装图像和具有丰富交互内容的目标视频组成的训练三元组。其次，我们设计了一种多任务训练范例，有利于视频虚拟试穿和其他相关任务（图像试穿、一般视频编辑等）。第三，为了优化交互响应，我们提出了事件引导的流式强化学习，该学习探索交互事件附近的分叉推出，不仅基于当前块计算奖励，还考虑未来的轨迹。我们还推出了 WearAct-Bench，这是一个衡量服装保真度、长期一致性和交互正确性的基准。实验结果表明，WearAct 在公共基准和我们提出的基准上都实现了最先进的性能。项目页面：https://taobaotmall-algorithmproducts.github.io/wearact/",
+      "titleZh": "WearAct：流媒体、高质量和交互式视频虚拟试穿",
+      "authors": [
+        "Mengting Chen",
+        "Zuan Gao",
+        "Taihang Hu",
+        "Yefeng Shen",
+        "Xingjian Wang",
+        "Zhao Wang",
+        "Zhengtao Wu",
+        "Hao Yan",
+        "Ge Wu",
+        "Hao Sun",
+        "Tao Liu",
+        "Yaqi Cai"
+      ],
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-09T00:00:00.000Z",
+      "submitter": "TaobaoTmall-AlgorithmProducts",
+      "upvotes": 44,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.13700",
+        "arxiv": "https://arxiv.org/abs/2612.13700",
+        "pdf": "https://arxiv.org/pdf/2612.13700"
+      }
+    },
+    {
+      "id": "2610.22732",
+      "title": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+      "summary": "Advances in frontier coding agents have sharply increased the token costs of AI-assisted software engineering. Their token efficiency is typically evaluated on isolated tasks, whereas real-world developers use them to continuously build, update, and maintain large-scale projects. This mismatch motivates us to evaluate agents over sequences of realistic coding tasks, where we find that agents exhibit recurring environment-dependent token costs that existing methods struggle to reduce. To minimize these costs, we introduce TokenEconomizer, an external controller that cuts environment-specific token costs over a sequence of tasks. These cuts come from determining (i) which operational micro-skills to inject, (ii) which persistently irrelevant tools to prune, and (iii) when to intervene in unproductive failure loops. Across Claude Code, Codex, and GitHub Copilot CLI paired with frontier models, TokenEconomizer reduces the average token cost by 18.4-30.9% with comparable task success. Savings hold in every repository under every tested agent-model setting and generalize to diverse domains such as sequential web development and security auditing, where costs fall by 6.4-21.2% depending on task structure. Our work establishes adaptive black-box cost control as a promising direction for reducing token costs of coding agents in realistic settings.",
+      "summaryZh": "前沿编码代理的进步大幅增加了人工智能辅助软件工程的代币成本。它们的代币效率通常是在孤立的任务上评估的，而现实世界的开发人员使用它们来持续构建、更新和维护大型项目。这种不匹配促使我们通过实际编码任务序列来评估智能体，我们发现智能体表现出反复出现的依赖于环境的令牌成本，而现有方法很难降低这种成本。为了最大限度地降低这些成本，我们引入了 TokenEconomizer，这是一个外部控制器，可以降低一系列任务中特定于环境的令牌成本。这些削减来自于确定（i）注入哪些操作微观技能，（ii）修剪哪些持续不相关的工具，以及（iii）何时干预非生产性故障循环。在与前沿模型配对的 Claude Code、Codex 和 GitHub Copilot CLI 中，TokenEconomizer 将平均代币成本降低了 18.4-30.9%，并且任务成功率相当。在每个经过测试的代理模型设置下的每个存储库中都可以节省成本，并推广到不同的领域，例如顺序 Web 开发和安全审计，其中成本下降了 6.4-21.2%，具体取决于任务结构。我们的工作将自适应黑盒成本控制确立为在现实环境中降低编码代理的令牌成本的有希望的方向。",
+      "titleZh": "TokenEconomizer：编码代理的经验驱动黑盒成本控制",
+      "authors": [
+        "Aaron J. Li",
+        "Weijia Xu",
+        "Chandan Singh",
+        "Zixiao Chen",
+        "Jeevana Priya Inala",
+        "Charlotte Siska",
+        "Acar Tamersoy",
+        "Bin Yu",
+        "Ion Stoica",
+        "Michel Galley",
+        "Jianfeng Gao"
+      ],
+      "publishedAt": "2026-10-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-10-19T00:00:00.000Z",
+      "submitter": "aaronjli",
+      "upvotes": 21,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2610.22732",
+        "arxiv": "https://arxiv.org/abs/2610.22732",
+        "pdf": "https://arxiv.org/pdf/2610.22732"
+      }
+    },
+    {
+      "id": "2609.18063",
+      "title": "The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction",
+      "summary": "Mixture-of-experts (MoE) inference on consumer hardware is bounded by weight memory: a 35B-class model is 19.5GB at 4-bit, and sparsity shrinks the compute per token, not the bytes that must be held. Naive offloading to SSD does not help on its own, because layer N+1's experts must be chosen before layer N's output exists, so the reads cannot start early enough to hide behind compute. We present Edge0, a streaming MoE inference engine that closes the gap with a prerouter: a per-layer head predicts the next layer's routing one token ahead, and the prediction is consumed as the routing itself, so the staged expert set equals the routed set and nothing is dropped. An unmerged recovery LoRA, trained on the student path, pays back the quality lost to int4 quantization and routing replacement. On a single 24GB machine, Edge0\n  serves a 35B MoE at 20tok/s inside 3GiB of peak active memory, within a few points of its fp16 teacher on average across five public benchmarks. An 8B tier runs on the same framework, and the framework, checkpoints, and adapters are open source.",
+      "summaryZh": "消费者硬件上的专家混合 (MoE) 推理受到权重内存的限制：35B 级模型在 4 位时为 19.5GB，稀疏性会缩小每个令牌的计算量，而不是必须保存的字节数。单纯卸载到 SSD 本身并没有什么帮助，因为必须在 N 层输出存在之前选择 N+1 层的专家，因此读取不能太早开始以隐藏在计算后面。我们提出了 Edge0，一个流式 MoE 推理引擎，它缩小了与预路由器的差距：每层头提前一个令牌预测下一层的路由，并且预测被用作路由本身，因此分阶段专家集等于路由集，并且不会丢失任何内容。未合并的恢复 LoRA，在学生路径上进行训练，弥补了 int4 量化和路由替换造成的质量损失。在单个 24GB 机器上，Edge0\n  在 3GiB 峰值活动内存内以 20tok/s 的速度提供 35B MoE，在五个公共基准测试中，其 fp16 老师的平均值仅相差几个点。 8B 层运行在同一框架上，并且框架、检查点和适​​配器都是开源的。",
+      "titleZh": "内存墙的另一半：通过经过训练的路由预测从 SSD 为 35B MoE 提供服务",
+      "authors": [
+        "Yu Lin",
+        "Yiming Wang",
+        "Runyuan Cai",
+        "Hanze Liu",
+        "Xiaodong Zeng"
+      ],
+      "publishedAt": "2026-09-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-09-17T00:00:00.000Z",
+      "submitter": "bupalinyu",
+      "upvotes": 39,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2609.18063",
+        "arxiv": "https://arxiv.org/abs/2609.18063",
+        "pdf": "https://arxiv.org/pdf/2609.18063"
+      }
+    },
+    {
+      "id": "2612.01618",
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "summary": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer into MoT, via asymmetrical attention and expert design for understanding and generation branches respectively. Such distinct adaptation integrate power from both model structures, allowing our WeGen2 to alleviate task conflict as well as lift model capacity for complex creation. Second, we introduce a Progressive Heterogeneous Training (PHT) paradigm, which optimizes A-MoT with heterogeneous task types and progressive visual resolutions via compositional training stages of alignment and creation. Such multi-granular optimization effectively boost our WeGen2 for diversified creation. With 61B total / 7B activated parameters, our WeGen2 achieves the top-tier performance on 11 generation/editing benchmarks, and shows elaborate creation capacity on various challenging commercial applications.",
+      "summaryZh": "我们提出了 WeGen2，这是一个原生的统一基础模型，用于使用文本、图像及其涉及的上下文进行多模式创建。为了解决实践中复杂的创建场景，我们系统地设计了WeGen2，具有灵活的模型结构和简洁的训练范式。首先，我们开发了一种非对称混合变压器（A-MoT），它将理解和生成统一在原生像素空间架构中。据我们所知，这是第一次，通过不对称注意力和分别用于理解和生成分支的专家设计，将注意力残差转化为 MoT。这种独特的适应整合了两种模型结构的力量，使我们的 WeGen2 能够缓解任务冲突并提升模型复杂创建的能力。其次，我们引入了渐进异构训练（PHT）范式，它通过对齐和创建的组合训练阶段来优化具有异构任务类型和渐进视觉分辨率的 A-MoT。这样的多粒度优化，有效助推了我们WeGen2的多元化创作。 WeGen2 总共 61B 个参数/7B 个激活参数，在 11 个生成/编辑基准上实现了顶级性能，并在各种具有挑战性的商业应用中展现了精细的创作能力。",
+      "titleZh": "WeGen2：用于统一多模式创建的原生像素空间建模",
+      "authors": [
+        "Shaobin Zhuang",
+        "Zhipeng Huang",
+        "Canmiao Fu",
+        "Xiaoqiang Zhou",
+        "Hao Lu",
+        "Ying Zhang",
+        "Chen Li",
+        "Jing Lyu",
+        "Yali Wang"
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+      "submitter": "GrayShine",
+      "upvotes": 61,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.01618",
+        "arxiv": "https://arxiv.org/abs/2612.01618",
+        "pdf": "https://arxiv.org/pdf/2612.01618"
+      }
+    },
+    {
+      "id": "2612.13684",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, τ-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+      "summaryZh": "我们推出了 AmphionLive，一个开源全双工语音交互代理，发布了数据、模型和实时代理工具。遵循交互模型范式，AmphionLive 将快速、始终在线的语音前端与异步后端 LLM 代理配对，处理直接对话和工具调用，同时让用户听到进度、中断或引导正在进行的任务。我们的数据和模型处理交错的语音和键入或粘贴的文本，包括代码、精确标识符和通话中更正。 EmiliaDuplex 提供生成的 55.8k 小时多语言双通道对话。据我们所知，它是第一个异步委托交互模型的公共语料库。我们的 AmphionLive-1.0 套件（1.7B、4B 和 9B）通过轻量级单节点 LoRA 训练将公共文本 LLM 调整为 Thinker-Talker 前端，每 80 毫秒做出一次轮流和插话决策，让说话、工具调用和听力实时并行运行。在 Full-Duplex-Bench v1.0、v1.5 和 v3、τ-Voice、VoiceBench 和 OpenAudioBench 中，AmphionLive-1.0-9B 通过自然轮流提供低延迟，并在工具使用方面评估开放式全双工模型。我们开源了数据集、模型和 AmphionLive 代理工具，它们直接集成到 DeepSeek Harness、Pi、Claude Code 和 Codex CLI 中。该版本位于 https://github.com/AmphionTeam/AmphionLive，现场演示页面位于 https://amphionlive.github.io",
+      "titleZh": "AmphionLive：开源全双工语音交互代理",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang",
+        "Wancheng Niu",
+        "Luoyuan Zhang",
+        "Junjie Ma",
+        "Yingda Shen",
+        "Yuxiang Wang",
+        "Zhizheng Wu"
+      ],
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-09T00:00:00.000Z",
+      "submitter": "jiaqili3",
+      "upvotes": 19,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.13684",
+        "arxiv": "https://arxiv.org/abs/2612.13684",
+        "pdf": "https://arxiv.org/pdf/2612.13684"
+      }
+    },
+    {
+      "id": "2309.06180",
+      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
+      "summary": "High throughput serving of large language models (LLMs) requires batching\nsufficiently many requests at a time. However, existing systems struggle\nbecause the key-value cache (KV cache) memory for each request is huge and\ngrows and shrinks dynamically. When managed inefficiently, this memory can be\nsignificantly wasted by fragmentation and redundant duplication, limiting the\nbatch size. To address this problem, we propose PagedAttention, an attention\nalgorithm inspired by the classical virtual memory and paging techniques in\noperating systems. On top of it, we build vLLM, an LLM serving system that\nachieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV\ncache within and across requests to further reduce memory usage. Our\nevaluations show that vLLM improves the throughput of popular LLMs by\n2-4times with the same level of latency compared to the state-of-the-art\nsystems, such as FasterTransformer and Orca. The improvement is more pronounced\nwith longer sequences, larger models, and more complex decoding algorithms.\nvLLM's source code is publicly available at\nhttps://github.com/vllm-project/vllm",
+      "summaryZh": "大型语言模型 (LLM) 的高吞吐量服务需要批处理\n一次有足够多的请求。然而，现有系统却举步维艰\n因为每个请求的键值缓存（KV缓存）内存巨大并且\n动态增长和收缩。当管理效率低下时，该内存可能会被\n碎片和冗余重复造成了极大的浪费，限制了\n批量大小。为了解决这个问题，我们提出PagedAttention，一个注意力机制\n算法的灵感来自于经典的虚拟内存和分页技术\n操作系统。在此基础上，我们构建了 vLLM，一个 LLM 服务系统，\n实现 (1) KV 缓存内存近乎零浪费和 (2) KV 灵活共享\n在请求内和请求之间进行缓存，以进一步减少内存使用。我们的\n评估表明，vLLM 通过以下方式提高了流行 LLM 的吞吐量：\n与最先进的技术相比，相同延迟水平下的 2-4 倍\n系统，例如 FasterTransformer 和 Orca。改善效果更加明显\n具有更长的序列、更大的模型和更复杂的解码算法。\nvLLM 的源代码可在以下位置公开获取：\nhttps://github.com/vllm-project/vllm",
+      "titleZh": "大型语言模型的高效内存管理\n  分页注意力",
+      "authors": [
+        "Woosuk Kwon",
+        "Zhuohan Li",
+        "Siyuan Zhuang",
+        "Ying Sheng",
+        "Lianmin Zheng",
+        "Cody Hao Yu",
+        "Joseph E. Gonzalez",
+        "Hao Zhang",
+        "Ion Stoica"
+      ],
+      "publishedAt": "2023-09-12T12:50:04.000Z",
+      "submittedOnDailyAt": "2023-09-13T00:00:00.000Z",
+      "submitter": "akhaliq",
+      "upvotes": 82,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2309.06180",
+        "arxiv": "https://arxiv.org/abs/2309.06180",
+        "pdf": "https://arxiv.org/pdf/2309.06180"
+      }
+    },
+    {
+      "id": "2610.08699",
+      "title": "nanoMuse: An Open-Source Personal Agent for Every Device You Own",
+      "summary": "Assistants from 2011 answered and waited, and agents from 2023 did a task and stopped. In September 2026 Meta's Muse showed an agent for one person, with accounts, devices, memory and a conversation that lasts, closed, in a vendor's cloud, in one country. Such an agent is expected to act on a person's accounts and devices, remember them across weeks, speak first when it is worth it, and answer for what it did. It is a kind of software, not a model, and until now had no open counterpart. This report defines the personal agent in five questions and three horizons. It reads how Muse is built from Meta's public record and a copy of its production prompt, each statement marked by its source. It then presents nanoMuse, the open-source counterpart under the GPL-3.0, one agent on every device a person owns, with hands on the phone's screen and the computer's. They share one conversation over a relay anyone can run; every action goes through a Sentinel, memory is files the person can read, and the model is their choice. Its size and cost are given as estimates. What is open, memory with provenance, an evaluation suite for the hands and an open model for them, is set out as a roadmap.",
+      "summaryZh": "2011 年的助理接听并等待，2023 年的客服人员完成任务后停下来。 2026 年 9 月，Meta 的 Muse 展示了一个人的代理，拥有账户、设备、内存和在一个国家的供应商云中持续、封闭的对话。这样的代理应该对一个人的账户和设备采取行动，在数周内记住它们，在值得的时候首先发言，并对其所做的事情负责。它是一种软件，而不是一种模型，并且迄今为止还没有开放的对应产品。本报告从五个问题和三个视野对个人代理人进行了定义。它读取了 Muse 是如何根据 Meta 的公共记录及其生产提示的副本构建的，每个语句都标有其来源。然后介绍了 nanoMuse，这是 GPL-3.0 下的开源对应产品，一个人拥有的每台设备上都有一个代理，可以将手放在手机屏幕和计算机屏幕上。他们通过任何人都可以运行的中继共享一次对话；每个动作都会经过哨兵，内存是人们可以读取的文件，模型是他们的选择。其尺寸和成本仅作为估计值给出。什么是开放的、有来源的记忆、针对双手的评估套件以及针对它们的开放模型，被作为路线图列出。",
+      "titleZh": "nanoMuse：适用于您拥有的每台设备的开源个人代理",
+      "authors": [
+        "Guangyi Liu",
+        "Yong Liu",
+        "Jiangning Zhang"
+      ],
+      "publishedAt": "2026-10-06T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-10-08T00:00:00.000Z",
+      "submitter": "lgy0404",
+      "upvotes": 103,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2610.08699",
+        "arxiv": "https://arxiv.org/abs/2610.08699",
+        "pdf": "https://arxiv.org/pdf/2610.08699"
+      }
+    }
+  ]
+}
