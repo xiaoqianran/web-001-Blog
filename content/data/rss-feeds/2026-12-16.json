@@ -1,0 +1,266 @@
+{
+  "source": "content/feeds.json",
+  "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-16T05:29:30.015Z",
+  "date": "2026-12-16",
+  "feedCount": 3,
+  "itemCount": 20,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "errors": [],
+  "feeds": [
+    {
+      "id": "hacker-news",
+      "title": "Hacker News",
+      "url": "https://hnrss.org/frontpage",
+      "home": "https://news.ycombinator.com/",
+      "group": "community",
+      "fetchedAt": "2026-12-16T05:29:18.187Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=50915069",
+          "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+          "titleZh": "我不想吹牛，但我在课堂上解决了手机问题",
+          "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+          "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved\n\n Comments URL: https://news.ycombinator.com/item?id=50915069\n\n Points: 11\n\n # Comments: 1",
+          "summaryZh": "文章网址：https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved\n\n 评论网址：https://news.ycombinator.com/item?id=50915069\n\n 积分：11\n\n # 评论: 1",
+          "publishedAt": "2026-12-16T04:54:00.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50915069",
+          "author": "SLHamlet"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50914988",
+          "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+          "titleZh": "Show HN：Undertone – 使用近超声波的离线加密消息传递",
+          "link": "https://sparkyniner.github.io/undertone/",
+          "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source. https://github.com/sparkyniner/undertone\n\n Comments URL: https://news.ycombinator.com/item?id=50914988\n\n Points: 3\n\n # Comments: 1",
+          "summaryZh": "大家好，我构建这个尝试是为了探索设备之间通信的不同方式。该网络应用程序使用近超声波在设备之间传输信息，它完全在您的浏览器中运行，无需额外的硬件或安装。加载后，您可以关闭 ble、wifi、数据等，以在您的设备（例如笔记本电脑和手机）之间进行测试。由于信息传输速度较慢，因此可能需要一些额外的时间。我的户外最大范围为 20 米。它是完全开源的。 https://github.com/sparkyniner/undertone\n\n 评论网址：https://news.ycombinator.com/item?id=50914988\n\n 积分：3\n\n # 评论: 1",
+          "publishedAt": "2026-12-16T04:43:43.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50914988",
+          "author": "1sairajbalaji"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50914597",
+          "title": "MacKenzie Scott donates $1B to Feeding America",
+          "titleZh": "麦肯齐·斯科特 (MacKenzie Scott) 向 Feeding America 捐赠 10 亿美元",
+          "link": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+          "summary": "Article URL: https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756\n\n Comments URL: https://news.ycombinator.com/item?id=50914597\n\n Points: 41\n\n # Comments: 23",
+          "summaryZh": "文章网址：https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756\n\n 评论网址：https://news.ycombinator.com/item?id=50914597\n\n 积分：41\n\n # 评论: 23",
+          "publishedAt": "2026-12-16T03:48:44.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50914597",
+          "author": "mooreds"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50914441",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "titleZh": "人工智能攻击工具正在对科技债务发出追加保证金通知",
+          "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/\n\n Comments URL: https://news.ycombinator.com/item?id=50914441\n\n Points: 71\n\n # Comments: 42",
+          "summaryZh": "文章网址：https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/\n\n 评论网址：https://news.ycombinator.com/item?id=50914441\n\n 积分：71\n\n # 评论: 42",
+          "publishedAt": "2026-12-16T03:26:39.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50914441",
+          "author": "notfried"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50913660",
+          "title": "Way faster lossless compression with LLMs",
+          "titleZh": "使用 LLM 实现更快的无损压缩",
+          "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+          "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/\n\n Comments URL: https://news.ycombinator.com/item?id=50913660\n\n Points: 72\n\n # Comments: 23",
+          "summaryZh": "文章网址：https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/\n\n 评论网址：https://news.ycombinator.com/item?id=50913660\n\n 积分：72\n\n # 评论: 23",
+          "publishedAt": "2026-12-16T01:42:12.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50913660",
+          "author": "fzliu"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50913048",
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "titleZh": "我们呼吁国会保护开源和开放重量的人工智能。",
+          "link": "https://openintelligence.foundation/protect-open-models/",
+          "summary": "https://web.archive.org/web/20261216004833/https://openintel...\n\n Comments URL: https://news.ycombinator.com/item?id=50913048\n\n Points: 553\n\n # Comments: 226",
+          "summaryZh": "https://web.archive.org/web/20261216004833/https://openintel...\n\n 评论网址：https://news.ycombinator.com/item?id=50913048\n\n 积分：553\n\n # 评论：226",
+          "publishedAt": "2026-12-16T00:36:57.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50913048",
+          "author": "blueSky1989"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50912948",
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "titleZh": "Rtings 发现电视固件提及其名称，用于在测试过程中作弊 [视频]",
+          "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+          "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74\n\n Comments URL: https://news.ycombinator.com/item?id=50912948\n\n Points: 386\n\n # Comments: 82",
+          "summaryZh": "文章网址：https://www.youtube.com/watch?v=1Lka-hNXP74\n\n 评论网址：https://news.ycombinator.com/item?id=50912948\n\n 积分：386\n\n # 评论: 82",
+          "publishedAt": "2026-12-16T00:26:59.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50912948",
+          "author": "zdw"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50912733",
+          "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+          "titleZh": "医院关闭通过将患者转移到更好的医院来降低患者死亡率",
+          "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+          "summary": "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366\n\n Comments URL: https://news.ycombinator.com/item?id=50912733\n\n Points: 79\n\n # Comments: 61",
+          "summaryZh": "文章网址：https://www.aeaweb.org/articles?id=10.1257/aer.20231366\n\n 评论网址：https://news.ycombinator.com/item?id=50912733\n\n 积分：79\n\n # 评论: 61",
+          "publishedAt": "2026-12-16T00:03:43.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50912733",
+          "author": "brandonb"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50911482",
+          "title": "Gemini Decision 2",
+          "titleZh": "双子座的决定2",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi...\n\n Comments URL: https://news.ycombinator.com/item?id=50911482\n\n Points: 301\n\n # Comments: 92",
+          "summaryZh": "https://artificialanalysis.ai/evaluations/artificial-analysi...\n\n 评论网址：https://news.ycombinator.com/item?id=50911482\n\n 积分：301\n\n #评论：92",
+          "publishedAt": "2026-12-15T22:07:20.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50911482",
+          "author": "ravenical"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50911359",
+          "title": "AI was cheap until we couldn't work without it",
+          "titleZh": "人工智能很便宜，直到我们没有它就无法工作",
+          "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+          "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/\n\n Comments URL: https://news.ycombinator.com/item?id=50911359\n\n Points: 149\n\n # Comments: 192",
+          "summaryZh": "文章网址：https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/\n\n 评论网址：https://news.ycombinator.com/item?id=50911359\n\n 积分：149\n\n # 评论: 192",
+          "publishedAt": "2026-12-15T21:57:34.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50911359",
+          "author": "syntheticheart"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50910904",
+          "title": "Statement on Blacklight Findings",
+          "titleZh": "关于黑光调查结果的声明",
+          "link": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+          "summary": "Article URL: https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/\n\n Comments URL: https://news.ycombinator.com/item?id=50910904\n\n Points: 87\n\n # Comments: 24",
+          "summaryZh": "文章网址：https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/\n\n 评论网址：https://news.ycombinator.com/item?id=50910904\n\n 积分：87\n\n # 评论: 24",
+          "publishedAt": "2026-12-15T21:21:36.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50910904",
+          "author": "nradov"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50910525",
+          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+          "titleZh": "隐私和安全声明：Health100 个人健康记录隐私政策",
+          "link": "https://www.health100.com/phr_privacy_policy",
+          "summary": "Article URL: https://www.health100.com/phr_privacy_policy\n\n Comments URL: https://news.ycombinator.com/item?id=50910525\n\n Points: 354\n\n # Comments: 101",
+          "summaryZh": "文章网址：https://www.health100.com/phr_privacy_policy\n\n 评论网址：https://news.ycombinator.com/item?id=50910525\n\n 积分：354\n\n # 评论: 101",
+          "publishedAt": "2026-12-15T20:48:44.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50910525",
+          "author": "sklargh"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50909348",
+          "title": "OpenPilot 1.0",
+          "titleZh": "开放试点1.0",
+          "link": "https://blog.comma.ai/openpilot1.0/",
+          "summary": "Article URL: https://blog.comma.ai/openpilot1.0/\n\n Comments URL: https://news.ycombinator.com/item?id=50909348\n\n Points: 709\n\n # Comments: 272",
+          "summaryZh": "文章网址：https://blog.comma.ai/openpilot1.0/\n\n 评论网址：https://news.ycombinator.com/item?id=50909348\n\n 积分：709\n\n # 评论：272",
+          "publishedAt": "2026-12-15T19:14:36.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50909348",
+          "author": "aghuang"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50908817",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "titleZh": "Lyria 4：将音乐生成发展为联合制作",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\n\n Comments URL: https://news.ycombinator.com/item?id=50908817\n\n Points: 89\n\n # Comments: 88",
+          "summaryZh": "文章网址：https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\n\n 评论网址：https://news.ycombinator.com/item?id=50908817\n\n 积分：89\n\n # 评论: 88",
+          "publishedAt": "2026-12-15T18:36:08.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50908817",
+          "author": "aanet"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50908326",
+          "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+          "titleZh": "询问 HN：您是否使用同事的 vivicoded 工具？",
+          "link": "https://news.ycombinator.com/item?id=50908326",
+          "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case. On my team alone we probably have 10 different little tools but everyone seems to only uses their own ones.\n\n Comments URL: https://news.ycombinator.com/item?id=50908326\n\n Points: 281\n\n # Comments: 241",
+          "summaryZh": "我可能并不是唯一一个经历过大量vibecoded内部工具演示的人，自动化某些重复工作流程的东西等等......每个演示都以“你可以在这里下载它”结束，但我注意到的是，似乎每个人都在制作工具，但没有人在使用其他人的工具只是想知道还有其他人注意到这一点吗？我不太清楚为什么会这样。仅就我的团队而言，我们可能就有 10 种不同的小工具，但每个人似乎都只使用自己的工具。\n\n 评论网址：https://news.ycombinator.com/item?id=50908326\n\n 积分：281\n\n # 评论：241",
+          "publishedAt": "2026-12-15T18:02:09.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50908326",
+          "author": "ex-aws-dude"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50907779",
+          "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+          "titleZh": "Fibmalloc，新的最快通用内存分配器",
+          "link": "https://github.com/rfgplk/fibmalloc",
+          "summary": "Article URL: https://github.com/rfgplk/fibmalloc\n\n Comments URL: https://news.ycombinator.com/item?id=50907779\n\n Points: 158\n\n # Comments: 49",
+          "summaryZh": "文章网址：https://github.com/rfgplk/fibmalloc\n\n 评论网址：https://news.ycombinator.com/item?id=50907779\n\n 积分：158\n\n # 评论: 49",
+          "publishedAt": "2026-12-15T17:26:23.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50907779",
+          "author": "rfgplk"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50906969",
+          "title": "Sprites 2",
+          "titleZh": "精灵2",
+          "link": "https://docs.fly.io/sprites/sprites-2/overview",
+          "summary": "Article URL: https://docs.fly.io/sprites/sprites-2/overview\n\n Comments URL: https://news.ycombinator.com/item?id=50906969\n\n Points: 124\n\n # Comments: 82",
+          "summaryZh": "文章网址：https://docs.fly.io/sprites/sprites-2/overview\n\n 评论网址：https://news.ycombinator.com/item?id=50906969\n\n 积分：124\n\n # 评论: 82",
+          "publishedAt": "2026-12-15T16:32:53.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50906969",
+          "author": "tosh"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50906767",
+          "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+          "titleZh": "Anthropic 和 OpenAI SDK 将我的 Go 二进制文件大小增加了 75 MB",
+          "link": "https://jo3-l.dev/posts/chonky-sdk/",
+          "summary": "Article URL: https://jo3-l.dev/posts/chonky-sdk/\n\n Comments URL: https://news.ycombinator.com/item?id=50906767\n\n Points: 183\n\n # Comments: 110",
+          "summaryZh": "文章网址：https://jo3-l.dev/posts/chonky-sdk/\n\n 评论网址：https://news.ycombinator.com/item?id=50906767\n\n 积分：183\n\n # 评论: 110",
+          "publishedAt": "2026-12-15T16:19:24.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50906767",
+          "author": "jo3_l"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50906571",
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "titleZh": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
+          "link": "https://github.com/lostfnm/hotd0g",
+          "summary": "Article URL: https://github.com/lostfnm/hotd0g\n\n Comments URL: https://news.ycombinator.com/item?id=50906571\n\n Points: 1953\n\n # Comments: 1010",
+          "summaryZh": "文章网址：https://github.com/lostfnm/hotd0g\n\n 评论网址：https://news.ycombinator.com/item?id=50906571\n\n 积分：1953\n\n # 评论: 1010",
+          "publishedAt": "2026-12-15T16:03:32.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50906571",
+          "author": "edent"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50906148",
+          "title": "ZRuby: A Ruby Implementation in Zig",
+          "titleZh": "ZRuby：Zig 中的 Ruby 实现",
+          "link": "https://github.com/tenderlove/zruby",
+          "summary": "Article URL: https://github.com/tenderlove/zruby\n\n Comments URL: https://news.ycombinator.com/item?id=50906148\n\n Points: 226\n\n # Comments: 41",
+          "summaryZh": "文章网址：https://github.com/tenderlove/zruby\n\n 评论网址：https://news.ycombinator.com/item?id=50906148\n\n 积分：226\n\n # 评论: 41",
+          "publishedAt": "2026-12-15T15:31:05.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50906148",
+          "author": "ksec"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "title": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "home": "https://arxiv.org/list/cs.AI/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-16T05:29:18.675Z",
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "title": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "home": "https://arxiv.org/list/cs.LG/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-16T05:29:19.087Z",
+      "count": 0,
+      "items": []
+    }
+  ]
+}
