@@ -1,7 +1,7 @@
 {
   "source": "huggingface.co/api/daily_papers",
   "attribution": "Data from Hugging Face Daily Papers (community curation). All rights belong to the original authors. Chinese text is machine-translated.",
-  "fetchedAt": "2026-12-16T03:29:27.433Z",
+  "fetchedAt": "2026-12-16T18:39:33.482Z",
   "date": "2026-12-16",
   "sort": "trending",
   "count": 15,
@@ -31,7 +31,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
       "submitter": "Yif29",
-      "upvotes": 120,
+      "upvotes": 122,
       "urls": {
         "hf": "https://huggingface.co/papers/2612.02442",
         "arxiv": "https://arxiv.org/abs/2612.02442",
@@ -57,7 +57,7 @@
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
       "submitter": "Yanran21",
-      "upvotes": 88,
+      "upvotes": 91,
       "urls": {
         "hf": "https://huggingface.co/papers/2612.15631",
         "arxiv": "https://arxiv.org/abs/2612.15631",
@@ -122,36 +122,6 @@
       }
     },
     {
-      "id": "2612.05429",
-      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-      "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
-      "summaryZh": "我们推出 Vidu S3，这是一个用于角色交互、视频编辑和代码驱动游戏的模型系列。每个都使用大型混合专家主干，并在消费级 GPU 上实时输出 1080p 视频。 Vidu S3-Avatar 根据语音、文本指令和视觉参考生成角色视频。用户可以要求角色在直播期间移动、处理物体或更换衣服和背景。 Vidu S3-Editing对传入的视频流进行编辑，包括服装变化、风格转换、背景替换、主题替换、本地编辑和视觉效果。 Vidu S3-Game 将游戏描述转变为可玩的世界：代理编写和更新游戏代码，而流视频模型以选定的视觉风格呈现低保真 RGB 游戏玩法。所有三种型号都支持同步左眼和右眼视图以进行空间交互。从 2026 年 12 月 7 日开始，模型权重将在 Hugging Face (https://huggingface.co/GensPI/Vidu-S3) 和 GitHub (https://github.com/shengshu-ai/Vidu-S3) 上提供代码。",
-      "titleZh": "Vidu S3：实时交互、编辑和代码驱动游戏",
-      "authors": [
-        "Jintao Zhang",
-        "Kai Jiang",
-        "Jintao Chen",
-        "Deyuan Liu",
-        "Yaole Wang",
-        "Xu Wang",
-        "Jungang Li",
-        "Zinan Guo",
-        "Qi Jia",
-        "Kunyan Dai",
-        "Xiaohang Wang",
-        "Yangshuai Liu"
-      ],
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-      "submitter": "jt-zhang",
-      "upvotes": 198,
-      "urls": {
-        "hf": "https://huggingface.co/papers/2612.05429",
-        "arxiv": "https://arxiv.org/abs/2612.05429",
-        "pdf": "https://arxiv.org/pdf/2612.05429"
-      }
-    },
-    {
       "id": "2508.02739",
       "title": "Kronos: A Foundation Model for the Language of Financial Markets",
       "summary": "The success of large-scale pre-training paradigm, exemplified by Large\nLanguage Models (LLMs), has inspired the development of Time Series Foundation\nModels (TSFMs). However, their application to financial candlestick (K-line)\ndata remains limited, often underperforming non-pre-trained architectures.\nMoreover, existing TSFMs often overlook crucial downstream tasks such as\nvolatility prediction and synthetic data generation. To address these\nlimitations, we propose Kronos, a unified, scalable pre-training framework\ntailored to financial K-line modeling. Kronos introduces a specialized\ntokenizer that discretizes continuous market information into token sequences,\npreserving both price dynamics and trade activity patterns. We pre-train Kronos\nusing an autoregressive objective on a massive, multi-market corpus of over 12\nbillion K-line records from 45 global exchanges, enabling it to learn nuanced\ntemporal and cross-asset representations. Kronos excels in a zero-shot setting\nacross a diverse set of financial tasks. On benchmark datasets, Kronos boosts\nprice series forecasting RankIC by 93% over the leading TSFM and 87% over the\nbest non-pre-trained baseline. It also achieves a 9% lower MAE in volatility\nforecasting and a 22% improvement in generative fidelity for synthetic K-line\nsequences. These results establish Kronos as a robust, versatile foundation\nmodel for end-to-end financial time series analysis. Our pre-trained model is\npublicly available at https://github.com/shiyu-coder/Kronos.",
@@ -174,6 +144,86 @@
         "hf": "https://huggingface.co/papers/2508.02739",
         "arxiv": "https://arxiv.org/abs/2508.02739",
         "pdf": "https://arxiv.org/pdf/2508.02739"
+      }
+    },
+    {
+      "id": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
+      "summaryZh": "我们推出 Vidu S3，这是一个用于角色交互、视频编辑和代码驱动游戏的模型系列。每个都使用大型混合专家主干，并在消费级 GPU 上实时输出 1080p 视频。 Vidu S3-Avatar 根据语音、文本指令和视觉参考生成角色视频。用户可以要求角色在直播期间移动、处理物体或更换衣服和背景。 Vidu S3-Editing对传入的视频流进行编辑，包括服装变化、风格转换、背景替换、主题替换、本地编辑和视觉效果。 Vidu S3-Game 将游戏描述转变为可玩的世界：代理编写和更新游戏代码，而流视频模型以选定的视觉风格呈现低保真 RGB 游戏玩法。所有三种型号都支持同步左眼和右眼视图以进行空间交互。从 2026 年 12 月 7 日开始，模型权重将在 Hugging Face (https://huggingface.co/GensPI/Vidu-S3) 和 GitHub (https://github.com/shengshu-ai/Vidu-S3) 上提供代码。",
+      "titleZh": "Vidu S3：实时交互、编辑和代码驱动游戏",
+      "authors": [
+        "Jintao Zhang",
+        "Kai Jiang",
+        "Jintao Chen",
+        "Deyuan Liu",
+        "Yaole Wang",
+        "Xu Wang",
+        "Jungang Li",
+        "Zinan Guo",
+        "Qi Jia",
+        "Kunyan Dai",
+        "Xiaohang Wang",
+        "Yangshuai Liu"
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+      "submitter": "jt-zhang",
+      "upvotes": 188,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.05429",
+        "arxiv": "https://arxiv.org/abs/2612.05429",
+        "pdf": "https://arxiv.org/pdf/2612.05429"
+      }
+    },
+    {
+      "id": "2607.26056",
+      "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
+      "summary": "Forward latent world models predict how actions change a scene, but recover actions for a desired change only through expensive test-time search. We introduce INTACT (INtent-To-ACTion), an end-to-end JEPA that turns action-labeled, reward-free trajectories into a deployable intent-to-action interface. Each transition supplies physical intent z_{t+1}-z_t, while a future goal supplies deployment intent sg(z_g)-z_t. The architecture is isomorphic between the local and goal motion-intent backbone-input graphs through an identical four-slot grammar and shared parameters, and between supported local and goal motion-intent families through action-law semantics induced by the same predictor rather than pointwise latent equality. INTACT also provides intact transfer from RGB evidence to action-effective latent intent coordinates and from intent families to their corresponding action-law families. Asymmetric endpoint gradients ground physical successors and fix future goals as anchors, joining representation learning and control without pointwise latent matching or globally linear dynamics. The resulting coordinates support a robust distributional action law: its conditional mean serves directly as a search-free policy, while sampling remains available for diversity or optional verification. On the four official LeWM tasks, one-epoch, zero-search models reach 85.78\\%, 100.00\\%, 97.67\\%, and 97.89\\% success. Optional local CEM centered on the Direct plan reaches 96.86\\% macro success using 384 instead of 9,000 candidate sequences, reducing sampling by 23.44times while improving pure CEM by 16.00 points. One shared four-task encoder reaches 89.39\\% E5 Direct macro and improves every task over jointly trained LeWM, while predicted--expert action-family kNN tracks Direct success at r=0.954. Direct inference takes 2.9--5.5 ms.",
+      "summaryZh": "前向潜在世界模型预测动作如何改变场景，但只能通过昂贵的测试时搜索来恢复所需变化的动作。我们引入了 INTACT（INtent-To-ACTion），这是一种端到端的 JEPA，它将带有动作标记的、无奖励的轨迹转变为可部署的意图到动作界面。每个转变提供物理意图 z_{t+1}-z_t，而未来目标提供部署意图 sg(z_g)-z_t。该架构通过相同的四槽语法和共享参数在本地和目标运动意图主干输入图之间是同构的，并且通过由相同预测器而不是逐点潜在相等引起的动作法则语义在支持的本地和目标运动意图族之间是同构的。 INTACT 还提供从 RGB 证据到行动有效的潜在意图坐标以及从意图族到相应的行动法族的完整转移。非对称端点梯度奠定了物理后继者的基础，并将未来目标固定为锚点，加入表示学习和控制，无需逐点潜在匹配或全局线性动态。由此产生的坐标支持强大的分布行动法则：其条件均值直接用作免搜索策略，而采样仍然可用于多样性或可选验证。在四项官方 LeWM 任务上，一周期、零搜索模型的成功率分别为 85.78\\%、100.00\\%、97.67\\% 和 97.89\\%。以 Direct 计划为中心的可选本地 CEM 使用 384 个而不是 9,000 个候选序列达到了 96.86% 的宏观成功率，减少了 23.44 倍的采样，同时将纯 CEM 提高了 16.00 点。一个共享的四任务编码器达到 89.39\\% E5 Direct 宏，并在联合训练的 LeWM 上改进了每项任务，而预测的专家动作系列 kNN 在 r=0.954 处跟踪 Direct 成功。直接推理需要 2.9--5.5 ms。",
+      "titleZh": "INTACT：无搜索世界模型的同构意图行动学习",
+      "authors": [
+        "Junhan Sun",
+        "Hao Zhao",
+        "Guofeng Zhang"
+      ],
+      "publishedAt": "2026-07-28T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-07-31T00:00:00.000Z",
+      "submitter": "DavidSunok",
+      "upvotes": 16,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2607.26056",
+        "arxiv": "https://arxiv.org/abs/2607.26056",
+        "pdf": "https://arxiv.org/pdf/2607.26056"
+      }
+    },
+    {
+      "id": "2612.24780",
+      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
+      "summaryZh": "我们引入了 Unlimited SVG，这是一种具有 0.5B 活动参数的 3B 专家混合 (MoE) 模型，可将复杂的视觉世界投影到结构化的 SVG 表示中。为了实现这一目标，我们的方法提供了两个核心功能：细粒度的视觉感知和明确的视觉逻辑。通过细粒度的视觉感知，Unlimited SVG 即使在拥挤的场景中也能准确定位视觉元素，捕获画布上的形状、颜色、文本和细线。建立在这种感知的基础上，显式视觉逻辑将视觉元素组织成可解释的图形基元和组合层，使它们的属性和空间关系变得明确。为了开发这些功能，我们采用了质量引导的递归改进框架，该框架结合了基于渲染的验证、正负反馈学习和强化学习。我们进一步引入了 Unlimited SVG Bench，涵盖 15 个视觉类别的 500 张图像，以及 22,796 个细粒度评估问题。 Unlimited SVG 的总体得分为 68.6，优于 Claude Opus 5.5 (46.6) 和 Qwen4 Max (45.8)，仅落后于 GPT-6.2 Astra (77.7) 和 Gemini 4 Carbon (76.4)。项目页面位于~https://unlimited-svg.github.io。",
+      "titleZh": "无限 SVG 作品：Trace On - 将视觉世界投影到 SVG-Anything",
+      "authors": [
+        "Fanfan Liu",
+        "Youyang Yin",
+        "Mingxin Huang",
+        "Jinyue Chen",
+        "Xin Zhao",
+        "Kangheng Lin",
+        "Yichen Zhang",
+        "Zefeng Zhang",
+        "Shuaiyi Nie",
+        "Zhenyu Zhang",
+        "YY"
+      ],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "submitter": "mx262",
+      "upvotes": 6,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.24780",
+        "arxiv": "https://arxiv.org/abs/2612.24780",
+        "pdf": "https://arxiv.org/pdf/2612.24780"
       }
     },
     {
@@ -228,11 +278,41 @@
       "publishedAt": "2026-10-15T00:00:00.000Z",
       "submittedOnDailyAt": "2026-10-19T00:00:00.000Z",
       "submitter": "aaronjli",
-      "upvotes": 24,
+      "upvotes": 25,
       "urls": {
         "hf": "https://huggingface.co/papers/2610.22732",
         "arxiv": "https://arxiv.org/abs/2610.22732",
         "pdf": "https://arxiv.org/pdf/2610.22732"
+      }
+    },
+    {
+      "id": "2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
+      "summaryZh": "视频生成智能不仅取决于视觉保真度，还取决于忠实的物理动力学和因果后果。本报告介绍了一系列 HiDream Video 模型，即 HiDream-O1-Video 和 HiDream-A1，作为实现这一目标的补充途径。 HiDream-O1-Video 通过结构、分布和偏好层面的多级因果绑定来开发学习事件的连贯性：事件编排、同步视听监督下的本地​​文本-视频-音频生成，以及具有多模式奖励的扩散强化学习。支持1080p内容自适应5--20秒生成，以89.74的总分位列VBench排行榜第一。在Artificial Analysis的图像到视频领域，HiDream-O1-Video-1.1在没有音频的情况下排名第四（1131 Elo），在有音频的情况下排名第九（1129 Elo）。 HiDream-A1 将相同的目标扩展到代理、可编程和交互式世界。编码代理构建可执行环境，并修改实体状态、物理参数和行为规则。连续的干预更新了持久的世界状态。语义推出引导视频传播，而基于实体的世界记忆则支持视觉连续性。我们专门构建了一个新的 API World Bench，以评估 38 个任务系列和 1,064 个片段的视频生成中的物理一致性、因果响应和反事实行为。",
+      "titleZh": "HiDream 视频：将物理和因果智能从本地一代推进到代理、可编程和交互式世界",
+      "authors": [
+        "Hao Ai",
+        "Qi Cai",
+        "Jingwen Chen",
+        "Yang Chen",
+        "Chengmin Gao",
+        "Zijian Gong",
+        "Dong Li",
+        "Yehao Li",
+        "Chang Liu",
+        "Tao Mei",
+        "Yingwei Pan",
+        "Yi Peng"
+      ],
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
+      "submitter": "cai-qi",
+      "upvotes": 80,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.22396",
+        "arxiv": "https://arxiv.org/abs/2612.22396",
+        "pdf": "https://arxiv.org/pdf/2612.22396"
       }
     },
     {
@@ -285,153 +365,59 @@
       }
     },
     {
-      "id": "2612.02332",
-      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-      "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.",
-      "summaryZh": "我们介绍 Lumine 2，这是一个开放的多面手代理，可以实时完成完整的现代 AAA 游戏，并概括可见和未见的世界。 Lumine 2 直接从原始像素到键盘和鼠标操作进行操作，将 24 秒的最近历史记录与多分钟的情景历史记录配对。与自定义服务引擎一起，我们的滑动锯齿混合 (SASH) 推理可在任意长的会话中维护这种两个时间尺度的内存，同时在与游戏共享的单个消费级 RTX 5090 GPU 上实时运行。据我们所知，Lumine 2 经过 134 款游戏超过 10,000 小时的游戏训练，是第一个完成现代 AAA 游戏整个主要故事情节的特工，在 23.7 小时内完成《赛博朋克 2077》，在约 23 小时内完成《漫威蜘蛛侠 2》。从一个新的帐户开始，它在 14.3 小时内完成了《原神》的蒙德故事情节。值得注意的是，它还完成了《赛博朋克 2077：幻影自由》资料片的主要故事情节，这是训练期间从未见过的。除了这些游戏之外，Lumine 2 还提供了强大的性能，并在 30 多款跨不同类型的游戏中取得了有意义的进步，包括《魔兽世界》、《黑神话：悟空》、《巫师 3》、《暗黑破坏神 IV》和《死亡搁浅 2》，以及《崩坏：星轨》和《幻刃零》等前所未见的游戏。我们的分析表明，低级控制不再是主要瓶颈；相反，反复出现的失败表明多模式记忆和情境学习是下一个前沿领域。我们公开发布模型权重、游戏玩法数据、训练配方和推理引擎，作为实现连续世界中多模式智能的共享基础。",
-      "titleZh": "Lumine 2：用于完成全长 AAA 游戏的开放式多面手代理",
+      "id": "2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+      "summaryZh": "我们的目标是创造一个不是预先创作的世界，而是随着用户的走到而不断成长的世界。这样一个即时世界必须在用户到达之前创建新区域，响应交互，并在当前视图之外不断发展。视频模型生成真实的细节，但不保留显式的世界状态来保存此类变化，而编码代理可以构建和更新显式的世界，但实际上无法实时建模每个表面和运动。将两者结合起来需要一个接口，代理可以足够快地构建以保持领先于用户，视频模型可以从中学习，但现有的代理（例如粗网格）在线构建速度很慢，并且与真实视频配对进行训练的成本很高。我们的主要见解是，智能体只需要指定对象级空间意图，将详细的几何形状、外观和运动留给视频先验。基于这一见解，我们提出了 JiT-World，这是一种通过 2D 盒子连接编码代理和流视频模型的代理世界模型。代理根据需要为 NPC 构建 3D 盒子和程序，世界引擎执行它们并将盒子在用户的相机下投影为 2D。视频模型从这些 2D 框中生成每个剪辑以及通过相机姿势检索的过去剪辑。由于可以从野外视频中跟踪 2D 框，因此视频模型无需昂贵的 3D 注释或场景重建即可学习这一点。实验表明，JiT-World 将按需世界构建、持续的用户和 NPC 交互以及视线外动态带入一个持续探索的世界，而视频模型和编码代理都无法单独实现这一目标。通过将世界构建和行为委托给编码代理，将视觉实现委托给视频模型，JiT-World 可以直接从这两个方面的未来进展中受益，更强大的代理可以构建更丰富、更具交互性的世界，而更强大的视频模型则可以使其更加真实。",
+      "titleZh": "即时世界：无论你走到哪里，代理世界模型都会增长",
       "authors": [
-        "Weihao Tan",
-        "Zhiyuan Hu",
-        "Bairen Yi",
-        "Longtao Zheng",
-        "Yuze Ma",
-        "Wentao Zhang",
-        "Liyuan Tan",
-        "Rundong Wang",
-        "Huihui Li",
-        "Qi Xiong",
-        "Rui Huang",
-        "Hongnan Ma"
-      ],
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-      "submitter": "zhiyuanhucs",
-      "upvotes": 15,
-      "urls": {
-        "hf": "https://huggingface.co/papers/2612.02332",
-        "arxiv": "https://arxiv.org/abs/2612.02332",
-        "pdf": "https://arxiv.org/pdf/2612.02332"
-      }
-    },
-    {
-      "id": "2612.04209",
-      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
-      "summary": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral boxes, estimates page geometry for rectification and orders elements by jointly modeling successor and precedence relations. The recognition data are rebuilt around rare characters, ethnic-minority scripts, complex tables and formulas through decontaminated mining, consensus labeling, targeted synthesis and error-driven iteration. PaddleOCR-VL-1.8 scores 97.44 on OmniDocBench v1.6, 94.67 on Real5-OmniDocBench, 91.02 on the 17-language MDPBench and 91.18 on Wild-OmniDocBench, the highest among the specialized OCR models and general-purpose multimodal models we evaluate. It also ranks first on in-house tests of tables, ancient books, rare characters, text lines and text detection, reaches 0.868 (1-CER) on CMLOCRBench, eight Chinese ethnic-minority languages (strongest baseline 0.703), and parses 4.34 pages per second on a single A100 GPU, the fastest among the systems we time.",
-      "summaryZh": "PaddleOCR-VL-1.8保留了PaddleOCR-VL系列的两阶段设计和0.9B识别模型，并针对遗留的错误：拍照和变形的页面上的布局错误，以及识别器很少看到的长尾内容。其新的布局模型 PP-DocLayoutV4 可预测四边形框、估计页面几何形状以进行校正，并通过联合建模后继关系和优先关系对元素进行排序。通过去污染挖掘、共识标记、定向合成和错误驱动迭代，围绕生僻字、少数民族文字、复杂表格和公式重建识别数据。 PaddleOCR-VL-1.8 在 OmniDocBench v1.6 上得分为 97.44，在 Real5-OmniDocBench 上得分为 94.67，在 17 种语言的 MDPBench 上得分为 91.02，在 Wild-OmniDocBench 上得分为 91.18，是我们评估的专业 OCR 模型和通用多模态模型中最高的。它还在表格、古籍、生僻字、文本行和文本检测的内部测试中排名第一，在 CMLOCRBench、八种中国少数民族语言（最强基线 0.703）上达到 0.868（1-CER），在单个 A100 GPU 上每秒解析 4.34 页，是我们测试的系统中最快的。",
-      "titleZh": "PaddleOCR-VL-1.8：文档解析的准确性更高、推理速度更快、语言覆盖范围更广",
-      "authors": [
-        "Cheng Cui",
-        "Zhichao Liu",
-        "Yubo Zhang",
-        "Mengjie Wang",
-        "Jiyu Zhuang",
-        "Yizhan Huang",
-        "Changda Zhou",
-        "Yannian Fu",
-        "Qunyi Xie",
-        "Xiaolong Ma",
-        "Hongbin Zhang",
-        "Yi Yang"
-      ],
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
-      "submitter": "ChengCui",
-      "upvotes": 20,
-      "urls": {
-        "hf": "https://huggingface.co/papers/2612.04209",
-        "arxiv": "https://arxiv.org/abs/2612.04209",
-        "pdf": "https://arxiv.org/pdf/2612.04209"
-      }
-    },
-    {
-      "id": "2407.16741",
-      "title": "OpenDevin: An Open Platform for AI Software Developers as Generalist\n  Agents",
-      "summary": "Software is one of the most powerful tools that we humans have at our\ndisposal; it allows a skilled programmer to interact with the world in complex\nand profound ways. At the same time, thanks to improvements in large language\nmodels (LLMs), there has also been a rapid development in AI agents that\ninteract with and affect change in their surrounding environments. In this\npaper, we introduce OpenDevin, a platform for the development of powerful and\nflexible AI agents that interact with the world in similar ways to those of a\nhuman developer: by writing code, interacting with a command line, and browsing\nthe web. We describe how the platform allows for the implementation of new\nagents, safe interaction with sandboxed environments for code execution,\ncoordination between multiple agents, and incorporation of evaluation\nbenchmarks. Based on our currently incorporated benchmarks, we perform an\nevaluation of agents over 15 challenging tasks, including software engineering\n(e.g., SWE-Bench) and web browsing (e.g., WebArena), among others. Released\nunder the permissive MIT license, OpenDevin is a community project spanning\nacademia and industry with more than 1.3K contributions from over 160\ncontributors and will improve going forward.",
-      "summaryZh": "软件是我们人类拥有的最强大的工具之一\n处置；它允许熟练的程序员与复杂的世界进行交互\n和深刻的方法。同时得益于大语言的改进\n模型（法学硕士），人工智能代理也得到了快速发展，\n与周围环境的变化相互作用并影响其变化。在这个\n论文中，我们介绍了 OpenDevin，一个用于开发功能强大且\n灵活的人工智能代理，以类似于人类的方式与世界互动\n人类开发人员：通过编写代码、与命令行交互和浏览\n网络。我们描述了该平台如何允许实施新的\n代理，与沙盒环境安全交互以执行代码，\n多个主体之间的协调以及评估的结合\n基准。根据我们目前纳入的基准，我们执行\n对代理进行超过 15 项挑战性任务的评估，包括软件工程\n（例如，SWE-Bench）和网页浏览（例如，WebArena）等。已发布\n在 MIT 许可下，OpenDevin 是一个社区项目，涵盖\n学术界和工业界超过 160 人做出了超过 1,300 份贡献\n贡献者并将继续改进。",
-      "titleZh": "OpenDevin：面向多面手的人工智能软件开发人员的开放平台\n  代理商",
-      "authors": [
-        "Xingyao Wang",
-        "Boxuan Li",
-        "Yufan Song",
-        "Frank F. Xu",
-        "Xiangru Tang",
-        "Mingchen Zhuge",
-        "Jiayi Pan",
-        "Yueqi Song",
-        "Bowen Li",
-        "Jaskirat Singh",
-        "Hoang H. Tran",
-        "Fuqiang Li"
-      ],
-      "publishedAt": "2024-07-23T17:50:43.000Z",
-      "submittedOnDailyAt": "2024-07-25T00:00:00.000Z",
-      "submitter": "akhaliq",
-      "upvotes": 89,
-      "urls": {
-        "hf": "https://huggingface.co/papers/2407.16741",
-        "arxiv": "https://arxiv.org/abs/2407.16741",
-        "pdf": "https://arxiv.org/pdf/2407.16741"
-      }
-    },
-    {
-      "id": "2612.13700",
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
-      "summaryZh": "除了低延迟和高保真服装渲染之外，流式虚拟试穿框架还需要对用户服装交互进行建模（例如打开夹克、提起引擎盖），以更好地反映人们在实践中试穿衣服的方式。在这项工作中，我们展示了 WearAct，一个流式、高质量、交互式试穿框架。首先，我们开发了一个高效的管道，构建由源视频、服装图像和具有丰富交互内容的目标视频组成的训练三元组。其次，我们设计了一种多任务训练范例，有利于视频虚拟试穿和其他相关任务（图像试穿、一般视频编辑等）。第三，为了优化交互响应，我们提出了事件引导的流式强化学习，该学习探索交互事件附近的分叉推出，不仅基于当前块计算奖励，还考虑未来的轨迹。我们还推出了 WearAct-Bench，这是一个衡量服装保真度、长期一致性和交互正确性的基准。实验结果表明，WearAct 在公共基准和我们提出的基准上都实现了最先进的性能。项目页面：https://taobaotmall-algorithmproducts.github.io/wearact/",
-      "titleZh": "WearAct：流媒体、高质量和交互式视频虚拟试穿",
-      "authors": [
-        "Mengting Chen",
-        "Zuan Gao",
-        "Taihang Hu",
-        "Yefeng Shen",
-        "Xingjian Wang",
-        "Zhao Wang",
-        "Zhengtao Wu",
-        "Hao Yan",
-        "Ge Wu",
-        "Hao Sun",
-        "Tao Liu",
-        "Yaqi Cai"
-      ],
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "submittedOnDailyAt": "2026-12-09T00:00:00.000Z",
-      "submitter": "TaobaoTmall-AlgorithmProducts",
-      "upvotes": 33,
-      "urls": {
-        "hf": "https://huggingface.co/papers/2612.13700",
-        "arxiv": "https://arxiv.org/abs/2612.13700",
-        "pdf": "https://arxiv.org/pdf/2612.13700"
-      }
-    },
-    {
-      "id": "2612.22396",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
-      "summaryZh": "视频生成智能不仅取决于视觉保真度，还取决于忠实的物理动力学和因果后果。本报告介绍了一系列 HiDream Video 模型，即 HiDream-O1-Video 和 HiDream-A1，作为实现这一目标的补充途径。 HiDream-O1-Video 通过结构、分布和偏好层面的多级因果绑定来开发学习事件的连贯性：事件编排、同步视听监督下的本地​​文本-视频-音频生成，以及具有多模式奖励的扩散强化学习。支持1080p内容自适应5--20秒生成，以89.74的总分位列VBench排行榜第一。在Artificial Analysis的图像到视频领域，HiDream-O1-Video-1.1在没有音频的情况下排名第四（1131 Elo），在有音频的情况下排名第九（1129 Elo）。 HiDream-A1 将相同的目标扩展到代理、可编程和交互式世界。编码代理构建可执行环境，并修改实体状态、物理参数和行为规则。连续的干预更新了持久的世界状态。语义推出引导视频传播，而基于实体的世界记忆则支持视觉连续性。我们专门构建了一个新的 API World Bench，以评估 38 个任务系列和 1,064 个片段的视频生成中的物理一致性、因果响应和反事实行为。",
-      "titleZh": "HiDream 视频：将物理和因果智能从本地一代推进到代理、可编程和交互式世界",
-      "authors": [
-        "Hao Ai",
-        "Qi Cai",
-        "Jingwen Chen",
-        "Yang Chen",
-        "Chengmin Gao",
-        "Zijian Gong",
-        "Dong Li",
-        "Yehao Li",
-        "Chang Liu",
-        "Tao Mei",
-        "Yingwei Pan",
-        "Yi Peng"
+        "Canyu Zhao",
+        "Xunzhi Xiang",
+        "Zhu Yu",
+        "Wenbo Hu",
+        "Kunhao Liu",
+        "Hao Chen",
+        "Mingyu Liu",
+        "Weijie Wang",
+        "Hua Geng",
+        "Duochao Shi",
+        "Liyang Li",
+        "Ying Shan"
       ],
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
-      "submitter": "cai-qi",
-      "upvotes": 34,
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "submitter": "Canyu",
+      "upvotes": 58,
       "urls": {
-        "hf": "https://huggingface.co/papers/2612.22396",
-        "arxiv": "https://arxiv.org/abs/2612.22396",
-        "pdf": "https://arxiv.org/pdf/2612.22396"
+        "hf": "https://huggingface.co/papers/2612.22951",
+        "arxiv": "https://arxiv.org/abs/2612.22951",
+        "pdf": "https://arxiv.org/pdf/2612.22951"
+      }
+    },
+    {
+      "id": "2610.11287",
+      "title": "REMORY: Learning Residual Memory for Context Compaction",
+      "summary": "Long-horizon agents compact their history to continue within a finite context window, but a textual summary alone may not support every subsequent decision. We introduce REMORY, a neural memory network that supplements the summary with a bounded sequence of soft memory tokens. Given the history and summary, the network learns to generate tokens that help a frozen LLM approximate the continuation it would produce with the full history. The tokens are conditioned on the summary and appended after it, forming an analogue of a residual connection along the sequence dimension. On SummHay, REMORY improves source attribution at nearly unchanged insight coverage and approaches the full-context joint score using only 5.2% of the input positions. Across long-horizon agent benchmarks, Qwen3.8-27B and GLM-5.3-Flash show consistent gains with residual memory. Both models also exhibit substantially fewer repeated tool outputs and tool errors on BrowseComp and Terminal-Bench 2.1.",
+      "summaryZh": "长视野智能体会压缩其历史记录，以便在有限的上下文窗口内继续运行，但仅靠文本摘要可能无法支持每个后续决策。我们引入 REMORY，这是一种神经记忆网络，它用软记忆标记的有界序列来补充摘要。给定历史记录和摘要，网络学习生成令牌，帮助冻结的 LLM 近似其使用完整历史记录生成的延续。标记以摘要为条件并附加在摘要之后，形成沿序列维度的剩余连接的类似物。在 SummHay 上，REMORY 在几乎不变的洞察覆盖范围内改进了源归因，并仅使用 5.2% 的输入位置接近全上下文联合得分。在长期代理基准测试中，Qwen3.8-27B 和 GLM-5.3-Flash 在剩余内存方面表现出一致的增益。两个模型在 BrowseComp 和 Terminal-Bench 2.1 上的重复工具输出和工具错误也显着减少。",
+      "titleZh": "REMORY：学习残余记忆以进行上下文压缩",
+      "authors": [
+        "Hanchen Xia",
+        "Baoyou Chen",
+        "Yutang Ge",
+        "Naihao Deng",
+        "Senqiao Yang",
+        "Zilong Dong",
+        "Weihao Yuan",
+        "Siyu Zhu"
+      ],
+      "publishedAt": "2026-10-08T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-10-09T00:00:00.000Z",
+      "submitter": "mocoV3",
+      "upvotes": 35,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2610.11287",
+        "arxiv": "https://arxiv.org/abs/2610.11287",
+        "pdf": "https://arxiv.org/pdf/2610.11287"
       }
     }
   ]
