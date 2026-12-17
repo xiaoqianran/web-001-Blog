@@ -1,8 +1,8 @@
 {
   "source": "content/feeds.json",
   "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
-  "fetchedAt": "2026-12-16T23:43:50.147Z",
-  "date": "2026-12-16",
+  "fetchedAt": "2026-12-17T04:19:40.050Z",
+  "date": "2026-12-17",
   "feedCount": 3,
   "itemCount": 50,
   "locale": {
@@ -17,71 +17,126 @@
       "url": "https://hnrss.org/frontpage",
       "home": "https://news.ycombinator.com/",
       "group": "community",
-      "fetchedAt": "2026-12-16T23:43:07.041Z",
+      "fetchedAt": "2026-12-17T04:18:56.820Z",
       "count": 20,
       "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=50929378",
+          "title": "A woman buried in France 23k years ago carried Siberian DNA",
+          "titleZh": "2.3万年前埋在法国的一名妇女携带西伯利亚DNA",
+          "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+          "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\n\n Comments URL: https://news.ycombinator.com/item?id=50929378\n\n Points: 14\n\n # Comments: 2",
+          "summaryZh": "文章网址：https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\n\n 评论网址：https://news.ycombinator.com/item?id=50929378\n\n 积分：14\n\n # 评论: 2",
+          "publishedAt": "2026-12-17T01:49:38.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50929378",
+          "author": "zeristor"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50928992",
+          "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+          "titleZh": "PgBouncer 1.26.2 修复了 10 个 CVE，包括使用密码“MD5”登录",
+          "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+          "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x\n\n Comments URL: https://news.ycombinator.com/item?id=50928992\n\n Points: 71\n\n # Comments: 9",
+          "summaryZh": "文章网址：https://www.pgbouncer.org/changelog.html#pgbouncer-126x\n\n 评论网址：https://news.ycombinator.com/item?id=50928992\n\n 积分：71\n\n # 评论: 9",
+          "publishedAt": "2026-12-17T01:12:08.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50928992",
+          "author": "wondersky"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50928210",
+          "title": "Linux privilege escalation on every kernel from v4.20",
+          "titleZh": "从 v4.20 开始，每个内核上的 Linux 权限提升",
+          "link": "https://seclists.org/oss-sec/2026/q4/1214",
+          "summary": "Article URL: https://seclists.org/oss-sec/2026/q4/1214\n\n Comments URL: https://news.ycombinator.com/item?id=50928210\n\n Points: 189\n\n # Comments: 62",
+          "summaryZh": "文章网址：https://seclists.org/oss-sec/2026/q4/1214\n\n 评论网址：https://news.ycombinator.com/item?id=50928210\n\n 积分：189\n\n # 评论: 62",
+          "publishedAt": "2026-12-17T00:04:32.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50928210",
+          "author": "MarcScott"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50927987",
+          "title": "CU scientists discover first new land mammal from the US in 8 decades",
+          "titleZh": "科罗拉多大学科学家在美国发现了8年来第一个新的陆地哺乳动物",
+          "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+          "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades\n\n Comments URL: https://news.ycombinator.com/item?id=50927987\n\n Points: 55\n\n # Comments: 4",
+          "summaryZh": "文章网址：https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades\n\n 评论网址：https://news.ycombinator.com/item?id=50927987\n\n 积分：55\n\n # 评论: 4",
+          "publishedAt": "2026-12-16T23:45:36.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50927987",
+          "author": "caminanteblanco"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50927980",
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "titleZh": "告诉 HN：加拿大刚刚通过了破坏隐私的 C-22 法案，公司正在离开",
+          "link": "https://news.ycombinator.com/item?id=50927980",
+          "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret. This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada. The bill was opposed by all opposing parties in Canada’s legislature. https://ccla.org/take-action/civil-liberties-alerts/bill-c-2... https://windscribe.com/blog/windscribe-is-leaving-canada/\n\n Comments URL: https://news.ycombinator.com/item?id=50927980\n\n Points: 669\n\n # Comments: 270",
+          "summaryZh": "根据加拿大公民自由协会的说法，该法案允许政府在未经司法授权的情况下命令任何数字服务（您的消息应用程序、智能家居设备、笔记本电脑或手机）在其产品中内置监控工具，并且公司可能被迫跟踪每个人的位置、他们与谁互动以及他们使用什么应用程序，并将所有信息保留最多 6 个月。不需要司法授权，这些义务可以秘密施加。就在同一天，政府建议公民保留现金和物资，以防人工智能驱动的网络攻击渗透并摧毁关键企业和基础设施。作为回应，加拿大 VPN 提供商 Windscribe 宣布他们不遵守规定并退出加拿大。该法案遭到加拿大立法机关所有反对党的反对。 https://ccla.org/take-action/civil-liberties-alerts/bill-c-2... https://windscribe.com/blog/windscribe-is-leaving-canada/\n\n 评论网址：https://news.ycombinator.com/item?id=50927980\n\n 积分：669\n\n # 评论：270",
+          "publishedAt": "2026-12-16T23:44:46.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50927980",
+          "author": "slopinthebag"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50927814",
+          "title": "I don't want your goddamn Claude output",
+          "titleZh": "我不想要你该死的克劳德输出",
+          "link": "https://news.ycombinator.com/item?id=50927814",
+          "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make sense?” Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conversation. “Is there anything here we should act on?” Oh you want me to verify your multiple pages of bullshit? What makes you think your Claude gets to assign me work? We’re going in the wrong direction here.\n\n Comments URL: https://news.ycombinator.com/item?id=50927814\n\n Points: 1157\n\n # Comments: 520",
+          "summaryZh": "天哪，这么多人用他们的克劳德生成的文字墙轰炸我，简直要把我活埋了。不，您能够将一两句话串在一起并作为提示发送，这一事实并不能使您成为专家或在任何事情上都有用处。我不想看到你他妈的克劳德输出，就像你是一个两岁的孩子自豪地指着厕所里的便便一样。 “这有道理吗？”滚蛋吧。如果你不明白克劳德写的内容，你甚至不应该参与对话。 “这里有什么我们应该采取行动的吗？”哦，你想让我验证你的多页废话吗？你凭什么认为你的克劳德可以给我分配工作？我们在这里走错了方向。\n\n 评论网址：https://news.ycombinator.com/item?id=50927814\n\n 积分：1157\n\n # 评论: 520",
+          "publishedAt": "2026-12-16T23:28:40.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50927814",
+          "author": "pupppet"
+        },
         {
           "id": "https://news.ycombinator.com/item?id=50927560",
           "title": "Show HN: I'm 80 and built a wisdom playground with AI",
           "titleZh": "Show HN：我80岁了，用AI打造智慧游乐场",
           "link": "https://wisdomtable.ai/",
-          "summary": "Article URL: https://wisdomtable.ai/\n\n Comments URL: https://news.ycombinator.com/item?id=50927560\n\n Points: 13\n\n # Comments: 1",
-          "summaryZh": "文章网址：https://wisdomtable.ai/\n\n 评论网址：https://news.ycombinator.com/item?id=50927560\n\n 积分：13\n\n # 评论: 1",
+          "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and one thing to carry with you. The replies are imagined by AI from each person's real teachings and way of speaking. They're not quotes, and the site says so. I think of it as an invitation to go and read the real words. Under the hood it's one HTML page on GitHub Pages, with a small Cloudflare Worker that calls Claude. There are no accounts, no ads and nothing stored. It's free; I cover the AI costs as a gift. The few people I've shown it to have found it fun, and sometimes moving. I'd love to hear what you'd ask it, who's missing from the table, and where it falls short.\n\n Comments URL: https://news.ycombinator.com/item?id=50927560\n\n Points: 173\n\n # Comments: 39",
+          "summaryZh": "嗨，HN。我今年 80 岁了。在漫长的一生中，我一直是一名裁缝，与人共同创立了田纳西州的农场社区和图书出版公司，并花了 60 年的时间在铃木 Roshi 的传承中修行禅宗。我不是程序员。我在 iPad 上与 Claude 讨论了几个月的时间，完成了这个项目。这个想法很简单：提出一个真正的问题，从 79 个声音中选择最多 10 个声音（佛陀、耶稣、马库斯·奥勒留、汉娜·阿伦特、弗洛伊德、玛丽·奥利弗、临终关怀护士、你的祖母……）或添加你自己最喜欢的声音，然后他们一起回答，互相点头或轻轻地表示不同。你可以询问后续人员，让一个声音“告诉我更多”，或者总结一下表格：意见一致的地方，不同的地方，以及你要随身携带的一件事。答案是人工智能根据每个人的真实教义和说话方式想象出来的。它们不是引文，网站也是这么说的。我认为这是一个邀请，让我们去阅读真正的文字。在底层，它是 GitHub Pages 上的一个 HTML 页面，其中有一个名为 Claude 的小型 Cloudflare Worker。没有帐户，没有广告，也没有存储任何内容。它是免费的；我将人工智能费用作为礼物支付。我向少数人展示过它，他们都觉得它很有趣，有时甚至很感人。我很想听听你会问什么，桌子上缺少谁，以及它的不足之处。\n\n 评论网址：https://news.ycombinator.com/item?id=50927560\n\n 积分：173\n\n # 评论: 39",
           "publishedAt": "2026-12-16T23:02:25.000Z",
           "comments": "https://news.ycombinator.com/item?id=50927560",
           "author": "pmandelstein"
         },
         {
-          "id": "https://news.ycombinator.com/item?id=50926021",
-          "title": "OpenCode – Degraded Performance",
-          "titleZh": "OpenCode – 性能下降",
-          "link": "https://opencode.ai/status/",
-          "summary": "Article URL: https://opencode.ai/status/\n\n Comments URL: https://news.ycombinator.com/item?id=50926021\n\n Points: 20\n\n # Comments: 7",
-          "summaryZh": "文章网址：https://opencode.ai/status/\n\n 评论网址：https://news.ycombinator.com/item?id=50926021\n\n 积分：20\n\n # 评论: 7",
-          "publishedAt": "2026-12-16T20:58:30.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50926021",
-          "author": "skram"
+          "id": "https://news.ycombinator.com/item?id=50926931",
+          "title": "Windscribe Is Leaving Canada",
+          "titleZh": "Windscribe 即将离开加拿大",
+          "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+          "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/\n\n Comments URL: https://news.ycombinator.com/item?id=50926931\n\n Points: 132\n\n # Comments: 16",
+          "summaryZh": "文章网址：https://windscribe.com/blog/windscribe-is-leaving-canada/\n\n 评论网址：https://news.ycombinator.com/item?id=50926931\n\n 积分：132\n\n # 评论: 16",
+          "publishedAt": "2026-12-16T22:05:48.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50926931",
+          "author": "sdko"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50925648",
           "title": "Muse Ember 1.1",
           "titleZh": "缪斯灰烬 1.1",
           "link": "https://dev.meta.ai/models/muse-ember",
-          "summary": "Article URL: https://dev.meta.ai/models/muse-ember\n\n Comments URL: https://news.ycombinator.com/item?id=50925648\n\n Points: 95\n\n # Comments: 35",
-          "summaryZh": "文章网址：https://dev.meta.ai/models/muse-ember\n\n 评论网址：https://news.ycombinator.com/item?id=50925648\n\n 积分：95\n\n # 评论: 35",
+          "summary": "Article URL: https://dev.meta.ai/models/muse-ember\n\n Comments URL: https://news.ycombinator.com/item?id=50925648\n\n Points: 145\n\n # Comments: 64",
+          "summaryZh": "文章网址：https://dev.meta.ai/models/muse-ember\n\n 评论网址：https://news.ycombinator.com/item?id=50925648\n\n 积分：145\n\n # 评论: 64",
           "publishedAt": "2026-12-16T20:31:53.000Z",
           "comments": "https://news.ycombinator.com/item?id=50925648",
           "author": "nthypes"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50925475",
-          "title": "Evaluating AI agents on open-ended computer architecture design",
-          "titleZh": "在开放式计算机架构设计上评估人工智能代理",
-          "link": "https://arxiv.org/abs/2612.21142",
-          "summary": "Article URL: https://arxiv.org/abs/2612.21142\n\n Comments URL: https://news.ycombinator.com/item?id=50925475\n\n Points: 7\n\n # Comments: 0",
-          "summaryZh": "文章网址：https://arxiv.org/abs/2612.21142\n\n 评论网址：https://news.ycombinator.com/item?id=50925475\n\n 积分：7\n\n # 评论: 0",
-          "publishedAt": "2026-12-16T20:19:19.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50925475",
-          "author": "wangbr145"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50925298",
           "title": "Gemini Live 1 and Gemini Live Duplex 1",
           "titleZh": "Gemini Live 1 和 Gemini Live Duplex 1",
           "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n\n Comments URL: https://news.ycombinator.com/item?id=50925298\n\n Points: 193\n\n # Comments: 80",
-          "summaryZh": "文章网址：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n\n 评论网址：https://news.ycombinator.com/item?id=50925298\n\n 积分：193\n\n # 评论: 80",
+          "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n\n Comments URL: https://news.ycombinator.com/item?id=50925298\n\n Points: 258\n\n # Comments: 103",
+          "summaryZh": "文章网址：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n\n 评论网址：https://news.ycombinator.com/item?id=50925298\n\n 积分：258\n\n # 评论: 103",
           "publishedAt": "2026-12-16T20:07:25.000Z",
           "comments": "https://news.ycombinator.com/item?id=50925298",
           "author": "acossta"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50925154",
-          "title": "Own Your Phone Initiative",
-          "titleZh": "拥有你的手机计划",
+          "title": "Own Your Phone",
+          "titleZh": "拥有你的手机",
           "link": "https://www.ownyourphone.org/",
-          "summary": "Article URL: https://www.ownyourphone.org/\n\n Comments URL: https://news.ycombinator.com/item?id=50925154\n\n Points: 525\n\n # Comments: 173",
-          "summaryZh": "文章网址：https://www.ownyourphone.org/\n\n 评论网址：https://news.ycombinator.com/item?id=50925154\n\n 积分：525\n\n # 评论: 173",
+          "summary": "Article URL: https://www.ownyourphone.org/\n\n Comments URL: https://news.ycombinator.com/item?id=50925154\n\n Points: 813\n\n # Comments: 247",
+          "summaryZh": "文章网址：https://www.ownyourphone.org/\n\n 评论网址：https://news.ycombinator.com/item?id=50925154\n\n 积分：813\n\n # 评论：247",
           "publishedAt": "2026-12-16T19:58:25.000Z",
           "comments": "https://news.ycombinator.com/item?id=50925154",
           "author": "todsacerdoti"
@@ -91,8 +146,8 @@
           "title": "Upcoming Critical PHP Security Release",
           "titleZh": "即将发布的关键 PHP 安全版本",
           "link": "https://www.php.net/archive/2026.php",
-          "summary": "Article URL: https://www.php.net/archive/2026.php\n\n Comments URL: https://news.ycombinator.com/item?id=50925121\n\n Points: 25\n\n # Comments: 7",
-          "summaryZh": "文章网址：https://www.php.net/archive/2026.php\n\n 评论网址：https://news.ycombinator.com/item?id=50925121\n\n 积分：25\n\n # 评论: 7",
+          "summary": "Article URL: https://www.php.net/archive/2026.php\n\n Comments URL: https://news.ycombinator.com/item?id=50925121\n\n Points: 173\n\n # Comments: 106",
+          "summaryZh": "文章网址：https://www.php.net/archive/2026.php\n\n 评论网址：https://news.ycombinator.com/item?id=50925121\n\n 积分：173\n\n # 评论: 106",
           "publishedAt": "2026-12-16T19:56:01.000Z",
           "comments": "https://news.ycombinator.com/item?id=50925121",
           "author": "xd"
@@ -102,30 +157,19 @@
           "title": "Xorg-Server 26.1.0",
           "titleZh": "Xorg 服务器 26.1.0",
           "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-          "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html\n\n Comments URL: https://news.ycombinator.com/item?id=50925118\n\n Points: 119\n\n # Comments: 33",
-          "summaryZh": "文章网址：https://lists.x.org/archives/xorg-announce/2026-December/003775.html\n\n 评论网址：https://news.ycombinator.com/item?id=50925118\n\n 积分：119\n\n # 评论: 33",
+          "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html\n\n Comments URL: https://news.ycombinator.com/item?id=50925118\n\n Points: 147\n\n # Comments: 69",
+          "summaryZh": "文章网址：https://lists.x.org/archives/xorg-announce/2026-December/003775.html\n\n 评论网址：https://news.ycombinator.com/item?id=50925118\n\n 积分：147\n\n # 评论: 69",
           "publishedAt": "2026-12-16T19:55:58.000Z",
           "comments": "https://news.ycombinator.com/item?id=50925118",
           "author": "marmight"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50924795",
-          "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-          "titleZh": "ClickHouse：添加`KDB`表引擎和`kdb`表函数",
-          "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-          "summary": "Article URL: https://github.com/ClickHouse/ClickHouse/pull/140426\n\n Comments URL: https://news.ycombinator.com/item?id=50924795\n\n Points: 33\n\n # Comments: 15",
-          "summaryZh": "文章网址：https://github.com/ClickHouse/ClickHouse/pull/140426\n\n 评论网址：https://news.ycombinator.com/item?id=50924795\n\n 积分：33\n\n # 评论: 15",
-          "publishedAt": "2026-12-16T19:34:37.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50924795",
-          "author": "tosh"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50924548",
           "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
           "titleZh": "点击“不允许”并没有阻止应用程序访问 iOS 中的相机",
           "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-          "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\n\n Comments URL: https://news.ycombinator.com/item?id=50924548\n\n Points: 278\n\n # Comments: 78",
-          "summaryZh": "文章网址：https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\n\n 评论网址：https://news.ycombinator.com/item?id=50924548\n\n 积分：278\n\n # 评论: 78",
+          "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\n\n Comments URL: https://news.ycombinator.com/item?id=50924548\n\n Points: 375\n\n # Comments: 103",
+          "summaryZh": "文章网址：https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\n\n 评论网址：https://news.ycombinator.com/item?id=50924548\n\n 积分：375\n\n # 评论: 103",
           "publishedAt": "2026-12-16T19:19:40.000Z",
           "comments": "https://news.ycombinator.com/item?id=50924548",
           "author": "MrFinch"
@@ -133,10 +177,10 @@
         {
           "id": "https://news.ycombinator.com/item?id=50924467",
           "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-          "titleZh": "Alpöge-Anon-Claude 提出的 41 条定理之外的进一步定理",
+          "titleZh": "Alpöge-Anon-Claude 提出的 41 条以外的进一步定理",
           "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-          "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\n\n Comments URL: https://news.ycombinator.com/item?id=50924467\n\n Points: 119\n\n # Comments: 72",
-          "summaryZh": "文章网址：https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\n\n 评论网址：https://news.ycombinator.com/item?id=50924467\n\n 积分：119\n\n # 评论: 72",
+          "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\n\n Comments URL: https://news.ycombinator.com/item?id=50924467\n\n Points: 138\n\n # Comments: 99",
+          "summaryZh": "文章网址：https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\n\n 评论网址：https://news.ycombinator.com/item?id=50924467\n\n 积分：138\n\n #评论：99",
           "publishedAt": "2026-12-16T19:15:05.000Z",
           "comments": "https://news.ycombinator.com/item?id=50924467",
           "author": "throwway262515"
@@ -146,8 +190,8 @@
           "title": "The end of Anna's Archive",
           "titleZh": "安娜档案馆的终结",
           "link": "https://annas-archive.gl/",
-          "summary": "Article URL: https://annas-archive.gl/\n\n Comments URL: https://news.ycombinator.com/item?id=50924202\n\n Points: 1974\n\n # Comments: 446",
-          "summaryZh": "文章网址：https://annas-archive.gl/\n\n 评论网址：https://news.ycombinator.com/item?id=50924202\n\n 积分：1974\n\n # 评论: 446",
+          "summary": "Article URL: https://annas-archive.gl/\n\n Comments URL: https://news.ycombinator.com/item?id=50924202\n\n Points: 2574\n\n # Comments: 633",
+          "summaryZh": "文章网址：https://annas-archive.gl/\n\n 评论网址：https://news.ycombinator.com/item?id=50924202\n\n 积分：2574\n\n # 评论: 633",
           "publishedAt": "2026-12-16T18:58:40.000Z",
           "comments": "https://news.ycombinator.com/item?id=50924202",
           "author": "jarboot"
@@ -155,10 +199,10 @@
         {
           "id": "https://news.ycombinator.com/item?id=50923985",
           "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-          "titleZh": "Redis 确认违规：26 个客户数据库的 8.4 MB 备份被盗",
+          "titleZh": "Redis 确认数据泄露：26 个客户数据库的 8.4 MB 备份被盗",
           "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-          "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/\n\n Comments URL: https://news.ycombinator.com/item?id=50923985\n\n Points: 217\n\n # Comments: 62",
-          "summaryZh": "文章网址：https://redis.io/blog/security-incident-redis-development-systems-122026/\n\n 评论网址：https://news.ycombinator.com/item?id=50923985\n\n 积分：217\n\n # 评论: 62",
+          "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/\n\n Comments URL: https://news.ycombinator.com/item?id=50923985\n\n Points: 298\n\n # Comments: 79",
+          "summaryZh": "文章网址：https://redis.io/blog/security-incident-redis-development-systems-122026/\n\n 评论网址：https://news.ycombinator.com/item?id=50923985\n\n 积分：298\n\n # 评论: 79",
           "publishedAt": "2026-12-16T18:45:47.000Z",
           "comments": "https://news.ycombinator.com/item?id=50923985",
           "author": "wondersky"
@@ -168,22 +212,11 @@
           "title": "SDR32 – A Modern RTL-SDR Alternative",
           "titleZh": "SDR32 – 现代 RTL-SDR 替代方案",
           "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-          "summary": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative\n\n Comments URL: https://news.ycombinator.com/item?id=50923155\n\n Points: 101\n\n # Comments: 33",
-          "summaryZh": "文章网址：https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative\n\n 评论网址：https://news.ycombinator.com/item?id=50923155\n\n 积分：101\n\n # 评论: 33",
+          "summary": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative\n\n Comments URL: https://news.ycombinator.com/item?id=50923155\n\n Points: 144\n\n # Comments: 38",
+          "summaryZh": "文章网址：https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative\n\n 评论网址：https://news.ycombinator.com/item?id=50923155\n\n 积分：144\n\n # 评论: 38",
           "publishedAt": "2026-12-16T17:54:12.000Z",
           "comments": "https://news.ycombinator.com/item?id=50923155",
           "author": "zdw"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50922922",
-          "title": "LoomNano: Three tiny transformers you can train from scratch",
-          "titleZh": "LoomNano：三个可以从头开始训练的微型变压器",
-          "link": "https://github.com/kaicianflone/LoomNano",
-          "summary": "Article URL: https://github.com/kaicianflone/LoomNano\n\n Comments URL: https://news.ycombinator.com/item?id=50922922\n\n Points: 80\n\n # Comments: 9",
-          "summaryZh": "文章网址：https://github.com/kaicianflone/LoomNano\n\n 评论网址：https://news.ycombinator.com/item?id=50922922\n\n 积分：80\n\n # 评论: 9",
-          "publishedAt": "2026-12-16T17:40:07.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50922922",
-          "author": "kfrancesco1"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50922351",
@@ -201,44 +234,11 @@
           "title": "AI undermines decades of research on effective problem solving",
           "titleZh": "人工智能破坏了数十年有效解决问题的研究",
           "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-          "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/\n\n Comments URL: https://news.ycombinator.com/item?id=50921804\n\n Points: 332\n\n # Comments: 148",
-          "summaryZh": "文章网址：https://www.fast.ai/posts/2026-12-09-problem-finding/\n\n 评论网址：https://news.ycombinator.com/item?id=50921804\n\n 积分：332\n\n # 评论: 148",
+          "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/\n\n Comments URL: https://news.ycombinator.com/item?id=50921804\n\n Points: 410\n\n # Comments: 183",
+          "summaryZh": "文章网址：https://www.fast.ai/posts/2026-12-09-problem-finding/\n\n 评论网址：https://news.ycombinator.com/item?id=50921804\n\n 积分：410\n\n # 评论: 183",
           "publishedAt": "2026-12-16T16:23:17.000Z",
           "comments": "https://news.ycombinator.com/item?id=50921804",
           "author": "eigenBasis"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50921788",
-          "title": "Allstate has been attacked almost continuously by AI tools",
-          "titleZh": "Allstate 几乎不断受到 AI 工具的攻击",
-          "link": "https://www.allstate.com/serviceupdate",
-          "summary": "Article URL: https://www.allstate.com/serviceupdate\n\n Comments URL: https://news.ycombinator.com/item?id=50921788\n\n Points: 387\n\n # Comments: 298",
-          "summaryZh": "文章网址：https://www.allstate.com/serviceupdate\n\n 评论网址：https://news.ycombinator.com/item?id=50921788\n\n 积分：387\n\n # 评论：298",
-          "publishedAt": "2026-12-16T16:22:03.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50921788",
-          "author": "deroe"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50921547",
-          "title": "Gemini Titanium",
-          "titleZh": "双子座钛金",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\n Comments URL: https://news.ycombinator.com/item?id=50921547\n\n Points: 613\n\n # Comments: 293",
-          "summaryZh": "文章网址：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\n 评论网址：https://news.ycombinator.com/item?id=50921547\n\n 积分：613\n\n # 评论：293",
-          "publishedAt": "2026-12-16T16:03:28.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50921547",
-          "author": "acossta"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50921498",
-          "title": "What's using all my System Data on iOS?",
-          "titleZh": "什么在使用我在 iOS 上的所有系统数据？",
-          "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-          "summary": "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data\n\n Comments URL: https://news.ycombinator.com/item?id=50921498\n\n Points: 69\n\n # Comments: 18",
-          "summaryZh": "文章网址：https://sebastian.io/blog/tracking-ios-storage-system-data\n\n 评论网址：https://news.ycombinator.com/item?id=50921498\n\n 积分：69\n\n # 评论: 18",
-          "publishedAt": "2026-12-16T16:00:10.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50921498",
-          "author": "skimberk1"
         }
       ]
     },
@@ -248,7 +248,7 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "home": "https://arxiv.org/list/cs.AI/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-12-16T23:43:07.576Z",
+      "fetchedAt": "2026-12-17T04:18:57.381Z",
       "count": 15,
       "items": [
         {
@@ -257,7 +257,7 @@
           "titleZh": "由法学硕士驱动的证据约束多代理框架，用于具有闭环设计分析验证的可审计机械设计",
           "link": "https://arxiv.org/abs/2612.22966",
           "summary": "arXiv:2612.22966v1 Announce Type: new\nAbstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
-          "summaryZh": "arXiv:2612.22966v1 公告类型：新\n摘要：为了解决将大语言模型（LLM）代理应用于长周期机械设计的问题，例如通过检索增强生成（RAG）检索的知识没有作为计算先决条件强制执行，通过对话历史记录工程状态的不可靠表示，由于缺乏参数更改的依赖感知故障机制而传播过时的结果，以及依赖于脆弱提示而不是代码级执行的过程标准，本文提出了一种基于 LLM 的证据约束多代理框架支持可审核的机械设计。该框架引入了一种建设性的可审计范式，包括三个相互关联的机制：证据接纳规则，要求每个参数在下游传播之前携带来源、理由、基本原理和生命周期状态；依赖性感知递归失败机制，在输入更改时递归地将受影响的计算和几何数据标记为过期；代码级别的硬编码门控机制，拒绝工具层无效或不完整的操作。主设计代理协调 CAD 建模和 CAE 分析代理，通过 MCP 桥驱动 Autodesk Inventor 和 ANSYS Workbench。冻结参数被编译到建模合约中，从结构上防止无效数据生成几何图形。该方法的有效性通过四个机构实验和两个工程案例研究得到验证。递归故障机制将过时值的下游泄漏减少了 86.9%，且没有任何误报。代码级门控机制将错误工具执行序列的成功率从 9.2% 降低到 2.6%。两种情况都实现了Inventor和ANSYS之间的闭环集成，并且具有完整的参数可追溯性。",
+          "summaryZh": "arXiv:2612.22966v1 公告类型：新\n摘要：为了解决将大语言模型（LLM）代理应用于长周期机械设计的问题，例如通过检索增强生成（RAG）检索的知识没有作为计算先决条件强制执行，通过对话历史记录工程状态的不可靠表示，由于缺乏参数更改的依赖感知故障机制而传播过时的结果，以及依赖于脆弱提示而不是代码级执行的过程标准，本文提出了一种基于 LLM 的证据约束多代理框架支持可审核的机械设计。该框架引入了一种建设性的可审计范式，包括三个相互关联的机制：证据接纳规则，要求每个参数在下游传播之前携带来源、理由、基本原理和生命周期状态；依赖性感知递归故障机制，在输入更改时递归地将受影响的计算和几何数据标记为过期；代码级别的硬编码门控机制，拒绝工具层无效或不完整的操作。主设计代理协调 CAD 建模和 CAE 分析代理，通过 MCP 桥驱动 Autodesk Inventor 和 ANSYS Workbench。冻结参数被编译到建模合约中，从结构上防止无效数据生成几何图形。该方法的有效性通过四个机构实验和两个工程案例研究得到验证。递归故障机制将过时值的下游泄漏减少了 86.9%，且没有任何误报。代码级门控机制将错误工具执行序列的成功率从 9.2% 降低到 2.6%。两种情况都实现了Inventor和ANSYS之间的闭环集成，并且具有完整的参数可追溯性。",
           "publishedAt": "2026-12-16T05:00:00.000Z",
           "comments": null,
           "author": "Haoxuan Liu, Mingjiu Yang, Yaxuan Bo, Xuesong Shen, Liyuan Jiang, Ming Kong"
@@ -279,7 +279,7 @@
           "titleZh": "超越完成任务：将特工的成就与他们的看法和行为脱钩",
           "link": "https://arxiv.org/abs/2612.22981",
           "summary": "arXiv:2612.22981v1 Announce Type: new\nAbstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while preserving the initial scenarios, game rules, and goals. Across five evaluated models, changing the interface changes the winner---even though every model improves. On the 45 paired tasks, GPT-6 Sol leads GUI execution at 84.4\\%, yet its improved text score of 86.7\\% ranks last among the five models; DeepSeek V4.1 Flash rises from 75.6\\% to lead in text at 95.6\\%. These aggregate gains also conceal opposing task-level effects: every model improves on Net, whereas four of five decline on Fifteen. The interface therefore shapes both the challenge agents face and the strengths the benchmark rewards.",
-          "summaryZh": "arXiv:2612.22981v1 公告类型：新\n摘要：任务完成和基于视觉的界面控制是计算机使用代理相关但又不同的目标。当代理在计算机任务中失败时，仅结果并不能揭示困难是否在于解决任务或与其界面交互。我们引入了 ScreenPlay，这是来自 6 个原生开源游戏项目的 90 项任务的基准测试，具有屏幕截图观察、键盘和鼠标控制以及原生结果验证。对于 45 项任务，我们还提供自然语言状态和有界符号动作，同时保留初始场景、游戏规则和目标。在五个评估的模型中，改变界面就改变了获胜者——尽管每个模型都有所改进。在 45 个配对任务中，GPT-6 Sol 以 84.4\\% 领先 GUI 执行，但其改进的文本得分为 86.7\\%，在五个模型中排名垫底； DeepSeek V4.1 Flash 在文本方面从 75.6% 上升至 95.6%。这些总体收益还掩盖了相反的任务级影响：每个模型在 Net 上都有所提高，而在 15 上，五分之四的模型都下降了。因此，界面决定了代理所面临的挑战和基准奖励的优势。",
+          "summaryZh": "arXiv:2612.22981v1 公告类型：新\n摘要：任务完成和基于视觉的界面控制是计算机使用代理相关但又不同的目标。当代理在计算机任务中失败时，仅结果并不能揭示困难是否在于解决任务或与其界面交互。我们引入了 ScreenPlay，这是来自 6 个原生开源游戏项目的 90 项任务的基准测试，具有屏幕截图观察、键盘和鼠标控制以及原生结果验证。对于 45 项任务，我们还提供自然语言状态和有界符号动作，同时保留初始场景、游戏规则和目标。在五个评估的模型中，改变界面就改变了获胜者——尽管每个模型都有所改进。在 45 个配对任务中，GPT-6 Sol 以 84.4\\% 领先 GUI 执行，但其改进的文本得分为 86.7\\%，在五个模型中排名垫底； DeepSeek V4.1 Flash 在文本方面从 75.6% 上升至 95.6%。这些总体收益还掩盖了相反的任务级影响：每个模型在 Net 上都有所提高，而在 15 上，五分之四的模型都下降了。因此，该界面既决定了代理所面临的挑战，也决定了基准奖励的优势。",
           "publishedAt": "2026-12-16T05:00:00.000Z",
           "comments": null,
           "author": "Luyang Si, Dongsheng Ma, Zhixiong Han, Leyi Pan, Lijie Wen"
@@ -334,7 +334,7 @@
           "titleZh": "像 Jev 一样快速决策：剖析多模态医学推理的系统一建模",
           "link": "https://arxiv.org/abs/2612.23041",
           "summary": "arXiv:2612.23041v1 Announce Type: new\nAbstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generating arbitrary text. Yet modern vision-language models (VLMs) typically approach these problems through autoregressive (AR) generation, producing an answer token by token before mapping it back to a decision. The emerging System One paradigm like Typesafe's Jev offers a different approach: when the possible outcomes are known, models can make the decision directly. However, these design choices have not been systematically disentangled for multimodal medical decision making under shared backbones, tasks, and evaluation conditions. We present Medical SysOne, a controlled empirical study of this design space across seven medical QA and VQA benchmarks. Rather than treating generation and direct decision models as two endpoints, we progressively examine what is gained by removing autoregressive decoding, learning specifically for decision making, adapting the underlying model, and ultimately moving from autoregressive to non-autoregressive (NAR) decision models. We further investigate how model confidence can support selective answering and abstention at inference time. Our study reveals that moving from generation to direct medical decisions is not a single-step improvement: choices that benefit efficiency do not necessarily produce the best predictions, and choices that improve accuracy do not always yield more reliable confidence. The resulting trade-offs also change across text and vision tasks and between AR and NAR models. These findings challenge the assumption that there is a single best route to System One medical reasoning and instead expose a set of design choices governing when generation can be removed, when decision-specific learning helps, and when a model should answer at all.",
-          "summaryZh": "arXiv:2612.23041v1 公告类型：新\n摘要：许多医疗决策自然是有界限的：在诊断替代方案中进行选择、回答结构化临床问题或在预定义的结果中进行选择不需要生成任意文本。然而，现代视觉语言模型 (VLM) 通常通过自回归 (AR) 生成来解决这些问题，在将其映射回决策之前逐个生成答案标记。新兴的 System One 范式（例如 Typesafe 的 Jev）提供了一种不同的方法：当已知可能的结果时，模型可以直接做出决策。然而，这些设计选择尚未在共享主干、任务和评估条件下系统地理清多模式医疗决策。我们提出了 Medical SysOne，这是一项针对该设计空间的受控实证研究，涉及七个医疗 QA 和 VQA 基准。我们没有将生成模型和直接决策模型视为两个端点，而是逐步检查通过删除自回归解码、专门学习决策、调整底层模型以及最终从自回归模型转向非自回归（NAR）决策模型所获得的成果。我们进一步研究模型置信度如何支持推理时的选择性回答和弃权。我们的研究表明，从一代到直接医疗决策的转变并不是一步一步的改进：有利于效率的选择不一定会产生最佳的预测，而提高准确性的选择并不总是会产生更可靠的信心。由此产生的权衡也会随着文本和视觉任务以及 AR 和 NAR 模型之间的变化而变化。这些发现挑战了系统一医学推理存在单一最佳途径的假设，而是揭示了一组设计选择，这些设计选择决定何时可以删除生成、何时特定于决策的学习有帮助以及何时模型应该回答。",
+          "summaryZh": "arXiv:2612.23041v1 公告类型：新\n摘要：许多医疗决策自然是有界限的：在诊断替代方案中进行选择、回答结构化临床问题或在预定义的结果中进行选择不需要生成任意文本。然而，现代视觉语言模型 (VLM) 通常通过自回归 (AR) 生成来解决这些问题，在将其映射回决策之前逐个生成答案标记。新兴的 System One 范式（例如 Typesafe 的 Jev）提供了一种不同的方法：当已知可能的结果时，模型可以直接做出决策。然而，这些设计选择尚未在共享主干、任务和评估条件下系统地理清多模式医疗决策。我们提出了 Medical SysOne，这是针对七个医学 QA 和 VQA 基准的设计空间的受控实证研究。我们没有将生成模型和直接决策模型视为两个端点，而是逐步检查通过删除自回归解码、专门学习决策、调整底层模型以及最终从自回归模型转向非自回归（NAR）决策模型所获得的成果。我们进一步研究模型置信度如何支持推理时的选择性回答和弃权。我们的研究表明，从一代到直接医疗决策的转变并不是一步一步的改进：有利于效率的选择不一定会产生最佳的预测，而提高准确性的选择并不总是会产生更可靠的信心。由此产生的权衡也会随着文本和视觉任务以及 AR 和 NAR 模型之间的变化而变化。这些发现挑战了系统一医学推理存在单一最佳途径的假设，而是揭示了一组设计选择，这些设计选择决定何时可以删除生成、何时特定于决策的学习有帮助以及何时模型应该回答。",
           "publishedAt": "2026-12-16T05:00:00.000Z",
           "comments": null,
           "author": "Raza Imam, Dwarikanath Mahapatra, Mohammad Yaqub"
@@ -367,7 +367,7 @@
           "titleZh": "Global Fidelity 隐藏队列流失：评估压缩树集成以进行回顾性欺诈审查",
           "link": "https://arxiv.org/abs/2612.23208",
           "summary": "arXiv:2612.23208v1 Announce Type: new\nAbstract: Fraud systems compress boosted tree ensembles to reduce scoring cost, but analysts can review only a small fraction of incoming transactions. Compression is often assessed by label agreement or the area under the receiver operating characteristic curve (AUC), neither of which directly measures changes in the cases sent for review. We compare seven compression strategies on retrospective e-commerce and card-transaction windows using queue fidelity (QF): the fraction of the original review queue retained at a fixed capacity. On the first chronological split, truncated models retain at least 98.7% label agreement while changing up to 52% of review cases; a second split shows changes of up to 68%. Nine full models retrained with different seeds change about 3% of the e-commerce queue and 13% of the card queue without compression. Distillation generally preserves more cases at small model sizes; retained trees or small retrained models lead at larger sizes. In an exploratory selection analysis, adding QF to conventional model selection changed the chosen model in 39 of 48 dependent comparisons. Later-window QF rose in 31 of them, significantly in 22 under unadjusted pointwise 95% intervals, and fell in 7, never significantly; 16 of the 39 changed choices used larger models. Recall non-inferiority held in all 17 changed e-commerce comparisons but in only 7 of 22 on the card data. Exact-QF tree selection generally keeps more of the later queue than a smooth surrogate fitted on sampled rows. These findings support reporting queue overlap, fraud recall, scoring cost, and retraining variation when compressing fraud models.",
-          "summaryZh": "arXiv:2612.23208v1 公告类型：新\n摘要：欺诈系统压缩增强树集合以降低评分成本，但分析师只能审查传入交易的一小部分。压缩通常通过标签一致性或受试者工作特征曲线下面积 (AUC) 进行评估，这两者都不能直接测量送审病例的变化。我们使用队列保真度 (QF) 比较了追溯电子商务和卡交易窗口的七种压缩策略：以固定容量保留的原始审核队列的比例。在第一次按时间顺序划分时，截断模型保留了至少 98.7% 的标签一致性，同时更改了高达 52% 的评论案例；第二次分割显示变化高达 68%。使用不同种子重新训练的 9 个完整模型在未压缩的情况下改变了约 3% 的电子商务队列和 13% 的卡队列。蒸馏通常可以在小模型尺寸下保存更多的情况；保留的树木或经过重新训练的小型模型在尺寸较大时领先。在探索性选择分析中，将 QF 添加到传统模型选择中改变了 48 个相关比较中的 39 个所选择的模型。其中 31 家的后期窗口 QF 上升，其中 22 家在未调整的逐点 95% 区间下显着上升，7 家下降，但从未显着； 39 个更改选项中的 16 个使用了更大的型号。回想一下，所有 17 项更改的电子商务比较中都具有非劣效性，但在 22 项信用卡数据比较中，只有 7 项具有非劣效性。与在采样行上拟合的平滑代理相比，精确 QF 树选择通常会保留更多的后续队列。这些发现支持在压缩欺诈模型时报告队列重叠、欺诈召回、评分成本和再训练变化。",
+          "summaryZh": "arXiv:2612.23208v1 公告类型：新\n摘要：欺诈系统压缩增强树集合以降低评分成本，但分析师只能审查传入交易的一小部分。压缩通常通过标签一致性或受试者工作特征曲线下面积 (AUC) 进行评估，这两者都不能直接测量送审病例的变化。我们使用队列保真度 (QF) 比较了追溯电子商务和卡交易窗口的七种压缩策略：以固定容量保留的原始审核队列的比例。在第一次按时间顺序划分时，截断模型保留了至少 98.7% 的标签一致性，同时更改了高达 52% 的评论案例；第二次分割显示变化高达 68%。使用不同种子重新训练的 9 个完整模型在未压缩的情况下改变了约 3% 的电子商务队列和 13% 的卡队列。蒸馏通常可以在小模型尺寸下保存更多的情况；保留的树木或经过重新训练的小型模型在尺寸较大时领先。在探索性选择分析中，将 QF 添加到传统模型选择中改变了 48 个相关比较中的 39 个所选择的模型。其中 31 个项目的后期窗口 QF 上升，其中 22 个项目在未调整的逐点 95% 区间下显着上升，7 个项目的后期 QF 下降，但从未显着下降； 39 个更改选项中的 16 个使用了更大的型号。回想一下，所有 17 项更改的电子商务比较中都具有非劣效性，但在 22 项信用卡数据比较中，只有 7 项具有非劣效性。与在采样行上拟合的平滑代理相比，精确 QF 树选择通常会保留更多的后续队列。这些发现支持在压缩欺诈模型时报告队列重叠、欺诈召回、评分成本和再训练变化。",
           "publishedAt": "2026-12-16T05:00:00.000Z",
           "comments": null,
           "author": "Zhaoyi Li, Chuhong Xu, Hang Xiao, Kainan Zhou, Lu Yi, Janet Sung, Gangzhen Qian"
@@ -424,7 +424,7 @@
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "home": "https://arxiv.org/list/cs.LG/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-12-16T23:43:08.008Z",
+      "fetchedAt": "2026-12-17T04:18:57.818Z",
       "count": 15,
       "items": [
         {
@@ -455,7 +455,7 @@
           "titleZh": "自回归变压器的深度潜态传播",
           "link": "https://arxiv.org/abs/2612.23076",
           "summary": "arXiv:2612.23076v1 Announce Type: new\nAbstract: We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token to near the input of the next alongside causal self-attention. To train DLSP without distorting its sequential forward trajectory, we compare a parallel W-term Neumann backward solver (Neumann-4) and a batched exact reverse-time BPTT baseline (Reverse-BPTT) against an identical stateless control (NoState) across 35M and 125M models trained on 20B tokens. Carrying a latent state lowers pretraining perplexity by 10.5%-12.4%, carries that gain through instruction tuning, and improves 125M zero-shot accuracy by up to +1.28 pp at no additional per-token decode compute, at the cost of slower prompt prefill and per-step training. During initial constant-LR pretraining, higher token efficiency offsets solver overhead, requiring 13% fewer total training FLOPs to match NoState's Stage-0 loss and reaching wall-clock parity at 125M on RTX 5090 runs (1.04x projected on RTX 4090). Compared to exact Reverse-BPTT, Neumann-4 matches validation loss while running over 2x faster per full-context step (1.7x-1.9x end-to-end on packed runs) with less than half the peak memory. At inference, zero-retraining parallel Picard iteration accelerates single-prompt prefill by up to 20x. Finally, we discuss the alignment-monitoring risk posed by carrying continuous latent states across tokens outside the discrete text stream.",
-          "summaryZh": "arXiv:2612.23076v1 公告类型：新\n摘要：我们介绍了深度潜在状态传播（DLSP），这是一种双宽度 Prelude-Core-Coda 自回归 Transformer，它将连续潜在状态直接从一个 token 的输出附近传递到下一个 token 的输入附近，同时具有因果自注意力。为了在不扭曲其顺序前向轨迹的情况下训练 DLSP，我们将并行 W 项 Neumann 后向求解器 (Neumann-4) 和批量精确反向时间 BPTT 基线 (Reverse-BPTT) 与在 20B 令牌上训练的 35M 和 125M 模型上的相同无状态控制 (NoState) 进行比较。携带潜在状态可将预训练困惑度降低 10.5%-12.4%，通过指令调整实现该增益，并在无需额外的每个令牌解码计算的情况下将 125M 零样本精度提高高达 +1.28 pp，但代价是提示预填充和每步训练速度较慢。在初始恒定 LR 预训练期间，更高的令牌效率抵消了求解器开销，需要减少 13% 的总训练 FLOP 才能匹配 NoState 的 Stage-0 损失，并在 RTX 5090 运行上达到 125M 的挂钟奇偶校验（RTX 4090 上预计为 1.04 倍）。与精确的 Reverse-BPTT 相比，Neumann-4 匹配验证损失，同时每个全上下文步骤的运行速度快 2 倍以上（打包运行时端到端速度为 1.7 倍至 1.9 倍），而峰值内存不到一半。推理时，零再训练并行 Picard 迭代将单提示预填充速度提高了 20 倍。最后，我们讨论了在离散文本流外部跨令牌携带连续潜在状态所带来的对齐监控风险。",
+          "summaryZh": "arXiv:2612.23076v1 公告类型：新\n摘要：我们介绍了深度潜在状态传播（DLSP），这是一种双宽度 Prelude-Core-Coda 自回归 Transformer，它将连续潜在状态直接从一个 token 的输出附近传递到下一个 token 的输入附近，同时具有因果自注意力。为了在不扭曲其顺序前向轨迹的情况下训练 DLSP，我们将并行 W 项 Neumann 后向求解器 (Neumann-4) 和批量精确反向时间 BPTT 基线 (Reverse-BPTT) 与在 20B 令牌上训练的 35M 和 125M 模型上的相同无状态控制 (NoState) 进行比较。携带潜在状态可将预训练困惑度降低 10.5%-12.4%，通过指令调整实现该增益，并在无需额外的每个令牌解码计算的情况下将 125M 零样本精度提高高达 +1.28 pp，但代价是提示预填充和每步训练速度较慢。在初始恒定 LR 预训练期间，更高的令牌效率抵消了求解器开销，需要减少 13% 的总训练 FLOP 才能匹配 NoState 的 Stage-0 损失，并在 RTX 5090 运行上达到 125M 的挂钟奇偶校验（RTX 4090 上预计为 1.04 倍）。与精确的 Reverse-BPTT 相比，Neumann-4 匹配验证损失，同时每个全上下文步骤的运行速度快 2 倍以上（打包运行时端到端速度为 1.7 倍至 1.9 倍），而峰值内存不到一半。推理时，零再训练并行 Picard 迭代可将单提示预填充速度提高高达 20 倍。最后，我们讨论了在离散文本流外部跨令牌携带连续潜在状态所带来的对齐监控风险。",
           "publishedAt": "2026-12-16T05:00:00.000Z",
           "comments": null,
           "author": "Tobias Kerner"
