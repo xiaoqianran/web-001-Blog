@@ -1,0 +1,424 @@
+{
+  "source": "huggingface.co/api/daily_papers",
+  "attribution": "Data from Hugging Face Daily Papers (community curation). All rights belong to the original authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-17T14:52:30.408Z",
+  "date": "2026-12-17",
+  "sort": "trending",
+  "count": 15,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "papers": [
+    {
+      "id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "summaryZh": "惨痛的教训认为，我们在人工智能系统中构建的知识最初会有所帮助，但最终会被通用方法所超越。我们表明，这一教训现在已经涉及到代理安全带。主流工具代表模型决定了很多事情——提示规定了如何处理任务，工具套件和超时确定了如何行动，阈值压缩决定了要记住什么——并且每一个这样的决定都是在模型看到任务之前确定的。对于较弱的模型，这些预设是一个拐杖；对于前沿模型来说，它们变成了一个笼子。我们推出了 Freehand，这是一种建立在一个规则之上的通用工具：给模型一个外壳、它自己的内存和一个仪表，然后让它决定其他一切。 Freehand 跨越五个领域和三个前沿模型系列，同时性能更好、更便宜且更快。它在所有 11 种设置中比每个模型（Codex、Claude Code 和 Gemini CLI）的第一方工具的得分平均高出 5.1 分，成本降低 49%，并且平均运行速度最快：在受控的并排重新运行中，其他每个工具的时间要长 17-62%。它还优于 OpenCode、Pi、DeepSeek Harness 和仅 bash 的 Harness，但仍修复了其工作流程和超时，而对于较低层的模型，第一方 Harness 再次获胜。随着模型变得越来越强大，最好的工具就是决定性最小的工具。代码：https://github.com/microsoft/FreeHand",
+      "titleZh": "写意：特工安全带的惨痛教训",
+      "authors": [
+        "Zezi Zeng",
+        "Yuke Zhao",
+        "Muzhao Tian",
+        "Yifan Yang",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Bohan Zhuang",
+        "Jihua Zhu",
+        "Chong Luo"
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+      "submitter": "Yif29",
+      "upvotes": 124,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.02442",
+        "arxiv": "https://arxiv.org/abs/2612.02442",
+        "pdf": "https://arxiv.org/pdf/2612.02442"
+      }
+    },
+    {
+      "id": "2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+      "summaryZh": "语言通过字符传达含义，图像和视频捕捉像素的外观和运动，音频将声音记录为波形。在这些表示中，只有语言在单词和短语层面具有明确的语义。多模态模型通常将视觉和听觉信号压缩为潜在表示，然后学习将它们与语言对齐。为了弥合不同表示中的语义差距，我们提出将可执行代码作为共享表示。它的元素指定要渲染的内容并公开控制结果的参数。基于这一见解，我们引入了 Qwen-SVG，它将视觉、语言和音频生成统一在一个代码生成问题中。 CodeLanguage 将多语言文本表示为排版字符或书法轮廓。 CodeImage 用路径和渐变描述对象，CodeVideo 指定这些对象如何移动。为了将语音、音效和音乐纳入同一代码文档中，我们引入了 CodeAudio，这是一种基于改进的离散余弦变换的紧凑表示形式。 JavaScript 渲染器根据代码中存储的量化余弦系数、可调增益和频带能量合成波形。通过九项任务，我们演示了通用代码生成公式如何支持统一的多模式生成。主页链接为https://github.com/QwenLM/Qwen-SVG",
+      "titleZh": "Qwen-SVG：通过纯代码表示统一视觉-语言-音频生成",
+      "authors": [
+        "Zekai Zhang",
+        "Yanran Zhang",
+        "Shengming Yin",
+        "Kun Yan",
+        "Xiao Xu",
+        "Dayiheng Liu",
+        "Bo Zheng",
+        "Chenfei Wu"
+      ],
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+      "submitter": "Yanran21",
+      "upvotes": 94,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.15631",
+        "arxiv": "https://arxiv.org/abs/2612.15631",
+        "pdf": "https://arxiv.org/pdf/2612.15631"
+      }
+    },
+    {
+      "id": "2607.26056",
+      "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
+      "summary": "Forward latent world models predict how actions change a scene, but recover actions for a desired change only through expensive test-time search. We introduce INTACT (INtent-To-ACTion), an end-to-end JEPA that turns action-labeled, reward-free trajectories into a deployable intent-to-action interface. Each transition supplies physical intent z_{t+1}-z_t, while a future goal supplies deployment intent sg(z_g)-z_t. The architecture is isomorphic between the local and goal motion-intent backbone-input graphs through an identical four-slot grammar and shared parameters, and between supported local and goal motion-intent families through action-law semantics induced by the same predictor rather than pointwise latent equality. INTACT also provides intact transfer from RGB evidence to action-effective latent intent coordinates and from intent families to their corresponding action-law families. Asymmetric endpoint gradients ground physical successors and fix future goals as anchors, joining representation learning and control without pointwise latent matching or globally linear dynamics. The resulting coordinates support a robust distributional action law: its conditional mean serves directly as a search-free policy, while sampling remains available for diversity or optional verification. On the four official LeWM tasks, one-epoch, zero-search models reach 85.78\\%, 100.00\\%, 97.67\\%, and 97.89\\% success. Optional local CEM centered on the Direct plan reaches 96.86\\% macro success using 384 instead of 9,000 candidate sequences, reducing sampling by 23.44times while improving pure CEM by 16.00 points. One shared four-task encoder reaches 89.39\\% E5 Direct macro and improves every task over jointly trained LeWM, while predicted--expert action-family kNN tracks Direct success at r=0.954. Direct inference takes 2.9--5.5 ms.",
+      "summaryZh": "前向潜在世界模型预测动作如何改变场景，但只能通过昂贵的测试时搜索来恢复所需变化的动作。我们引入了 INTACT（INtent-To-ACTion），这是一种端到端的 JEPA，它将带有动作标记的、无奖励的轨迹转变为可部署的意图到动作界面。每个转变提供物理意图 z_{t+1}-z_t，而未来目标提供部署意图 sg(z_g)-z_t。该架构通过相同的四槽语法和共享参数在本地和目标运动意图主干输入图之间是同构的，并且通过由相同预测器而不是逐点潜在相等引起的动作法则语义在支持的本地和目标运动意图族之间是同构的。 INTACT 还提供从 RGB 证据到行动有效的潜在意图坐标以及从意图族到相应的行动法族的完整转移。非对称端点梯度奠定了物理后继者的基础，并将未来目标固定为锚点，加入表示学习和控制，无需逐点潜在匹配或全局线性动态。由此产生的坐标支持强大的分布行动法则：其条件均值直接用作免搜索策略，而采样仍然可用于多样性或可选验证。在四项官方 LeWM 任务上，一周期、零搜索模型的成功率分别为 85.78\\%、100.00\\%、97.67\\% 和 97.89\\%。以 Direct 计划为中心的可选本地 CEM 使用 384 个而不是 9,000 个候选序列达到了 96.86% 的宏观成功率，减少了 23.44 倍的采样，同时将纯 CEM 提高了 16.00 点。一个共享的四任务编码器达到 89.39\\% E5 Direct 宏，并在联合训练的 LeWM 上改进了每项任务，而预测的专家动作系列 kNN 在 r=0.954 处跟踪 Direct 成功。直接推理需要 2.9--5.5 ms。",
+      "titleZh": "INTACT：无搜索世界模型的同构意图行动学习",
+      "authors": [
+        "Junhan Sun",
+        "Hao Zhao",
+        "Guofeng Zhang"
+      ],
+      "publishedAt": "2026-07-28T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-07-31T00:00:00.000Z",
+      "submitter": "DavidSunok",
+      "upvotes": 16,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2607.26056",
+        "arxiv": "https://arxiv.org/abs/2607.26056",
+        "pdf": "https://arxiv.org/pdf/2607.26056"
+      }
+    },
+    {
+      "id": "2508.02739",
+      "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "summary": "The success of large-scale pre-training paradigm, exemplified by Large\nLanguage Models (LLMs), has inspired the development of Time Series Foundation\nModels (TSFMs). However, their application to financial candlestick (K-line)\ndata remains limited, often underperforming non-pre-trained architectures.\nMoreover, existing TSFMs often overlook crucial downstream tasks such as\nvolatility prediction and synthetic data generation. To address these\nlimitations, we propose Kronos, a unified, scalable pre-training framework\ntailored to financial K-line modeling. Kronos introduces a specialized\ntokenizer that discretizes continuous market information into token sequences,\npreserving both price dynamics and trade activity patterns. We pre-train Kronos\nusing an autoregressive objective on a massive, multi-market corpus of over 12\nbillion K-line records from 45 global exchanges, enabling it to learn nuanced\ntemporal and cross-asset representations. Kronos excels in a zero-shot setting\nacross a diverse set of financial tasks. On benchmark datasets, Kronos boosts\nprice series forecasting RankIC by 93% over the leading TSFM and 87% over the\nbest non-pre-trained baseline. It also achieves a 9% lower MAE in volatility\nforecasting and a 22% improvement in generative fidelity for synthetic K-line\nsequences. These results establish Kronos as a robust, versatile foundation\nmodel for end-to-end financial time series analysis. Our pre-trained model is\npublicly available at https://github.com/shiyu-coder/Kronos.",
+      "summaryZh": "大规模预训练范式的成功，以 Large 为例\n语言模型（LLM）启发了时间序列基金会的发展\n模型 (TSFM)。然而，它们在金融烛台（K 线）中的应用\n数据仍然有限，通常表现不佳非预先训练的架构。\n此外，现有的 TSFM 常常忽视关键的下游任务，例如\n波动率预测和合成数据生成。为了解决这些\n针对局限性，我们提出了 Kronos，一个统一的、可扩展的预训练框架\n为金融K线建模量身定制。 Kronos 推出了专门的\n标记器将连续的市场信息离散化为标记序列，\n保持价格动态和贸易活动模式。我们预训练 Kronos\n在超过 12 个的庞大、多市场语料库上使用自回归目标\n全球45家交易所十亿K线记录，细致入微\n时间和跨资产表示。 Kronos 擅长零射击设置\n跨越一系列不同的财务任务。在基准数据集上，Kronos 有所提升\n价格系列预测 RankIC 比领先的 TSFM 高 93%，比领先的 TSFM 高 87%\n最佳非预训练基线。它还实现了波动性 MAE 降低 9%\n预测，合成 K 线的生成保真度提高 22%\n序列。这些结果使 Kronos 成为一个强大、多功能的基础\n端到端金融时间序列分析模型。我们的预训练模型是\n可在 https://github.com/shiyu-coder/Kronos 公开获取。",
+      "titleZh": "Kronos：金融市场语言的基础模型",
+      "authors": [
+        "Yu Shi",
+        "Zongliang Fu",
+        "Shuo Chen",
+        "Bohan Zhao",
+        "Wei Xu",
+        "Changshui Zhang",
+        "Jian Li"
+      ],
+      "publishedAt": "2025-08-02T13:15:59.000Z",
+      "submittedOnDailyAt": "2025-08-02T09:15:59.000Z",
+      "submitter": null,
+      "upvotes": 66,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2508.02739",
+        "arxiv": "https://arxiv.org/abs/2508.02739",
+        "pdf": "https://arxiv.org/pdf/2508.02739"
+      }
+    },
+    {
+      "id": "2610.14224",
+      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+      "summary": "LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, open-world tasks are typically unseen during the harness design phase and novel at test time, leaving no ground-truth verifiers to reliably guide online harness edits. Second, the RSI process remains highly task-specific and fails to generalize to novel scenarios. We introduce Harness^2, a plug-and-play, recursive agent harnessing framework that addresses these challenges through two connected levels of recursion. Task-level recursion refines the current task's harness using a contrastive Propose-Probe-Compose step that reliably guides edits without ground-truth verifiers, and can be scaled further via parallel or sequential recursion. Harnessing-level recursion then extracts experience from these edits to update a continual improvement harness, enabling the agent to better adapt to future tasks. Across three professional benchmarks and four model-harness configurations, a single step consistently improves GLM-5 and Gemini 3.5 Flash over their base harnesses, yielding gains of up to 11.5 points on WorkBuddy-Bench, 4.5 points on JobBench, and 11.8 percentage points on LAB, with further gains as the task-level recursion budget increases.",
+      "summaryZh": "LLM 代理的能力不仅取决于其底层模型，还取决于其执行工具。递归自我改进（RSI）提供了一种有前途的方法来自动改进这些工具。然而，在开放世界环境中部署 RSI 仍然面临两个关键挑战。首先，开放世界任务通常在线束设计阶段是看不见的，并且在测试时是新颖的，因此没有真实的验证者来可靠地指导在线线束编辑。其次，RSI 过程仍然高度特定于任务，无法推广到新场景。我们引入了 Harness^2，这是一个即插即用的递归代理利用框架，它通过两个连接的递归级别来解决这些挑战。任务级递归使用对比性的 Propose-Probe-Compose 步骤来细化当前任务的控制，该步骤可以在没有真实验证器的情况下可靠地指导编辑，并且可以通过并行或顺序递归进一步扩展。然后，利用级递归从这些编辑中提取经验，以更新持续改进的利用，使代理能够更好地适应未来的任务。在三个专业基准测试和四种模型线束配置中，一步即可持续改进 GLM-5 和 Gemini 3.5 Flash 的基本线束，在 WorkBuddy-Bench 上获得高达 11.5 个百分点的收益，在 JobBench 上获得 4.5 个百分点，在 LAB 上获得 11.8 个百分点，并且随着任务级递归预算的增加，收益还会进一步增加。",
+      "titleZh": "Harness^2：开放世界的递归代理利用",
+      "authors": [
+        "Ruiyao Xu",
+        "Yanfei Chen",
+        "Zhongying CuiZhu",
+        "Bhavana Dalvi Mishra",
+        "Yifei Ming",
+        "Han Yu",
+        "Rujun Han",
+        "Chen-Yu Lee",
+        "Tomas Pfister"
+      ],
+      "publishedAt": "2026-10-09T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-10-14T00:00:00.000Z",
+      "submitter": "ruiyaox",
+      "upvotes": 83,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2610.14224",
+        "arxiv": "https://arxiv.org/abs/2610.14224",
+        "pdf": "https://arxiv.org/pdf/2610.14224"
+      }
+    },
+    {
+      "id": "2608.15436",
+      "title": "OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks",
+      "summary": "Frontier AI models have advanced rapidly, but they still struggle with telecom-specific tasks. We present Open Telco (OTel), an open telecom AI resource with derived datasets for retrieval, reranking, instruction tuning, and safety/abstention, plus 30 full-parameter post-trained baselines across embedding, reranking, and language models. The community has already engaged substantially with the resource: as of May 3, 2026, the released models have been downloaded over 16 million times, and the project has received 157+ pieces of media coverage worldwide. Building on prior open telecom datasets and benchmarks, OTel provides documented telecom data sources, held-out evaluation partitions, trained embedding models, rerankers, context-grounded LLMs, and safety/abstention data in one unified resource. OTel post-training improves performance across all three model families: embedding retrieval reaches 93.5% NDCG@10, reranking reaches 0.952 MRR@10, and language-model correctness reaches 88.2%. We release OTel as a reproducible starting point and invite the community to expand the data, improve embedding and reranking models, and build stronger context-grounded telecom LLMs.",
+      "summaryZh": "前沿人工智能模型发展迅速，但在处理电信特定任务方面仍然举步维艰。我们推出了 Open Telco (OTel)，这是一种开放电信 AI 资源，具有用于检索、重新排名、指令调整和安全/弃权的派生数据集，以及跨嵌入、重新排名和语言模型的 30 个全参数后训练基线。社区已经对该资源进行了大量的参与：截至 2026 年 5 月 3 日，已发布的模型下载量已超过 1600 万次，该项目已在全球范围内收到超过 157 条媒体报道。 OTel 以先前的开放电信数据集和基准为基础，在一个统一的资源中提供记录的电信数据源、保留的评估分区、经过训练的嵌入模型、重新排序器、基于上下文的法学硕士以及安全/弃权数据。 OTel 后训练提高了所有三个模型系列的性能：嵌入检索达到 93.5% NDCG@10，重新排序达到 0.952 MRR@10，语言模型正确性达到 88.2%。我们发布 OTel 作为可复制的起点，并邀请社区扩展数据，改进嵌入和重新排名模型，并建立更强大的基于背景的电信法学硕士。",
+      "titleZh": "OTel：为智能网络构建专业领域电信法学硕士基础",
+      "authors": [
+        "Farbod Tavakkoli",
+        "Roderic Paulk",
+        "Jorden Terrazas",
+        "Kenneth Church",
+        "Mark Austin",
+        "Louis Powell",
+        "Gregory Diamos",
+        "Lina Bariah",
+        "Syed Ali Raza Zaidi",
+        "Maryam Hafeez",
+        "Ali Maatouk",
+        "Imtiaz Karim"
+      ],
+      "publishedAt": "2026-08-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-08-14T20:00:00.000Z",
+      "submitter": null,
+      "upvotes": 1,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2608.15436",
+        "arxiv": "https://arxiv.org/abs/2608.15436",
+        "pdf": "https://arxiv.org/pdf/2608.15436"
+      }
+    },
+    {
+      "id": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
+      "summaryZh": "我们推出 Vidu S3，这是一个用于角色交互、视频编辑和代码驱动游戏的模型系列。每个都使用大型混合专家主干，并在消费级 GPU 上实时输出 1080p 视频。 Vidu S3-Avatar 根据语音、文本指令和视觉参考生成角色视频。用户可以要求角色在直播期间移动、处理物体或更换衣服和背景。 Vidu S3-Editing对传入的视频流进行编辑，包括服装变化、风格转换、背景替换、主题替换、本地编辑和视觉效果。 Vidu S3-Game 将游戏描述转变为可玩的世界：代理编写和更新游戏代码，而流视频模型以选定的视觉风格呈现低保真 RGB 游戏玩法。所有三种型号都支持同步左眼和右眼视图以进行空间交互。从 2026 年 12 月 7 日开始，模型权重将在 Hugging Face (https://huggingface.co/GensPI/Vidu-S3) 和 GitHub (https://github.com/shengshu-ai/Vidu-S3) 上提供代码。",
+      "titleZh": "Vidu S3：实时交互、编辑和代码驱动游戏",
+      "authors": [
+        "Jintao Zhang",
+        "Kai Jiang",
+        "Jintao Chen",
+        "Deyuan Liu",
+        "Yaole Wang",
+        "Xu Wang",
+        "Jungang Li",
+        "Zinan Guo",
+        "Qi Jia",
+        "Kunyan Dai",
+        "Xiaohang Wang",
+        "Yangshuai Liu"
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+      "submitter": "jt-zhang",
+      "upvotes": 189,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.05429",
+        "arxiv": "https://arxiv.org/abs/2612.05429",
+        "pdf": "https://arxiv.org/pdf/2612.05429"
+      }
+    },
+    {
+      "id": "2612.24780",
+      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
+      "summaryZh": "我们引入了 Unlimited SVG，这是一种具有 0.5B 活动参数的 3B 专家混合 (MoE) 模型，可将复杂的视觉世界投影到结构化的 SVG 表示中。为了实现这一目标，我们的方法提供了两个核心功能：细粒度的视觉感知和明确的视觉逻辑。通过细粒度的视觉感知，Unlimited SVG 即使在拥挤的场景中也能准确定位视觉元素，捕获画布上的形状、颜色、文本和细线。建立在这种感知的基础上，显式视觉逻辑将视觉元素组织成可解释的图形基元和组合层，使它们的属性和空间关系变得明确。为了开发这些功能，我们采用了质量引导的递归改进框架，该框架结合了基于渲染的验证、正负反馈学习和强化学习。我们进一步引入了 Unlimited SVG Bench，涵盖 15 个视觉类别的 500 张图像，以及 22,796 个细粒度评估问题。 Unlimited SVG 的总体得分为 68.6，优于 Claude Opus 5.5 (46.6) 和 Qwen4 Max (45.8)，仅落后于 GPT-6.2 Astra (77.7) 和 Gemini 4 Carbon (76.4)。项目页面位于~https://unlimited-svg.github.io。",
+      "titleZh": "无限 SVG 作品：Trace On - 将视觉世界投影到 SVG-Anything",
+      "authors": [
+        "Fanfan Liu",
+        "Youyang Yin",
+        "Mingxin Huang",
+        "Jinyue Chen",
+        "Xin Zhao",
+        "Kangheng Lin",
+        "Yichen Zhang",
+        "Zefeng Zhang",
+        "Shuaiyi Nie",
+        "Zhenyu Zhang",
+        "YY"
+      ],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "submitter": "mx262",
+      "upvotes": 8,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.24780",
+        "arxiv": "https://arxiv.org/abs/2612.24780",
+        "pdf": "https://arxiv.org/pdf/2612.24780"
+      }
+    },
+    {
+      "id": "2612.10354",
+      "title": "Nanolize Code with Agents",
+      "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
+      "summaryZh": "现代开源库积累了多年的可选功能、兼容性层和分散的抽象，而代理编写的代码加速了这种增长。这种膨胀增加了认知负担，直接导致编码代理理解、修改和运行代码的代币成本更高。简单地压缩行数并不能消除这种结构混乱。我们提出了 nanolize，它将跨不同领域和编程语言的软件存储库（保留所有功能或选定的子集）重写为紧凑的、行为保留的实现，从而降低了下游代币成本。 nanolize 将重写与验证分开。代理使用原始存储库的行为规范从头开始重写存储库。在测试任何新代码之前，原始存储库上的测试和基线输出将作为行为检查得到加强和冻结，以验证重写是否保留了选定的行为。在包括著名的大型计算机视觉框架 Detectron2 在内的 9 个开源存储库中，nanolize 将以代币衡量的代码大小平均减少了 45.3%，同时通过了所有 715 项冻结行为检查。在涵盖 7 种语言（包括 C、C++、Rust 和 Go）的 14 个额外存储库中，代码大小平均下降了 58.8%，通过了全部 603 项冻结检查。在单独的下游 Detectron2 理解任务中，代理使用重写后的标记比原始标记少 36.5%。",
+      "titleZh": "使用代理纳米化代码",
+      "authors": [
+        "Yukang Chen",
+        "Weian Mao",
+        "Yi Ge",
+        "Tianhe Ren",
+        "Wei Huang",
+        "Bohan Zhang",
+        "Shuai Yang",
+        "Zhengqin Li",
+        "Shaoteng Liu",
+        "Zeming Li",
+        "Haotong Lin",
+        "Xihui Liu"
+      ],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+      "submitter": "AaronHuangWei",
+      "upvotes": 29,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.10354",
+        "arxiv": "https://arxiv.org/abs/2612.10354",
+        "pdf": "https://arxiv.org/pdf/2612.10354"
+      }
+    },
+    {
+      "id": "2610.11287",
+      "title": "REMORY: Learning Residual Memory for Context Compaction",
+      "summary": "Long-horizon agents compact their history to continue within a finite context window, but a textual summary alone may not support every subsequent decision. We introduce REMORY, a neural memory network that supplements the summary with a bounded sequence of soft memory tokens. Given the history and summary, the network learns to generate tokens that help a frozen LLM approximate the continuation it would produce with the full history. The tokens are conditioned on the summary and appended after it, forming an analogue of a residual connection along the sequence dimension. On SummHay, REMORY improves source attribution at nearly unchanged insight coverage and approaches the full-context joint score using only 5.2% of the input positions. Across long-horizon agent benchmarks, Qwen3.8-27B and GLM-5.3-Flash show consistent gains with residual memory. Both models also exhibit substantially fewer repeated tool outputs and tool errors on BrowseComp and Terminal-Bench 2.1.",
+      "summaryZh": "长视野智能体会压缩其历史记录，以便在有限的上下文窗口内继续运行，但仅靠文本摘要可能无法支持每个后续决策。我们引入 REMORY，这是一种神经记忆网络，它用软记忆标记的有界序列来补充摘要。给定历史记录和摘要，网络学习生成令牌，帮助冻结的 LLM 近似其使用完整历史记录生成的延续。标记以摘要为条件并附加在摘要之后，形成沿序列维度的剩余连接的类似物。在 SummHay 上，REMORY 在几乎不变的洞察覆盖范围内改进了源归因，并仅使用 5.2% 的输入位置接近全上下文联合得分。在长期代理基准测试中，Qwen3.8-27B 和 GLM-5.3-Flash 在剩余内存方面表现出一致的增益。两个模型在 BrowseComp 和 Terminal-Bench 2.1 上的重复工具输出和工具错误也显着减少。",
+      "titleZh": "REMORY：学习残余记忆以进行上下文压缩",
+      "authors": [
+        "Hanchen Xia",
+        "Baoyou Chen",
+        "Yutang Ge",
+        "Naihao Deng",
+        "Senqiao Yang",
+        "Zilong Dong",
+        "Weihao Yuan",
+        "Siyu Zhu"
+      ],
+      "publishedAt": "2026-10-08T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-10-09T00:00:00.000Z",
+      "submitter": "mocoV3",
+      "upvotes": 35,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2610.11287",
+        "arxiv": "https://arxiv.org/abs/2610.11287",
+        "pdf": "https://arxiv.org/pdf/2610.11287"
+      }
+    },
+    {
+      "id": "2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
+      "summaryZh": "视频生成智能不仅取决于视觉保真度，还取决于忠实的物理动力学和因果后果。本报告介绍了一系列 HiDream Video 模型，即 HiDream-O1-Video 和 HiDream-A1，作为实现这一目标的补充途径。 HiDream-O1-Video 通过结构、分布和偏好层面的多级因果绑定来开发学习事件的连贯性：事件编排、同步视听监督下的本地​​文本-视频-音频生成，以及具有多模式奖励的扩散强化学习。支持1080p内容自适应5--20秒生成，以89.74的总分位列VBench排行榜第一。在Artificial Analysis的图像到视频领域，HiDream-O1-Video-1.1在没有音频的情况下排名第四（1131 Elo），在有音频的情况下排名第九（1129 Elo）。 HiDream-A1 将相同的目标扩展到代理、可编程和交互式世界。编码代理构建可执行环境，并修改实体状态、物理参数和行为规则。连续的干预更新了持久的世界状态。语义推出引导视频传播，而基于实体的世界记忆则支持视觉连续性。我们专门构建了一个新的 API World Bench，以评估 38 个任务系列和 1,064 个片段的视频生成中的物理一致性、因果响应和反事实行为。",
+      "titleZh": "HiDream 视频：将物理和因果智能从本地一代推进到代理、可编程和交互式世界",
+      "authors": [
+        "Hao Ai",
+        "Qi Cai",
+        "Jingwen Chen",
+        "Yang Chen",
+        "Chengmin Gao",
+        "Zijian Gong",
+        "Dong Li",
+        "Yehao Li",
+        "Chang Liu",
+        "Tao Mei",
+        "Yingwei Pan",
+        "Yi Peng"
+      ],
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
+      "submitter": "cai-qi",
+      "upvotes": 166,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.22396",
+        "arxiv": "https://arxiv.org/abs/2612.22396",
+        "pdf": "https://arxiv.org/pdf/2612.22396"
+      }
+    },
+    {
+      "id": "2412.20138",
+      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "summary": "Significant progress has been made in automated problem-solving using\nsocieties of agents powered by large language models (LLMs). In finance,\nefforts have largely focused on single-agent systems handling specific tasks or\nmulti-agent frameworks independently gathering data. However, the multi-agent\nsystems' potential to replicate real-world trading firms' collaborative\ndynamics remains underexplored. TradingAgents proposes a novel stock trading\nframework inspired by trading firms, featuring LLM-powered agents in\nspecialized roles such as fundamental analysts, sentiment analysts, technical\nanalysts, and traders with varied risk profiles. The framework includes Bull\nand Bear researcher agents assessing market conditions, a risk management team\nmonitoring exposure, and traders synthesizing insights from debates and\nhistorical data to make informed decisions. By simulating a dynamic,\ncollaborative trading environment, this framework aims to improve trading\nperformance. Detailed architecture and extensive experiments reveal its\nsuperiority over baseline models, with notable improvements in cumulative\nreturns, Sharpe ratio, and maximum drawdown, highlighting the potential of\nmulti-agent LLM frameworks in financial trading. TradingAgents is available at\nhttps://github.com/TauricResearch/TradingAgents.",
+      "summaryZh": "使用自动化解决问题取得了重大进展\n由大型语言模型 (LLM) 提供支持的代理协会。在金融领域，\n工作主要集中在处理特定任务的单代理系统或\n多代理框架独立收集数据。然而，多代理\n系统复制现实世界贸易公司协作的潜力\n动力学仍有待探索。 TradingAgents 提出了一种新颖的股票交易方式\n受贸易公司启发的框架，以法学硕士支持的代理为特色\n专业角色，例如基本面分析师、情绪分析师、技术分析师\n具有不同风险状况的分析师和交易员。该框架包括 Bull\n贝尔斯登研究人员评估市场状况，风险管理团队\n监控风险敞口，交易者从辩论中综合见解\n历史数据以做出明智的决策。通过模拟动态，\n协作交易环境，该框架旨在改善交易\n性能。详细的架构和广泛的实验揭示了它的\n优于基线模型，累积显着改进\n回报率、夏普比率和最大回撤，凸显了\n金融交易中的多代理法学硕士框架。交易代理可在\nhttps://github.com/TauricResearch/TradingAgents。",
+      "titleZh": "TradingAgents：多代理LLM金融交易框架",
+      "authors": [
+        "Yijia Xiao",
+        "Edward Sun",
+        "Di Luo",
+        "Wei Wang"
+      ],
+      "publishedAt": "2024-12-28T12:54:06.000Z",
+      "submittedOnDailyAt": "2024-12-28T07:54:06.000Z",
+      "submitter": null,
+      "upvotes": 177,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2412.20138",
+        "arxiv": "https://arxiv.org/abs/2412.20138",
+        "pdf": "https://arxiv.org/pdf/2412.20138"
+      }
+    },
+    {
+      "id": "2610.22732",
+      "title": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+      "summary": "Advances in frontier coding agents have sharply increased the token costs of AI-assisted software engineering. Their token efficiency is typically evaluated on isolated tasks, whereas real-world developers use them to continuously build, update, and maintain large-scale projects. This mismatch motivates us to evaluate agents over sequences of realistic coding tasks, where we find that agents exhibit recurring environment-dependent token costs that existing methods struggle to reduce. To minimize these costs, we introduce TokenEconomizer, an external controller that cuts environment-specific token costs over a sequence of tasks. These cuts come from determining (i) which operational micro-skills to inject, (ii) which persistently irrelevant tools to prune, and (iii) when to intervene in unproductive failure loops. Across Claude Code, Codex, and GitHub Copilot CLI paired with frontier models, TokenEconomizer reduces the average token cost by 18.4-30.9% with comparable task success. Savings hold in every repository under every tested agent-model setting and generalize to diverse domains such as sequential web development and security auditing, where costs fall by 6.4-21.2% depending on task structure. Our work establishes adaptive black-box cost control as a promising direction for reducing token costs of coding agents in realistic settings.",
+      "summaryZh": "前沿编码代理的进步极大地增加了人工智能辅助软件工程的代币成本。它们的代币效率通常是在孤立的任务上评估的，而现实世界的开发人员使用它们来持续构建、更新和维护大型项目。这种不匹配促使我们通过实际编码任务序列来评估智能体，我们发现智能体表现出反复出现的依赖于环境的令牌成本，而现有方法很难降低这种成本。为了最大限度地降低这些成本，我们引入了 TokenEconomizer，这是一个外部控制器，可以降低一系列任务中特定于环境的令牌成本。这些削减来自于确定（i）注入哪些操作微观技能，（ii）修剪哪些持续不相关的工具，以及（iii）何时干预非生产性故障循环。在与前沿模型配对的 Claude Code、Codex 和 GitHub Copilot CLI 中，TokenEconomizer 将平均代币成本降低了 18.4-30.9%，并且任务成功率相当。在每个经过测试的代理模型设置下的每个存储库中都可以节省成本，并推广到不同的领域，例如顺序 Web 开发和安全审计，其中成本下降了 6.4-21.2%，具体取决于任务结构。我们的工作将自适应黑盒成本控制作为降低现实环境中编码代理的令牌成本的一个有希望的方向。",
+      "titleZh": "TokenEconomizer：编码代理的经验驱动黑盒成本控制",
+      "authors": [
+        "Aaron J. Li",
+        "Weijia Xu",
+        "Chandan Singh",
+        "Zixiao Chen",
+        "Jeevana Priya Inala",
+        "Charlotte Siska",
+        "Acar Tamersoy",
+        "Bin Yu",
+        "Ion Stoica",
+        "Michel Galley",
+        "Jianfeng Gao"
+      ],
+      "publishedAt": "2026-10-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-10-19T00:00:00.000Z",
+      "submitter": "aaronjli",
+      "upvotes": 25,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2610.22732",
+        "arxiv": "https://arxiv.org/abs/2610.22732",
+        "pdf": "https://arxiv.org/pdf/2610.22732"
+      }
+    },
+    {
+      "id": "2309.06180",
+      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
+      "summary": "High throughput serving of large language models (LLMs) requires batching\nsufficiently many requests at a time. However, existing systems struggle\nbecause the key-value cache (KV cache) memory for each request is huge and\ngrows and shrinks dynamically. When managed inefficiently, this memory can be\nsignificantly wasted by fragmentation and redundant duplication, limiting the\nbatch size. To address this problem, we propose PagedAttention, an attention\nalgorithm inspired by the classical virtual memory and paging techniques in\noperating systems. On top of it, we build vLLM, an LLM serving system that\nachieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV\ncache within and across requests to further reduce memory usage. Our\nevaluations show that vLLM improves the throughput of popular LLMs by\n2-4times with the same level of latency compared to the state-of-the-art\nsystems, such as FasterTransformer and Orca. The improvement is more pronounced\nwith longer sequences, larger models, and more complex decoding algorithms.\nvLLM's source code is publicly available at\nhttps://github.com/vllm-project/vllm",
+      "summaryZh": "大型语言模型 (LLM) 的高吞吐量服务需要批处理\n一次有足够多的请求。然而，现有系统却举步维艰\n因为每个请求的键值缓存（KV缓存）内存巨大并且\n动态增长和收缩。当管理效率低下时，该内存可能会被\n碎片和冗余重复造成了极大的浪费，限制了\n批量大小。为了解决这个问题，我们提出PagedAttention，一个注意力机制\n算法的灵感来自于经典的虚拟内存和分页技术\n操作系统。在此基础上，我们构建了 vLLM，一个 LLM 服务系统，\n实现 (1) KV 缓存内存近乎零浪费和 (2) KV 灵活共享\n在请求内和请求之间进行缓存，以进一步减少内存使用。我们的\n评估表明，vLLM 通过以下方式提高了流行 LLM 的吞吐量：\n与最先进的技术相比，相同延迟水平下的 2-4 倍\n系统，例如 FasterTransformer 和 Orca。改善效果更加明显\n具有更长的序列、更大的模型和更复杂的解码算法。\nvLLM 的源代码可在以下位置公开获取：\nhttps://github.com/vllm-project/vllm",
+      "titleZh": "大型语言模型的高效内存管理\n  分页注意力",
+      "authors": [
+        "Woosuk Kwon",
+        "Zhuohan Li",
+        "Siyuan Zhuang",
+        "Ying Sheng",
+        "Lianmin Zheng",
+        "Cody Hao Yu",
+        "Joseph E. Gonzalez",
+        "Hao Zhang",
+        "Ion Stoica"
+      ],
+      "publishedAt": "2023-09-12T12:50:04.000Z",
+      "submittedOnDailyAt": "2023-09-13T00:00:00.000Z",
+      "submitter": "akhaliq",
+      "upvotes": 83,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2309.06180",
+        "arxiv": "https://arxiv.org/abs/2309.06180",
+        "pdf": "https://arxiv.org/pdf/2309.06180"
+      }
+    },
+    {
+      "id": "2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+      "summaryZh": "我们的目标是创造一个不是预先创作的世界，而是随着用户的走到而不断成长的世界。这样一个即时世界必须在用户到达之前创建新区域，响应交互，并在当前视图之外不断发展。视频模型生成真实的细节，但不保留显式的世界状态来保存此类变化，而编码代理可以构建和更新显式的世界，但实际上无法实时建模每个表面和运动。将两者结合起来需要一个接口，代理可以足够快地构建以保持领先于用户，视频模型可以从中学习，但现有的代理（例如粗网格）在线构建速度很慢，并且与真实视频配对进行训练的成本很高。我们的主要见解是，智能体只需要指定对象级空间意图，将详细的几何形状、外观和运动留给视频先验。基于这一见解，我们提出了 JiT-World，这是一种通过 2D 盒子连接编码代理和流视频模型的代理世界模型。代理根据需要为 NPC 构建 3D 盒子和程序，世界引擎执行它们并将盒子在用户的相机下投影为 2D。视频模型从这些 2D 框中生成每个剪辑以及通过相机姿势检索的过去剪辑。由于可以从野外视频中跟踪 2D 框，因此视频模型无需昂贵的 3D 注释或场景重建即可学习这一点。实验表明，JiT-World 将按需世界构建、持续的用户和 NPC 交互以及视线外动态带入一个持续探索的世界，而视频模型和编码代理都无法单独实现这一目标。通过将世界构建和行为委托给编码代理，将视觉实现委托给视频模型，JiT-World 可以直接从这两个方面的未来进展中受益，更强大的代理可以构建更丰富、更具交互性的世界，而更强大的视频模型则可以使其更加真实。",
+      "titleZh": "即时世界：无论你走到哪里，代理世界模型都会增长",
+      "authors": [
+        "Canyu Zhao",
+        "Xunzhi Xiang",
+        "Zhu Yu",
+        "Wenbo Hu",
+        "Kunhao Liu",
+        "Hao Chen",
+        "Mingyu Liu",
+        "Weijie Wang",
+        "Hua Geng",
+        "Duochao Shi",
+        "Liyang Li",
+        "Ying Shan"
+      ],
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "submitter": "Canyu",
+      "upvotes": 75,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.22951",
+        "arxiv": "https://arxiv.org/abs/2612.22951",
+        "pdf": "https://arxiv.org/pdf/2612.22951"
+      }
+    }
+  ]
+}
