@@ -1,20 +1,15 @@
 {
   "source": "content/feeds.json",
   "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
-  "fetchedAt": "2026-12-18T11:53:24.132Z",
+  "fetchedAt": "2026-12-18T17:16:51.127Z",
   "date": "2026-12-18",
   "feedCount": 3,
-  "itemCount": 30,
+  "itemCount": 50,
   "locale": {
     "summaryDefault": "zh",
     "translated": true
   },
-  "errors": [
-    {
-      "id": "hacker-news",
-      "error": "fetch failed"
-    }
-  ],
+  "errors": [],
   "feeds": [
     {
       "id": "hacker-news",
@@ -22,10 +17,230 @@
       "url": "https://hnrss.org/frontpage",
       "home": "https://news.ycombinator.com/",
       "group": "community",
-      "fetchedAt": "2026-12-18T11:52:54.282Z",
-      "count": 0,
-      "items": [],
-      "error": "fetch failed"
+      "fetchedAt": "2026-12-18T17:16:09.744Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=50953587",
+          "title": "Gemini Helium",
+          "titleZh": "双子座氦气",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\n Comments URL: https://news.ycombinator.com/item?id=50953587\n\n Points: 127\n\n # Comments: 83",
+          "summaryZh": "文章网址：https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\n 评论网址：https://news.ycombinator.com/item?id=50953587\n\n 积分：127\n\n # 评论: 83",
+          "publishedAt": "2026-12-18T16:33:12.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50953587",
+          "author": "_hmj"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50953555",
+          "title": "Ask HN: Intentional Typos on HN?",
+          "titleZh": "问 HN：HN 上故意拼写错误吗？",
+          "link": "https://news.ycombinator.com/item?id=50953555",
+          "summary": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard. Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes. Perhaps there are a non-trivial number of users that are intentionally placing a typo in their comment to prove authenticity. This in theory could be the result of prompting the llm to include a spelling error (and the llm is bad at making 'good' typos), a manual edit after taking an output from an llm, or a comment that was not llm output but the commenter deliberately put a typo to show authenticity. This is completely unscientific and I could be totally wrong. Also, I don't mean to be accusatory at all. The only issue would be if there are bots posting which means the comment isn't an idea connected to a real person at all.\n\n Comments URL: https://news.ycombinator.com/item?id=50953555\n\n Points: 12\n\n # Comments: 35",
+          "summaryZh": "有人注意到奇怪的拼写错误有所增加吗？我习惯使用俚语（科技俚语或其他俚语）和经常拼写错误的单词。常见的错误可能是英语单词拼写错误，尤其是对于非英语母语人士而言，或者是由于 QWERTY 键盘上的相邻字母而导致的错误。最近，我遇到了第一个字母缺失、第一个字母重复或第二个字母重复而第一个字母缺失的拼写错误。对我来说这是奇怪的拼写错误。也许有不少用户故意在评论中输入拼写错误以证明其真实性。从理论上讲，这可能是由于提示 llm 包含拼写错误（并且 llm 不擅长制造“好”拼写错误）、从 llm 获取输出后进行手动编辑，或者评论不是 llm 输出但评论者故意输入拼写错误以显示真实性。这是完全不科学的，我可能是完全错误的。另外，我根本没有指责的意思。唯一的问题是，如果有机器人发布，这意味着该评论根本不是与真人相关的想法。\n\n 评论网址：https://news.ycombinator.com/item?id=50953555\n\n 积分：12\n\n # 评论: 35",
+          "publishedAt": "2026-12-18T16:31:04.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50953555",
+          "author": "dw1014"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50953462",
+          "title": "Gemini Helium",
+          "titleZh": "双子座氦气",
+          "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+          "summary": "Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium\n\n Comments URL: https://news.ycombinator.com/item?id=50953462\n\n Points: 21\n\n # Comments: 5",
+          "summaryZh": "文章网址：https://docs.cloud.google.com/gemini/platform/models/gemini/helium\n\n 评论网址：https://news.ycombinator.com/item?id=50953462\n\n 积分：21\n\n # 评论: 5",
+          "publishedAt": "2026-12-18T16:24:46.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50953462",
+          "author": "elsewhen"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50953345",
+          "title": "Anthropic's Rattle Language",
+          "titleZh": "人类的拨浪鼓语言",
+          "link": "https://github.com/anthropics/rattle",
+          "summary": "Article URL: https://github.com/anthropics/rattle\n\n Comments URL: https://news.ycombinator.com/item?id=50953345\n\n Points: 126\n\n # Comments: 62",
+          "summaryZh": "文章网址：https://github.com/anthropics/rattle\n\n 评论网址：https://news.ycombinator.com/item?id=50953345\n\n 积分：126\n\n # 评论: 62",
+          "publishedAt": "2026-12-18T16:15:01.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50953345",
+          "author": "guybedo"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50953208",
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "titleZh": "带全双工视频的 GPT‑Live‑1.2",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\n\n Comments URL: https://news.ycombinator.com/item?id=50953208\n\n Points: 138\n\n # Comments: 39",
+          "summaryZh": "文章网址：https://openai.com/index/introducing-gpt-live-1-2/\n\n 评论网址：https://news.ycombinator.com/item?id=50953208\n\n 积分：138\n\n # 评论: 39",
+          "publishedAt": "2026-12-18T16:04:39.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50953208",
+          "author": "ilkkao"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50952722",
+          "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+          "titleZh": "英伟达平稳的利润率值得更多审视",
+          "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+          "summary": "Article URL: https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138\n\n Comments URL: https://news.ycombinator.com/item?id=50952722\n\n Points: 36\n\n # Comments: 23",
+          "summaryZh": "文章网址：https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138\n\n 评论网址：https://news.ycombinator.com/item?id=50952722\n\n 积分：36\n\n # 评论: 23",
+          "publishedAt": "2026-12-18T15:26:17.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50952722",
+          "author": "JumpCrisscross"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50952346",
+          "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+          "titleZh": "使用新的 LiteRT 加速器在桌面上更快地运行 Gemma 4",
+          "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+          "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/\n\n Comments URL: https://news.ycombinator.com/item?id=50952346\n\n Points: 9\n\n # Comments: 3",
+          "summaryZh": "文章网址：https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/\n\n 评论网址：https://news.ycombinator.com/item?id=50952346\n\n 积分：9\n\n # 评论: 3",
+          "publishedAt": "2026-12-18T14:57:47.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50952346",
+          "author": "xnx"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50951802",
+          "title": "The Future of Libjpeg-Turbo",
+          "titleZh": "Libjpeg-Turbo 的未来",
+          "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+          "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959\n\n Comments URL: https://news.ycombinator.com/item?id=50951802\n\n Points: 68\n\n # Comments: 34",
+          "summaryZh": "文章网址：https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959\n\n 评论网址：https://news.ycombinator.com/item?id=50951802\n\n 积分：68\n\n # 评论: 34",
+          "publishedAt": "2026-12-18T14:18:32.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50951802",
+          "author": "Y-bar"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50951711",
+          "title": "Contabo got pwned. How bad is it? They'd like to know too",
+          "titleZh": "康塔博被打败了。有多糟糕？他们也想知道",
+          "link": "https://chalmovsky.com/posts/contabo",
+          "summary": "Article URL: https://chalmovsky.com/posts/contabo\n\n Comments URL: https://news.ycombinator.com/item?id=50951711\n\n Points: 186\n\n # Comments: 43",
+          "summaryZh": "文章网址：https://chalmovsky.com/posts/contabo\n\n 评论网址：https://news.ycombinator.com/item?id=50951711\n\n 积分：186\n\n # 评论: 43",
+          "publishedAt": "2026-12-18T14:10:45.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50951711",
+          "author": "chalmovsky"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50951473",
+          "title": "Using Apple's foundation models in Wolfram Language sessions",
+          "titleZh": "在 Wolfram 语言会话中使用 Apple 的基础模型",
+          "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+          "summary": "Article URL: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659\n\n Comments URL: https://news.ycombinator.com/item?id=50951473\n\n Points: 52\n\n # Comments: 14",
+          "summaryZh": "文章网址：https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659\n\n 评论网址：https://news.ycombinator.com/item?id=50951473\n\n 积分：52\n\n # 评论: 14",
+          "publishedAt": "2026-12-18T13:52:56.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50951473",
+          "author": "antononcube"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50951237",
+          "title": "Long Live Anna's Archive",
+          "titleZh": "安娜档案万岁",
+          "link": "https://murugappan.com/long-live-annas-archive/",
+          "summary": "Article URL: https://murugappan.com/long-live-annas-archive/\n\n Comments URL: https://news.ycombinator.com/item?id=50951237\n\n Points: 616\n\n # Comments: 182",
+          "summaryZh": "文章网址：https://murugappan.com/long-live-annas-archive/\n\n 评论网址：https://news.ycombinator.com/item?id=50951237\n\n 积分：616\n\n # 评论: 182",
+          "publishedAt": "2026-12-18T13:33:32.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50951237",
+          "author": "illo"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50950493",
+          "title": "The irony behind Anna's Archive shutdown",
+          "titleZh": "安娜档案馆关闭背后的讽刺",
+          "link": "https://carette.xyz/posts/money_vs_justice/",
+          "summary": "Article URL: https://carette.xyz/posts/money_vs_justice/\n\n Comments URL: https://news.ycombinator.com/item?id=50950493\n\n Points: 184\n\n # Comments: 49",
+          "summaryZh": "文章网址：https://carette.xyz/posts/money_vs_justice/\n\n 评论网址：https://news.ycombinator.com/item?id=50950493\n\n 积分：184\n\n # 评论: 49",
+          "publishedAt": "2026-12-18T12:27:33.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50950493",
+          "author": "LucidLynx"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50950472",
+          "title": "Ask HN: Should HN have its own /meet page?",
+          "titleZh": "询问 HN：HN 应该有自己的 /meet 页面吗？",
+          "link": "https://news.ycombinator.com/item?id=50950472",
+          "summary": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that. I seriously think the world is missing out just because HN doesn't have /meet. For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105 I'm not aware of every meetup but I'm sure there are plenty more examples.\n\n Comments URL: https://news.ycombinator.com/item?id=50950472\n\n Points: 186\n\n # Comments: 93",
+          "summaryZh": "meet.hn 创建者在这里。随着 meet.hn 再次流行 (https://news.ycombinator.com/item?id=50947153)，我想再次讨论将 /meet 添加到 HN 本身。当我在 2024 年 9 月联系 dang 时，他说他“对这个想法持长期开放的态度”。这对我来说很重要，现在更重要了（恕我直言）。随着人工智能的蓬勃发展，想法比以往任何时候都更加重要，而来自与他人互动的刺激是找到好的想法的关键。结识新的、有趣的人是其中的一部分。我认真地认为，仅仅因为 HN 没有 /meet，世界就被错过了。例如，下面是一条评论，其中 Zapier 联合创始人提到通过类似于 meet.hn 的网站举行会议：https://news.ycombinator.com/item?id=41544105 我不知道每一次聚会，但我确信还有更多的例子。\n\n 评论网址：https://news.ycombinator.com/item?id=50950472\n\n 积分：186\n\n #评论：93",
+          "publishedAt": "2026-12-18T12:25:18.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50950472",
+          "author": "sirobg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50950255",
+          "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+          "titleZh": "Glasskube (YC S24) 正在芝加哥聘请一位创始 GTM",
+          "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+          "summary": "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm\n\n Comments URL: https://news.ycombinator.com/item?id=50950255\n\n Points: 0\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm\n\n 评论网址：https://news.ycombinator.com/item?id=50950255\n\n 积分：0\n\n # 评论: 0",
+          "publishedAt": "2026-12-18T12:01:11.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50950255",
+          "author": "louis_w_gk"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50950000",
+          "title": "IP address retention by ISPs approved in Germany",
+          "titleZh": "德国批准的 ISP 保留 IP 地址",
+          "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+          "summary": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328\n\n Comments URL: https://news.ycombinator.com/item?id=50950000\n\n Points: 369\n\n # Comments: 269",
+          "summaryZh": "文章网址：https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328\n\n 评论网址：https://news.ycombinator.com/item?id=50950000\n\n 积分：369\n\n # 评论：269",
+          "publishedAt": "2026-12-18T11:30:32.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50950000",
+          "author": "ratio53"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50948647",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "titleZh": "谎言、该死的谎言和人工智能基准",
+          "link": "https://hamel.dev/blog/posts/benchmarks/",
+          "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/\n\n Comments URL: https://news.ycombinator.com/item?id=50948647\n\n Points: 327\n\n # Comments: 138",
+          "summaryZh": "文章网址：https://hamel.dev/blog/posts/benchmarks/\n\n 评论网址：https://news.ycombinator.com/item?id=50948647\n\n 积分：327\n\n # 评论: 138",
+          "publishedAt": "2026-12-18T08:44:07.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50948647",
+          "author": "matt_d"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50947421",
+          "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "titleZh": "NoModem – 5 美元 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡",
+          "link": "https://github.com/jonathanmuller/NoModem",
+          "summary": "Article URL: https://github.com/jonathanmuller/NoModem\n\n Comments URL: https://news.ycombinator.com/item?id=50947421\n\n Points: 501\n\n # Comments: 142",
+          "summaryZh": "文章网址：https://github.com/jonathanmuller/NoModem\n\n 评论网址：https://news.ycombinator.com/item?id=50947421\n\n 积分：501\n\n # 评论: 142",
+          "publishedAt": "2026-12-18T05:40:48.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50947421",
+          "author": "goodburb"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50947359",
+          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+          "titleZh": "OpenAI Skydive 的开源约 30 MB Go 替代方案",
+          "link": "https://github.com/web-casa/divemakeup",
+          "summary": "Article URL: https://github.com/web-casa/divemakeup\n\n Comments URL: https://news.ycombinator.com/item?id=50947359\n\n Points: 219\n\n # Comments: 102",
+          "summaryZh": "文章网址：https://github.com/web-casa/divemakeup\n\n 评论网址：https://news.ycombinator.com/item?id=50947359\n\n 积分：219\n\n # 评论: 102",
+          "publishedAt": "2026-12-18T05:30:04.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50947359",
+          "author": "bigwhite"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50947153",
+          "title": "The Hacker News community in your city",
+          "titleZh": "您所在城市的黑客新闻社区",
+          "link": "https://meet.hn",
+          "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)\n\n Comments URL: https://news.ycombinator.com/item?id=50947153\n\n Points: 685\n\n # Comments: 243",
+          "summaryZh": "以前：Show HN：Meet.hn – 认识您所在城市的黑客新闻社区 - https://news.ycombinator.com/item?id=41539125 - 2024 年 9 月（372 条评论）\n\n 评论网址：https://news.ycombinator.com/item?id=50947153\n\n 积分：685\n\n # 评论：243",
+          "publishedAt": "2026-12-18T04:55:30.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50947153",
+          "author": "so-cal-schemer"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50946561",
+          "title": "My first hardware project in Shenzhen",
+          "titleZh": "我在深圳的第一个硬件项目",
+          "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+          "summary": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/\n\n Comments URL: https://news.ycombinator.com/item?id=50946561\n\n Points: 223\n\n # Comments: 96",
+          "summaryZh": "文章网址：https://livingmechanisms.com/blog/piaf-in-shenzhen/\n\n 评论网址：https://news.ycombinator.com/item?id=50946561\n\n 积分：223\n\n # 评论: 96",
+          "publishedAt": "2026-12-18T03:26:32.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50946561",
+          "author": "meixg"
+        }
+      ]
     },
     {
       "id": "arxiv-cs-ai",
@@ -33,7 +248,7 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "home": "https://arxiv.org/list/cs.AI/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-12-18T11:52:54.777Z",
+      "fetchedAt": "2026-12-18T17:16:10.339Z",
       "count": 15,
       "items": [
         {
@@ -86,7 +301,7 @@
           "titleZh": "经验不是证据：临床诊断试剂的循证记忆",
           "link": "https://arxiv.org/abs/2612.27408",
           "summary": "arXiv:2612.27408v1 Announce Type: new\nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse.",
-          "summaryZh": "arXiv:2612.27408v1 公告类型：新\n摘要：基于法学硕士的自我进化医疗机构有望随着患者接触次数的积累而不断改进。记忆是这一过程的核心，它使得从已完成的遭遇中获得的经验教训能够在产生这些教训的案例之外持续存在。然而，经验并不是证据，案例教训并不能仅仅因为可以存储或检索而获得指导后续患者的权威。因此，我们提出了 EviMem（经验知情体验记忆），这是一个框架，通过将病例级经验形成与跨患者重用资格分开，将自我进化的临床诊断剂转向证据管理记忆。完成每次诊断后，代理会反思患者的临床轨迹，并将由此产生的病例经验组织到候选记忆中。通过比较患者不相交的合格病例有记忆和无记忆的诊断结果来评估每个候选者。具有足够经验支持的候选者进入主动记忆库。由此推断，只有适用的主动记忆才能指导诊断询问，而最终诊断仍然基于当前患者的观察。在 MedDialogRubrics 上，EviMem 的诊断准确率达到 61.87%，比原始体验高出 5.80 个百分点。在独立的积累分析中，准确率从 250 个源案例的 52.3% 提高到 1,000 个源案例的 57.2%，表明随着合格经验的积累，整体有所提高。这些发现支持跨患者结果鉴定是迈向循证经验重用的实际一步。",
+          "summaryZh": "arXiv:2612.27408v1 公告类型：新\n摘要：基于法学硕士的自我进化医疗机构有望随着患者接触次数的积累而不断改进。记忆是这一过程的核心，它使得从已完成的遭遇中获得的教训能够在产生这些教训的案例之外持续存在。然而，经验并不是证据，案例教训并不能仅仅因为可以存储或检索而获得指导后续患者的权威。因此，我们提出了 EviMem（经验知情体验记忆），这是一个框架，通过将病例级经验形成与跨患者重用资格分开，将自我进化的临床诊断剂转向证据管理记忆。完成每次诊断后，代理会反思患者的临床轨迹，并将由此产生的病例经验组织到候选记忆中。通过比较患者不相交的合格病例的有记忆和无记忆的诊断结果来评估每个候选者。具有足够经验支持的候选者进入主动记忆库。由此推断，只有适用的主动记忆才能指导诊断询问，而最终诊断仍然基于当前患者的观察。在 MedDialogRubrics 上，EviMem 的诊断准确率达到 61.87%，比原始体验高出 5.80 个百分点。在独立的积累分析中，准确率从 250 个源案例的 52.3% 提高到 1,000 个源案例的 57.2%，表明随着合格经验的积累，整体有所提高。这些发现支持跨患者结果鉴定是迈向循证经验重用的实际一步。",
           "publishedAt": "2026-12-18T05:00:00.000Z",
           "comments": null,
           "author": "Zijian Xu, Hongyu Chen, Tahmid Hussain, Qi Xu, Md Mahmudul Hasan, Mei Liu"
@@ -141,7 +356,7 @@
           "titleZh": "从声明到上下文：整体信息验证需要上下文信号",
           "link": "https://arxiv.org/abs/2612.27575",
           "summary": "arXiv:2612.27575v1 Announce Type: new\nAbstract: Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, eroding the discriminative signals on which automated fact-checking has historically relied. We argue that the field's claim-centric default is increasingly mis-calibrated for modern online environments. The context surrounding a claim and its retrieved evidence which includes their temporal grounding, source attribution, and position within web networks, carries information that content alone does not. Therefore, automated systems should consider both the claim itself and contextual signals during information verification. We develop this position along four arguments: first, that (1) machine learning methods should consider the inherent temporal nature of information verification, a process limited by available evidence at the moment of verification. We then argue that contextual signals are useful, (2) broadly, for information verification; (3) particularly, in cases where retrieved evidence supports conflicting judgments of the claim; and (4) for detecting varying degrees of verifiability, ambiguity, and subjectivity in a claim. We find the latter manifests in considerable proportions in a range of popular benchmarks, and outline considerations for designing and evaluating holistic information verification systems based on these insights.",
-          "summaryZh": "arXiv:2612.27575v1 公告类型：新\n摘要：生成式人工智能极大地降低了生成内部连贯且语义合理的内容的成本，削弱了自动事实核查历来所依赖的判别信号。我们认为，该领域以索赔为中心的默认设置越来越不适合现代在线环境。围绕主张的上下文及其检索到的证据（包括其时间基础、来源归属和网络中的位置）携带的信息是内容本身所不具备的。因此，自动化系统在信息验证期间应考虑声明本身和上下文信号。我们根据四个论点发展这一立场：第一，（1）机器学习方法应该考虑信息验证的固有时间性质，这一过程受到验证时可用证据的限制。然后我们认为上下文信号对于（2）广泛地用于信息验证是有用的； (3) 特别是在检索到的证据支持索赔判断相互矛盾的情况下； (4) 用于检测权利要求中不同程度的可验证性、模糊性和主观性。我们发现后者在一系列流行的基准测试中占有相当大的比例，并概述了基于这些见解设计和评估整体信息验证系统的考虑因素。",
+          "summaryZh": "arXiv:2612.27575v1 公告类型：新\n摘要：生成式人工智能极大地降低了生成内部连贯且语义合理的内容的成本，削弱了自动事实核查历来所依赖的判别信号。我们认为，该领域以索赔为中心的默认设置越来越不适合现代在线环境。围绕主张的上下文及其检索到的证据（包括其时间基础、来源归属和网络中的位置）携带的信息是内容本身所不具备的。因此，自动化系统在信息验证期间应考虑声明本身和上下文信号。我们根据四个论点发展这一立场：第一，（1）机器学习方法应该考虑信息验证的固有时间性质，这一过程受到验证时可用证据的限制。然后我们认为上下文信号对于（2）广泛地用于信息验证是有用的； (3) 特别是在检索到的证据支持对索赔的判断相互矛盾的情况下； (4) 用于检测权利要求中不同程度的可验证性、模糊性和主观性。我们发现后者在一系列流行的基准测试中占有相当大的比例，并概述了基于这些见解设计和评估整体信息验证系统的考虑因素。",
           "publishedAt": "2026-12-18T05:00:00.000Z",
           "comments": null,
           "author": "Emma Kondrup, Islam Eldifrawi, Tong Wu, Zachary Yang, Sebastian Sabry, Michael Bronstein, Jean-Francois Godbout, Reihaneh Rabbany, Shenyang Huang"
@@ -163,7 +378,7 @@
           "titleZh": "MDOBench：多学科设计优化的编码基准",
           "link": "https://arxiv.org/abs/2612.27619",
           "summary": "arXiv:2612.27619v1 Announce Type: new\nAbstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-based MDO workflows. Implementing these workflows requires coding three components: the primal model mapping design variables to the objective and constraints, the derivative model computing the objective gradient and constraint Jacobian, and the overall MDO solution algorithm. Large language models (LLMs) can help reduce this implementation effort, which is a critical bottleneck in the use of these methods. However, no existing benchmark tests LLMs on their ability to implement and solve a broad suite of moderate- to high-dimensional MDO problems. We introduce MDOBench, a benchmark consisting of 66 MDO problems with an LLM-free harness that evaluates submissions using reference implementations that draw on open-source MDO codebases and the engineering literature. The primal model and derivative model are checked against the reference implementations, and candidate MDO solutions are checked by testing the first-order necessary conditions using reference-implementation gradients, circumventing the need for full lists of local minimizers. The problem suite has a modular design in which 98 human-verified reusable components compose to form 50 models that in turn yield the 66 optimization problems. We propose two scores: a leaderboard score based on task completion and runtime of generated code relative to the reference and an efficiency score comparing runtime relative to the fastest correct generated submission using a Dolan-Mor\\'e performance profile. The highest coding-agent leaderboard score on the optimization tasks was 64.7 out of 100. With the paper, we release the harness, the problem suite, and a review website. Website: https://mdobench.pages.dev",
-          "summaryZh": "arXiv:2612.27619v1 公告类型：新\n摘要：多学科设计优化（MDO）将数值优化应用于涉及多个学科的工程设计问题。使用基于梯度的 MDO 工作流程可以解决具有中等到大量设计变量的 MDO 问题。实现这些工作流程需要对三个组件进行编码：将设计变量映射到目标和约束的原始模型、计算目标梯度和约束雅可比行列式的导数模型以及整体 MDO 求解算法。大型语言模型 (LLM) 可以帮助减少这种实现工作，这是使用这些方法的一个关键瓶颈。然而，现有的基准测试还没有测试法学硕士实施和解决一系列中高维 MDO 问题的能力。我们推出了 MDOBench，这是一个由 66 个 MDO 问题组成的基准测试，其使用无法学硕士的工具，使用借鉴开源 MDO 代码库和工程文献的参考实现来评估提交内容。根据参考实现检查原始模型和衍生模型，并通过使用参考实现梯度测试一阶必要条件来检查候选 MDO 解决方案，从而避免了对局部最小化器的完整列表的需要。该问题套件采用模块化设计，其中 98 个经过人工验证的可重复使用组件组成 50 个模型，进而产生 66 个优化问题。我们提出两个分数：基于任务完成情况和生成代码相对于参考的运行时间的排行榜分数，以及使用 Dolan-Mor'e 性能配置文件比较运行时间与最快正确生成的提交的效率分数。优化任务的编码代理排行榜最高得分为 64.7（满分 100）。通过这篇论文，我们发布了工具、问题套件和评论网站。网站：https://mdobench.pages.dev",
+          "summaryZh": "arXiv:2612.27619v1 公告类型：新\n摘要：多学科设计优化（MDO）将数值优化应用于涉及多个学科的工程设计问题。使用基于梯度的 MDO 工作流程可以解决具有中等到大量设计变量的 MDO 问题。实现这些工作流程需要对三个组件进行编码：将设计变量映射到目标和约束的原始模型、计算目标梯度和约束雅可比行列式的导数模型以及整体 MDO 求解算法。大型语言模型 (LLM) 可以帮助减少这种实现工作，这是使用这些方法的关键瓶颈。然而，现有的基准测试还没有测试法学硕士实施和解决一系列中高维 MDO 问题的能力。我们推出了 MDOBench，这是一个由 66 个 MDO 问题组成的基准测试，其使用无法学硕士的工具，使用借鉴开源 MDO 代码库和工程文献的参考实现来评估提交内容。根据参考实现检查原始模型和衍生模型，并通过使用参考实现梯度测试一阶必要条件来检查候选 MDO 解决方案，从而避免了对局部最小化器的完整列表的需要。该问题套件采用模块化设计，其中 98 个经过人工验证的可重复使用组件组成 50 个模型，进而产生 66 个优化问题。我们提出两个分数：基于任务完成情况和生成代码相对于参考的运行时间的排行榜分数，以及使用 Dolan-Mor'e 性能配置文件比较运行时间与最快正确生成的提交的效率分数。优化任务的编码代理排行榜最高得分为 64.7（满分 100）。通过这篇论文，我们发布了工具、问题套件和评论网站。网站：https://mdobench.pages.dev",
           "publishedAt": "2026-12-18T05:00:00.000Z",
           "comments": null,
           "author": "Tianyang Huang (UC San Diego), Michael A. P. Warner (UC San Diego), John T. Hwang (UC San Diego)"
@@ -209,7 +424,7 @@
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "home": "https://arxiv.org/list/cs.LG/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-12-18T11:52:55.215Z",
+      "fetchedAt": "2026-12-18T17:16:10.785Z",
       "count": 15,
       "items": [
         {
@@ -218,7 +433,7 @@
           "titleZh": "使用具有均值生成函数和主成分分析的极限学习机动态引导加权集成进行月降雨量预测",
           "link": "https://arxiv.org/abs/2612.27266",
           "summary": "arXiv:2612.27266v1 Announce Type: new\nAbstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analysis dimensionality reduction, dynamic bootstrap resampling and adaptive boosting: each boosting round trains a base regressor on a bootstrap subset drawn from an evolving sample-weight distribution, so persistently difficult samples receive sustained attention without dominating any individual learner. Base regressors are selected round-robin from a heterogeneous pool of five ELM variants to enrich feature representation. Validated on 888 months of rainfall data from Guangxi, China, DBW-ELM outperforms ELM-AdaBoost, Voting-ELM, XGBoost and LSTM, reducing the testing RMSE by 44.1\\% with an NSE of 0.9466 at Liuzhou station and achieving consistent improvements at Guilin and Nanning stations. It also markedly outperforms the climatology and seasonal persistence reference forecasts. DBW-ELM is an accurate, robust and efficient method for operational monthly rainfall forecasting.",
-          "summaryZh": "arXiv:2612.27266v1 公告类型：新\n摘要：月降雨量序列具有很强的非线性和非平稳性。我们提出了一种用于每月降雨量预测的动态引导加权集成极限学习机（DBW-ELM）。该模型集成了均值生成函数重建、主成分分析降维、动态引导重采样和自适应增强：每个增强轮次都在从不断变化的样本权重分布中提取的引导子集上训练基本回归器，因此持续困难的样本会受到持续的关注，而不会支配任何个体学习器。基本回归量是从五个 ELM 变体的异构池中循环选择的，以丰富特征表示。在中国广西 888 个月的降雨数据上进行验证，DBW-ELM 优于 ELM-AdaBoost、Voting-ELM、XGBoost 和 LSTM，将测试 RMSE 降低了 44.1%，柳州站的 NSE 为 0.9466，并在桂林和南宁站实现了持续改进。它还明显优于气候学和季节性持续性参考预测。 DBW-ELM 是一种准确、稳健且高效的月降雨量预报业务方法。",
+          "summaryZh": "arXiv:2612.27266v1 公告类型：新\n摘要：月降雨量序列具有很强的非线性和非平稳性。我们提出了一种用于每月降雨量预测的动态引导加权集成极限学习机（DBW-ELM）。该模型集成了均值生成函数重建、主成分分析降维、动态引导重采样和自适应增强：每个增强轮次都在从不断变化的样本权重分布中提取的引导子集上训练基本回归器，因此持续困难的样本会受到持续的关注，而不会支配任何个体学习器。基本回归量是从五个 ELM 变体的异构池中循环选择的，以丰富特征表示。在中国广西 888 个月的降雨数据上进行验证，DBW-ELM 优于 ELM-AdaBoost、Voting-ELM、XGBoost 和 LSTM，将测试 RMSE 降低了 44.1%，柳州站的 NSE 为 0.9466，并在桂林和南宁站实现了持续改进。它还明显优于气候学和季节性持续性参考预测。 DBW-ELM 是一种准确、稳健且高效的每月降雨量预报业务方法。",
           "publishedAt": "2026-12-18T05:00:00.000Z",
           "comments": null,
           "author": "Jiansheng Wu, Xing Zhang, Xiaoli Luo"
@@ -358,7 +573,7 @@
         {
           "id": "oai:arXiv.org:2612.27497v1",
           "title": "X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment",
-          "titleZh": "X-MECH：用于独立于参与者的活动识别和可解释性评估的紧凑型多模态可穿戴表示",
+          "titleZh": "X-MECH：紧凑型多模态可穿戴表示，用于独立于参与者的活动识别和可解释性评估",
           "link": "https://arxiv.org/abs/2612.27497",
           "summary": "arXiv:2612.27497v1 Announce Type: new\nAbstract: Reducing wearable signals to summary statistics raises two questions: how well do the resulting classifiers generalize to unseen participants, and which sensor groups contribute to recognition? We evaluated X-MECH using 26 mean and standard-deviation descriptors derived from 13 PAMAP2 wearable channels over 200-record activity-aligned windows. Eight-subject leave-one-subject-out evaluation included 9,627 windows representing 12 activities. Under a harmonized evaluation policy, a 500-tree Random Forest achieved 82.81% $\\pm$ 5.38% participant-average accuracy and 80.32% $\\pm$ 7.48% macro-F1, compared with 78.86% $\\pm$ 9.77% accuracy and 76.06% $\\pm$ 11.96% macro-F1 for a fixed-parameter radial-basis SVM; the paired accuracy difference was not significant (Wilcoxon p = 0.5469). A controlled 500-tree feature ablation showed 84.30% mean accuracy with 18 acceleration descriptors and 84.59% with 20 acceleration-plus-heart-rate descriptors, versus 82.81% with all 26 descriptors; neither improvement was statistically significant (p = 0.8438 for each). Exploratory grouped permutation analyses identified substantial reliance on acceleration channels, but feature dependence varied by participant. The 26-value representation contains 99.0% fewer numerical elements than a 2,600-value reference window, without measured transmission or energy savings. Because original window formation used activity annotations and noncausal interpolation, these findings concern retrospective participant-held-out recognition, not autonomous streaming or clinical deployment.",
           "summaryZh": "arXiv:2612.27497v1 公告类型：新\n摘要：将可穿戴信号简化为汇总统计数据提出了两个问题：所得分类器对看不见的参与者的推广效果如何，以及哪些传感器组有助于识别？我们使用从超过 200 个记录活动对齐窗口的 13 个 PAMAP2 可穿戴通道派生的 26 个均值和标准差描述符来评估 X-MECH。八科目留一科目评估包括代表 12 项活动的 9,627 个窗口。在统一的评估政策下，500 棵树随机森林的参与者平均准确度为 82.81% $\\pm$ 5.38%，宏观 F1 为 80.32% $\\pm$ 7.48%，而固定参数径向基的准确度为 78.86% $\\pm$ 9.77%，宏观 F1 为 76.06% $\\pm$ 11.96%支持向量机；配对准确度差异不显着 (Wilcoxon p = 0.5469)。受控的 500 树特征消融显示，18 个加速度描述符的平均准确度为 84.30%，20 个加速度加心率描述符的平均准确度为 84.59%，而所有 26 个描述符的平均准确度为 82.81%；两种改善均无统计学意义（每种改善均 p = 0.8438）。探索性分组排列分析发现对加速通道的严重依赖，但特征依赖因参与者而异。 26 值表示形式包含的数字元素比 2,600 值参考窗口少 99.0%，且未测量传输或节能情况。由于原始窗口形成使用活动注释和非因果插值，因此这些发现涉及回顾性参与者保留的识别，而不是自主流或临床部署。",
