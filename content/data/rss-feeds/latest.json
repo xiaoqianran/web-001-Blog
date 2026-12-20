@@ -1,20 +1,15 @@
 {
   "source": "content/feeds.json",
   "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
-  "fetchedAt": "2026-12-20T16:40:54.574Z",
+  "fetchedAt": "2026-12-20T20:59:43.893Z",
   "date": "2026-12-20",
   "feedCount": 3,
-  "itemCount": 0,
+  "itemCount": 20,
   "locale": {
     "summaryDefault": "zh",
     "translated": true
   },
-  "errors": [
-    {
-      "id": "hacker-news",
-      "error": "fetch failed"
-    }
-  ],
+  "errors": [],
   "feeds": [
     {
       "id": "hacker-news",
@@ -22,10 +17,230 @@
       "url": "https://hnrss.org/frontpage",
       "home": "https://news.ycombinator.com/",
       "group": "community",
-      "fetchedAt": "2026-12-20T16:40:53.692Z",
-      "count": 0,
-      "items": [],
-      "error": "fetch failed"
+      "fetchedAt": "2026-12-20T20:59:19.224Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=50980867",
+          "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "titleZh": "我收到了每个人的双子座聊天标题的实时动态",
+          "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\n\n Comments URL: https://news.ycombinator.com/item?id=50980867\n\n Points: 45\n\n # Comments: 6",
+          "summaryZh": "文章网址：https://paul.koeck.dev/writeups/gemini-chat-titles\n\n 评论网址：https://news.ycombinator.com/item?id=50980867\n\n 积分：45\n\n # 评论: 6",
+          "publishedAt": "2026-12-20T19:52:05.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50980867",
+          "author": "sdko"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50979897",
+          "title": "3FS: High Performance Distributed Filesystem",
+          "titleZh": "3FS：高性能分布式文件系统",
+          "link": "https://github.com/deepseek-ai/3fs",
+          "summary": "Article URL: https://github.com/deepseek-ai/3fs\n\n Comments URL: https://news.ycombinator.com/item?id=50979897\n\n Points: 163\n\n # Comments: 34",
+          "summaryZh": "文章网址：https://github.com/deepseek-ai/3fs\n\n 评论网址：https://news.ycombinator.com/item?id=50979897\n\n 积分：163\n\n # 评论: 34",
+          "publishedAt": "2026-12-20T18:22:56.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50979897",
+          "author": "anigbrowl"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50979750",
+          "title": "A 17 year old macOS bug",
+          "titleZh": "一个 17 年前的 macOS bug",
+          "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+          "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\n\n Comments URL: https://news.ycombinator.com/item?id=50979750\n\n Points: 79\n\n # Comments: 7",
+          "summaryZh": "文章网址：https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\n\n 评论网址：https://news.ycombinator.com/item?id=50979750\n\n 积分：79\n\n # 评论: 7",
+          "publishedAt": "2026-12-20T18:11:16.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50979750",
+          "author": "todsacerdoti"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50979538",
+          "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+          "titleZh": "Luxir：带有分析引擎的开源、全文、矢量和分面搜索",
+          "link": "https://luxir.org/",
+          "summary": "Article URL: https://luxir.org/\n\n Comments URL: https://news.ycombinator.com/item?id=50979538\n\n Points: 47\n\n # Comments: 6",
+          "summaryZh": "文章网址：https://luxir.org/\n\n 评论网址：https://news.ycombinator.com/item?id=50979538\n\n 积分：47\n\n # 评论: 6",
+          "publishedAt": "2026-12-20T17:54:24.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50979538",
+          "author": "kordlessagain"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50979374",
+          "title": "Lode Runner 2099 (now with online vs/coop play)",
+          "titleZh": "Lode Runner 2099（现在支持在线对战/合作游戏）",
+          "link": "https://loderunner2099.techpique.com",
+          "summary": "Article URL: https://loderunner2099.techpique.com\n\n Comments URL: https://news.ycombinator.com/item?id=50979374\n\n Points: 32\n\n # Comments: 10",
+          "summaryZh": "文章网址：https://loderunner2099.techpique.com\n\n 评论网址：https://news.ycombinator.com/item?id=50979374\n\n 积分：32\n\n # 评论: 10",
+          "publishedAt": "2026-12-20T17:41:43.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50979374",
+          "author": "indigodaddy"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50978800",
+          "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+          "titleZh": "吃蓝莓会增加流向与认知相关的大脑区域的血流量",
+          "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+          "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html\n\n Comments URL: https://news.ycombinator.com/item?id=50978800\n\n Points: 124\n\n # Comments: 52",
+          "summaryZh": "文章网址：https://www.kumc.edu/about/news/news-archive/blueberry-brain-health.html\n\n 评论网址：https://news.ycombinator.com/item?id=50978800\n\n 积分：124\n\n # 评论: 52",
+          "publishedAt": "2026-12-20T16:57:50.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50978800",
+          "author": "giuliomagnifico"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50977830",
+          "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+          "titleZh": "自由能原理：统一的大脑理论？ (2010) [pdf]",
+          "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+          "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf\n\n Comments URL: https://news.ycombinator.com/item?id=50977830\n\n Points: 67\n\n # Comments: 29",
+          "summaryZh": "文章网址：https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf\n\n 评论网址：https://news.ycombinator.com/item?id=50977830\n\n 积分：67\n\n # 评论: 29",
+          "publishedAt": "2026-12-20T15:23:44.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50977830",
+          "author": "wallflower"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50977627",
+          "title": "Ask HN: What are your predictions for 2027?",
+          "titleZh": "问 HN：您对 2027 年有何预测？",
+          "link": "https://news.ycombinator.com/item?id=50977627",
+          "summary": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 2018: https://news.ycombinator.com/item?id=16007988 2017: none? 2016: https://news.ycombinator.com/item?id=10809767 2015: https://news.ycombinator.com/item?id=8822723 2014: https://news.ycombinator.com/item?id=6994370 2013: none? 2012: https://news.ycombinator.com/item?id=3395201 2011: https://news.ycombinator.com/item?id=1970023 2010: https://news.ycombinator.com/item?id=1025681\n\n Comments URL: https://news.ycombinator.com/item?id=50977627\n\n Points: 182\n\n # Comments: 401",
+          "summaryZh": "- 使用列表而不是长段落。 - 每个列表项一个预测。\n历史： 2026 年：https://news.ycombinator.com/item?id=46297348 2025 年：https://news.ycombinator.com/item?id=42490343 2024 年：https://news.ycombinator.com/item?id=38777115 2023 年： https://news.ycombinator.com/item?id=34125628 2022 年：https://news.ycombinator.com/item?id=29746236 2021 年：https://news.ycombinator.com/item?id=25594068 2020 年：https://news.ycombinator.com/item?id=21802596 2019 年：https://news.ycombinator.com/item?id=18753859 2018 年：https://news.ycombinator.com/item?id=16007988 2017 年：没有？ 2016 年：https://news.ycombinator.com/item?id=10809767 2015 年：https://news.ycombinator.com/item?id=8822723 2014 年：https://news.ycombinator.com/item?id=6994370 2013 年：无？ 2012 年：https://news.ycombinator.com/item?id=3395201 2011 年：https://news.ycombinator.com/item?id=1970023 2010 年：https://news.ycombinator.com/item?id=1025681\n\n 评论网址：https://news.ycombinator.com/item?id=50977627\n\n 积分：182\n\n # 评论：401",
+          "publishedAt": "2026-12-20T15:06:01.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50977627",
+          "author": "csomar"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50977377",
+          "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+          "titleZh": "Show HN：打开51个直接取消链接列表和退款纠纷脚本",
+          "link": "https://github.com/hitxueliang/cancel-without-pain",
+          "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain\n\n Comments URL: https://news.ycombinator.com/item?id=50977377\n\n Points: 115\n\n # Comments: 10",
+          "summaryZh": "文章网址：https://github.com/hitxueliang/cancel-without-pain\n\n 评论网址：https://news.ycombinator.com/item?id=50977377\n\n 积分：115\n\n # 评论: 10",
+          "publishedAt": "2026-12-20T14:40:15.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50977377",
+          "author": "JiachengMiao25"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50977135",
+          "title": "Ask HN: Future of AI?",
+          "titleZh": "问 HN：人工智能的未来？",
+          "link": "https://news.ycombinator.com/item?id=50977135",
+          "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?\n\n Comments URL: https://news.ycombinator.com/item?id=50977135\n\n Points: 118\n\n # Comments: 237",
+          "summaryZh": "考虑到人工智能目前在所有软件工作上都做得很好，甚至正在吞噬许多初创公司，有人对未来有一个现实的想法吗？或者关于竞争优势可能是什么或者我们正在进入什么新世界和动态的想法？\n\n 评论网址：https://news.ycombinator.com/item?id=50977135\n\n 积分：118\n\n # 评论：237",
+          "publishedAt": "2026-12-20T14:12:38.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50977135",
+          "author": "Mahdiii"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50976255",
+          "title": "Block Anthropic traffic from your websites",
+          "titleZh": "阻止来自您网站的人为流量",
+          "link": "https://github.com/LEXUGE/robotic",
+          "summary": "Article URL: https://github.com/LEXUGE/robotic\n\n Comments URL: https://news.ycombinator.com/item?id=50976255\n\n Points: 1256\n\n # Comments: 531",
+          "summaryZh": "文章网址：https://github.com/LEXUGE/robotic\n\n 评论网址：https://news.ycombinator.com/item?id=50976255\n\n 积分：1256\n\n # 评论: 531",
+          "publishedAt": "2026-12-20T12:37:23.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50976255",
+          "author": "ashbreaker"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50975635",
+          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+          "titleZh": "Cloudflare 会阻止试图避免被指纹识别的用户",
+          "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+          "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\n\n Comments URL: https://news.ycombinator.com/item?id=50975635\n\n Points: 551\n\n # Comments: 290",
+          "summaryZh": "文章网址：https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\n\n 评论网址：https://news.ycombinator.com/item?id=50975635\n\n 积分：551\n\n # 评论：290",
+          "publishedAt": "2026-12-20T11:13:15.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50975635",
+          "author": "ferfumarma"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50975293",
+          "title": "40C3 – Schedule Calendar",
+          "titleZh": "40C3 – 日程日历",
+          "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+          "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/\n\n Comments URL: https://news.ycombinator.com/item?id=50975293\n\n Points: 173\n\n # Comments: 29",
+          "summaryZh": "文章网址：https://fahrplan.events.ccc.de/congress/2026/fahrplan/\n\n 评论网址：https://news.ycombinator.com/item?id=50975293\n\n 积分：173\n\n # 评论: 29",
+          "publishedAt": "2026-12-20T10:20:00.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50975293",
+          "author": "qwertox"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50975131",
+          "title": "Show HN: A web browser for going down rabbit holes",
+          "titleZh": "Show HN：一个可以深入兔子洞的网络浏览器",
+          "link": "https://news.ycombinator.com/item?id=50975131",
+          "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally. It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority. The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!) I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place. I'd love to hear what you think, good or bad!\n\n Comments URL: https://news.ycombinator.com/item?id=50975131\n\n Points: 366\n\n # Comments: 164",
+          "summaryZh": "嘿，HN！我是 John，Canvas 浏览器背后的独立开发者。我一直在使用类似画布的 UI 来工作，并且想知道：如果我们可以应用相同的 UX 来浏览互联网会怎么样？经过几个月的努力，我正在分享我的小实验：https://canvasbrowser.io 您无需打开选项卡，而是在无限画布上打开网页。 Option+单击链接，将在其源旁边打开一个新页面。您可以移动页面、调整页面大小、缩小以查看整个兔子洞或按空格键进入“焦点模式”并正常浏览。它是免费的，仍然处于早期阶段，目前仅在 macOS 15+（Apple 芯片）上可用。多平台支持是我的第一要务。 macOS 应用程序是用 Swift 构建的，画布引擎是用 Rust 编写的，而 Chromium 则为 Web 渲染提供支持。这个业余项目也是重新使用 Swift 的借口（自 2014 年以来发生了很多变化！）我不确定这对每个人来说都是更好的用户体验，但我真的很喜欢它进行深入研究。我不一定想打开更少的选项卡；我只想记住为什么我首先打开它们。我很想听听你的想法，无论好还是坏！\n\n 评论网址：https://news.ycombinator.com/item?id=50975131\n\n 积分：366\n\n # 评论: 164",
+          "publishedAt": "2026-12-20T09:50:06.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50975131",
+          "author": "johndamaia"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50974454",
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "titleZh": "TypeScript 的新 Content Mapper API 意义重大",
+          "link": "https://colinhacks.com/essays/typescript-content-mappers",
+          "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers\n\n Comments URL: https://news.ycombinator.com/item?id=50974454\n\n Points: 481\n\n # Comments: 118",
+          "summaryZh": "文章网址：https://colinhacks.com/essays/typescript-content-mappers\n\n 评论网址：https://news.ycombinator.com/item?id=50974454\n\n 积分：481\n\n # 评论: 118",
+          "publishedAt": "2026-12-20T07:48:49.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50974454",
+          "author": "colinmcd"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50972208",
+          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+          "titleZh": "Birch 和 Swinnerton-Dyer 对于 Q 上的椭圆曲线的秩猜想",
+          "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+          "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\n\n Comments URL: https://news.ycombinator.com/item?id=50972208\n\n Points: 366\n\n # Comments: 274",
+          "summaryZh": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\n\n 评论网址：https://news.ycombinator.com/item?id=50972208\n\n 积分：366\n\n # 评论：274",
+          "publishedAt": "2026-12-20T00:59:15.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50972208",
+          "author": "aghuang"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50968353",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "titleZh": "告诉 HN：Opus 5.5 拒绝处理任何“与生物学相关”的代码",
+          "link": "https://news.ycombinator.com/item?id=50968353",
+          "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\n Comments URL: https://news.ycombinator.com/item?id=50968353\n\n Points: 1769\n\n # Comments: 526",
+          "summaryZh": "我是一名博士后，从事生物医学研究。我们的团队专注于人类血细胞的计算分析，并定期根据我们的数据训练深度学习模型。一段时间以来，我的大部分代码都使用 OpenAI 和 OpenCode。最近，我们举办了 Claude For Science 活动，科学团队可以享受 100 美元的大幅折扣。这是一个非常好的交易，并且在大约两个月的时间里效果很好。我们研究所的许多人也报名参加了同一个套餐。不过，几天前质量大幅恶化。 Opus 5.5 只是拒绝用棍子碰我的任何代码。我只收到一条消息，说安全措施标记了我的会话，并且： > 详细信息：[生物] 当然，没有理由从生物安全角度标记该工作。我只是分析来自健康捐赠者的稳态数据。我还看到 Opus 5.5 试图为我研究一项资助提案，当时我正在请求计算资源来开发一个非常通用的生物信息学工具，但失败了。令人惊讶的是《神鬼寓言 5.2》（目前）仍然有效。这个故事没有任何道德意义，我对任何人工智能提供商的忠诚度都是零，并且知道他们可以随时停止工作。 tl;dr Opus 5.5 拒绝使用我的任何“生物学机器学习”代码。\n\n 评论网址：https://news.ycombinator.com/item?id=50968353\n\n 积分：1769\n\n # 评论: 526",
+          "publishedAt": "2026-12-19T18:29:30.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50968353",
+          "author": "f6v"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50965179",
+          "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+          "titleZh": "使用 9 个螺线管和精确定时翻转 450 像素 [视频]",
+          "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
+          "summary": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c\n\n Comments URL: https://news.ycombinator.com/item?id=50965179\n\n Points: 103\n\n # Comments: 12",
+          "summaryZh": "文章网址：https://www.youtube.com/watch?v=t78lDbjub_c\n\n 评论网址：https://news.ycombinator.com/item?id=50965179\n\n 积分：103\n\n # 评论: 12",
+          "publishedAt": "2026-12-19T14:15:53.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50965179",
+          "author": "moyer"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50960527",
+          "title": "The next version of Bluetooth will stream video",
+          "titleZh": "下一版本的蓝牙将传输视频",
+          "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+          "summary": "Article URL: https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/\n\n Comments URL: https://news.ycombinator.com/item?id=50960527\n\n Points: 60\n\n # Comments: 41",
+          "summaryZh": "文章网址：https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/\n\n 评论网址：https://news.ycombinator.com/item?id=50960527\n\n 积分：60\n\n # 评论: 41",
+          "publishedAt": "2026-12-19T02:13:35.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50960527",
+          "author": "DamnInteresting"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50952276",
+          "title": "Mistral 5 Architecture Notes",
+          "titleZh": "Mistral 5 架构笔记",
+          "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+          "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html\n\n Comments URL: https://news.ycombinator.com/item?id=50952276\n\n Points: 199\n\n # Comments: 16",
+          "summaryZh": "文章网址：https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html\n\n 评论网址：https://news.ycombinator.com/item?id=50952276\n\n 积分：199\n\n # 评论: 16",
+          "publishedAt": "2026-12-18T14:51:24.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50952276",
+          "author": "ModelForge"
+        }
+      ]
     },
     {
       "id": "arxiv-cs-ai",
@@ -33,7 +248,7 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "home": "https://arxiv.org/list/cs.AI/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-12-20T16:40:54.166Z",
+      "fetchedAt": "2026-12-20T20:59:19.677Z",
       "count": 0,
       "items": []
     },
@@ -43,7 +258,7 @@
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "home": "https://arxiv.org/list/cs.LG/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-12-20T16:40:54.574Z",
+      "fetchedAt": "2026-12-20T20:59:20.084Z",
       "count": 0,
       "items": []
     }
