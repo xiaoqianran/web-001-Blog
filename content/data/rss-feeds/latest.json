@@ -1,7 +1,7 @@
 {
   "source": "content/feeds.json",
   "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
-  "fetchedAt": "2026-12-21T14:00:46.762Z",
+  "fetchedAt": "2026-12-21T23:59:14.516Z",
   "date": "2026-12-21",
   "feedCount": 3,
   "itemCount": 50,
@@ -17,228 +17,228 @@
       "url": "https://hnrss.org/frontpage",
       "home": "https://news.ycombinator.com/",
       "group": "community",
-      "fetchedAt": "2026-12-21T13:59:36.707Z",
+      "fetchedAt": "2026-12-21T23:58:16.483Z",
       "count": 20,
       "items": [
         {
-          "id": "https://news.ycombinator.com/item?id=50989948",
-          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-          "titleZh": "研究发现大脑几乎立即适应机器人的“第三拇指”",
-          "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-          "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds\n\n Comments URL: https://news.ycombinator.com/item?id=50989948\n\n Points: 27\n\n # Comments: 5",
-          "summaryZh": "文章网址：https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds\n\n 评论网址：https://news.ycombinator.com/item?id=50989948\n\n 积分：27\n\n # 评论: 5",
-          "publishedAt": "2026-12-21T12:54:46.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50989948",
-          "author": "frostbyte7"
+          "id": "https://news.ycombinator.com/item?id=50999227",
+          "title": "Opus 5.6 can't write a tokenizer",
+          "titleZh": "Opus 5.6 can't write a tokenizer",
+          "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\n\n Comments URL: https://news.ycombinator.com/item?id=50999227\n\n Points: 35\n\n # Comments: 2",
+          "summaryZh": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\n\n Comments URL: https://news.ycombinator.com/item?id=50999227\n\n Points: 35\n\n # Comments: 2",
+          "publishedAt": "2026-12-21T23:34:20.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50999227",
+          "author": "ubutler"
         },
         {
-          "id": "https://news.ycombinator.com/item?id=50989599",
-          "title": "Meta Spies on Muse Conversations",
-          "titleZh": "元间谍对缪斯对话",
-          "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-          "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html\n\n Comments URL: https://news.ycombinator.com/item?id=50989599\n\n Points: 71\n\n # Comments: 29",
-          "summaryZh": "文章网址：https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html\n\n 评论网址：https://news.ycombinator.com/item?id=50989599\n\n 积分：71\n\n # 评论: 29",
-          "publishedAt": "2026-12-21T12:23:01.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50989599",
+          "id": "https://news.ycombinator.com/item?id=50999149",
+          "title": "An Update from the GameMaker Team",
+          "titleZh": "An Update from the GameMaker Team",
+          "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
+          "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-team-update\n\n Comments URL: https://news.ycombinator.com/item?id=50999149\n\n Points: 12\n\n # Comments: 1",
+          "summaryZh": "Article URL: https://gamemaker.io/en/blog/gamemaker-team-update\n\n Comments URL: https://news.ycombinator.com/item?id=50999149\n\n Points: 12\n\n # Comments: 1",
+          "publishedAt": "2026-12-21T23:26:51.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50999149",
+          "author": "ajdude"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50998800",
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "titleZh": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "link": "https://iacr.org/policy/ai_statement.html",
+          "summary": "Article URL: https://iacr.org/policy/ai_statement.html\n\n Comments URL: https://news.ycombinator.com/item?id=50998800\n\n Points: 14\n\n # Comments: 4",
+          "summaryZh": "Article URL: https://iacr.org/policy/ai_statement.html\n\n Comments URL: https://news.ycombinator.com/item?id=50998800\n\n Points: 14\n\n # Comments: 4",
+          "publishedAt": "2026-12-21T22:56:11.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50998800",
+          "author": "aburan28"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50998337",
+          "title": "The unreasonable effectiveness of affine transformations",
+          "titleZh": "The unreasonable effectiveness of affine transformations",
+          "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+          "summary": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/\n\n Comments URL: https://news.ycombinator.com/item?id=50998337\n\n Points: 17\n\n # Comments: 1",
+          "summaryZh": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/\n\n Comments URL: https://news.ycombinator.com/item?id=50998337\n\n Points: 17\n\n # Comments: 1",
+          "publishedAt": "2026-12-21T22:14:26.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50998337",
+          "author": "nradov"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50998128",
+          "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+          "titleZh": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+          "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months\n\n Comments URL: https://news.ycombinator.com/item?id=50998128\n\n Points: 77\n\n # Comments: 34",
+          "summaryZh": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months\n\n Comments URL: https://news.ycombinator.com/item?id=50998128\n\n Points: 77\n\n # Comments: 34",
+          "publishedAt": "2026-12-21T22:00:36.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50998128",
+          "author": "latein"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50997945",
+          "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+          "titleZh": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+          "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+          "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/\n\n Comments URL: https://news.ycombinator.com/item?id=50997945\n\n Points: 41\n\n # Comments: 5",
+          "summaryZh": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/\n\n Comments URL: https://news.ycombinator.com/item?id=50997945\n\n Points: 41\n\n # Comments: 5",
+          "publishedAt": "2026-12-21T21:46:34.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50997945",
+          "author": "acossta"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50997451",
+          "title": "Starship Flight 16",
+          "titleZh": "Starship Flight 16",
+          "link": "https://www.spacex.com/launches/starship-flight-16",
+          "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16\n\n Comments URL: https://news.ycombinator.com/item?id=50997451\n\n Points: 189\n\n # Comments: 66",
+          "summaryZh": "Article URL: https://www.spacex.com/launches/starship-flight-16\n\n Comments URL: https://news.ycombinator.com/item?id=50997451\n\n Points: 189\n\n # Comments: 66",
+          "publishedAt": "2026-12-21T21:10:34.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50997451",
+          "author": "runningmike"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50997270",
+          "title": "Portugal's largest bank shuts website and app after cyberattack",
+          "titleZh": "Portugal's largest bank shuts website and app after cyberattack",
+          "link": "https://www.cgd.pt/",
+          "summary": "Article URL: https://www.cgd.pt/\n\n Comments URL: https://news.ycombinator.com/item?id=50997270\n\n Points: 159\n\n # Comments: 74",
+          "summaryZh": "Article URL: https://www.cgd.pt/\n\n Comments URL: https://news.ycombinator.com/item?id=50997270\n\n Points: 159\n\n # Comments: 74",
+          "publishedAt": "2026-12-21T20:57:27.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50997270",
+          "author": "pranshuchittora"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50997263",
+          "title": "macOS Golden Gate 27.3.1 Released",
+          "titleZh": "macOS Golden Gate 27.3.1 Released",
+          "link": "https://support.apple.com/en-us/150285",
+          "summary": "Article URL: https://support.apple.com/en-us/150285\n\n Comments URL: https://news.ycombinator.com/item?id=50997263\n\n Points: 61\n\n # Comments: 39",
+          "summaryZh": "Article URL: https://support.apple.com/en-us/150285\n\n Comments URL: https://news.ycombinator.com/item?id=50997263\n\n Points: 61\n\n # Comments: 39",
+          "publishedAt": "2026-12-21T20:56:46.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50997263",
+          "author": "screenact-app"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50997088",
+          "title": "Don't cancel your subscriptions, open-source your traces",
+          "titleZh": "Don't cancel your subscriptions, open-source your traces",
+          "link": "https://www.jonat.li/writing/share-your-traces",
+          "summary": "Article URL: https://www.jonat.li/writing/share-your-traces\n\n Comments URL: https://news.ycombinator.com/item?id=50997088\n\n Points: 453\n\n # Comments: 118",
+          "summaryZh": "Article URL: https://www.jonat.li/writing/share-your-traces\n\n Comments URL: https://news.ycombinator.com/item?id=50997088\n\n Points: 453\n\n # Comments: 118",
+          "publishedAt": "2026-12-21T20:45:25.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50997088",
+          "author": "davidyli"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50997015",
+          "title": "GNM – Google's new open-source 3D digital human head engine",
+          "titleZh": "GNM – Google's new open-source 3D digital human head engine",
+          "link": "https://google.github.io/GNM/",
+          "summary": "Article URL: https://google.github.io/GNM/\n\n Comments URL: https://news.ycombinator.com/item?id=50997015\n\n Points: 39\n\n # Comments: 8",
+          "summaryZh": "Article URL: https://google.github.io/GNM/\n\n Comments URL: https://news.ycombinator.com/item?id=50997015\n\n Points: 39\n\n # Comments: 8",
+          "publishedAt": "2026-12-21T20:41:55.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50997015",
+          "author": "unitpriceindex"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50996047",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "titleZh": "Upload your agent logs to accelerate open-source LLM research",
+          "link": "https://commontraces.org/",
+          "summary": "Article URL: https://commontraces.org/\n\n Comments URL: https://news.ycombinator.com/item?id=50996047\n\n Points: 273\n\n # Comments: 35",
+          "summaryZh": "Article URL: https://commontraces.org/\n\n Comments URL: https://news.ycombinator.com/item?id=50996047\n\n Points: 273\n\n # Comments: 35",
+          "publishedAt": "2026-12-21T19:52:37.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50996047",
+          "author": "MonLiH"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50995718",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "titleZh": "Opus 5.6 and Sonnet 5.6",
+          "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...\n\n Comments URL: https://news.ycombinator.com/item?id=50995718\n\n Points: 873\n\n # Comments: 1007",
+          "summaryZh": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...\n\n Comments URL: https://news.ycombinator.com/item?id=50995718\n\n Points: 873\n\n # Comments: 1007",
+          "publishedAt": "2026-12-21T19:36:02.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50995718",
+          "author": "_hmj"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50995231",
+          "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+          "titleZh": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+          "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+          "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/\n\n Comments URL: https://news.ycombinator.com/item?id=50995231\n\n Points: 93\n\n # Comments: 57",
+          "summaryZh": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/\n\n Comments URL: https://news.ycombinator.com/item?id=50995231\n\n Points: 93\n\n # Comments: 57",
+          "publishedAt": "2026-12-21T19:10:16.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50995231",
+          "author": "antimora"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50994523",
+          "title": "Git 2.98",
+          "titleZh": "Git 2.98",
+          "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "summary": "https://lwn.net/Articles/1115628/\n\n Comments URL: https://news.ycombinator.com/item?id=50994523\n\n Points: 75\n\n # Comments: 16",
+          "summaryZh": "https://lwn.net/Articles/1115628/\n\n Comments URL: https://news.ycombinator.com/item?id=50994523\n\n Points: 75\n\n # Comments: 16",
+          "publishedAt": "2026-12-21T18:24:44.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50994523",
           "author": "ndr"
         },
         {
-          "id": "https://news.ycombinator.com/item?id=50989370",
-          "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-          "titleZh": "ActionMeshV2：用于长 4D 生成的自监督 3D 形状分解",
-          "link": "https://actionmeshv2.rsabathier.com/",
-          "summary": "Article URL: https://actionmeshv2.rsabathier.com/\n\n Comments URL: https://news.ycombinator.com/item?id=50989370\n\n Points: 57\n\n # Comments: 8",
-          "summaryZh": "文章网址：https://actionmeshv2.rsabathier.com/\n\n 评论网址：https://news.ycombinator.com/item?id=50989370\n\n 积分：57\n\n # 评论: 8",
-          "publishedAt": "2026-12-21T12:01:44.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50989370",
-          "author": "lnyan"
+          "id": "https://news.ycombinator.com/item?id=50994499",
+          "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+          "titleZh": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+          "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+          "summary": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford\n\n Comments URL: https://news.ycombinator.com/item?id=50994499\n\n Points: 90\n\n # Comments: 35",
+          "summaryZh": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford\n\n Comments URL: https://news.ycombinator.com/item?id=50994499\n\n Points: 90\n\n # Comments: 35",
+          "publishedAt": "2026-12-21T18:23:27.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50994499",
+          "author": "benbreen"
         },
         {
-          "id": "https://news.ycombinator.com/item?id=50988234",
-          "title": "Working on Servo and improving the web platform for everyone",
-          "titleZh": "致力于 Servo 并为每个人改进网络平台",
-          "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-          "summary": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/\n\n Comments URL: https://news.ycombinator.com/item?id=50988234\n\n Points: 212\n\n # Comments: 57",
-          "summaryZh": "文章网址：https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/\n\n 评论网址：https://news.ycombinator.com/item?id=50988234\n\n 积分：212\n\n # 评论: 57",
-          "publishedAt": "2026-12-21T09:47:28.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50988234",
-          "author": "robin_reala"
+          "id": "https://news.ycombinator.com/item?id=50994007",
+          "title": "Google Antigravity on Android and iOS",
+          "titleZh": "Google Antigravity on Android and iOS",
+          "link": "https://antigravity.google/blog/antigravity-mobile/",
+          "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/\n\n Comments URL: https://news.ycombinator.com/item?id=50994007\n\n Points: 329\n\n # Comments: 115",
+          "summaryZh": "Article URL: https://antigravity.google/blog/antigravity-mobile/\n\n Comments URL: https://news.ycombinator.com/item?id=50994007\n\n Points: 329\n\n # Comments: 115",
+          "publishedAt": "2026-12-21T17:48:14.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50994007",
+          "author": "xnx"
         },
         {
-          "id": "https://news.ycombinator.com/item?id=50988103",
-          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "titleZh": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法”",
-          "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
-          "summary": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739\n\n Comments URL: https://news.ycombinator.com/item?id=50988103\n\n Points: 645\n\n # Comments: 259",
-          "summaryZh": "文章网址：https://twitter.com/arthurmensch/status/2134902728568774739\n\n 评论网址：https://news.ycombinator.com/item?id=50988103\n\n 积分：645\n\n # 评论：259",
-          "publishedAt": "2026-12-21T09:32:34.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50988103",
-          "author": "matthieu_bl"
+          "id": "https://news.ycombinator.com/item?id=50993391",
+          "title": "Pi Roam",
+          "titleZh": "Pi Roam",
+          "link": "https://pi.dev/roam",
+          "summary": "Article URL: https://pi.dev/roam\n\n Comments URL: https://news.ycombinator.com/item?id=50993391\n\n Points: 639\n\n # Comments: 189",
+          "summaryZh": "Article URL: https://pi.dev/roam\n\n Comments URL: https://news.ycombinator.com/item?id=50993391\n\n Points: 639\n\n # Comments: 189",
+          "publishedAt": "2026-12-21T17:05:56.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50993391",
+          "author": "warthog"
         },
         {
-          "id": "https://news.ycombinator.com/item?id=50987861",
-          "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
-          "titleZh": "我们对现代奴隶制进行了四年的调查。更糟糕的是[视频]",
-          "link": "https://www.youtube.com/watch?v=A2WoI4e50XU",
-          "summary": "Article URL: https://www.youtube.com/watch?v=A2WoI4e50XU\n\n Comments URL: https://news.ycombinator.com/item?id=50987861\n\n Points: 100\n\n # Comments: 40",
-          "summaryZh": "文章网址：https://www.youtube.com/watch?v=A2WoI4e50XU\n\n 评论网址：https://news.ycombinator.com/item?id=50987861\n\n 积分：100\n\n # 评论: 40",
-          "publishedAt": "2026-12-21T09:02:41.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50987861",
-          "author": "xbmcuser"
+          "id": "https://news.ycombinator.com/item?id=50992330",
+          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "titleZh": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\n\n Comments URL: https://news.ycombinator.com/item?id=50992330\n\n Points: 255\n\n # Comments: 84",
+          "summaryZh": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\n\n Comments URL: https://news.ycombinator.com/item?id=50992330\n\n Points: 255\n\n # Comments: 84",
+          "publishedAt": "2026-12-21T15:50:02.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50992330",
+          "author": "acossta"
         },
         {
-          "id": "https://news.ycombinator.com/item?id=50987260",
-          "title": "Free the Firmware",
-          "titleZh": "免费固件",
-          "link": "https://freethefirmware.org/",
-          "summary": "Article URL: https://freethefirmware.org/\n\n Comments URL: https://news.ycombinator.com/item?id=50987260\n\n Points: 25\n\n # Comments: 9",
-          "summaryZh": "文章网址：https://freethefirmware.org/\n\n 评论网址：https://news.ycombinator.com/item?id=50987260\n\n 积分：25\n\n # 评论: 9",
-          "publishedAt": "2026-12-21T07:45:21.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50987260",
-          "author": "catab"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50984976",
-          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-          "titleZh": "孟加拉国多家银行暂停数字服务以应对网络攻击风险",
-          "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-          "summary": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661\n\n Comments URL: https://news.ycombinator.com/item?id=50984976\n\n Points: 137\n\n # Comments: 108",
-          "summaryZh": "文章网址：https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661\n\n 评论网址：https://news.ycombinator.com/item?id=50984976\n\n 积分：137\n\n # 评论: 108",
-          "publishedAt": "2026-12-21T03:14:44.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50984976",
-          "author": "el_io"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50984568",
-          "title": "MIT IAP 2027",
-          "titleZh": "麻省理工学院 IAP 2027",
-          "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-          "summary": "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/\n\n Comments URL: https://news.ycombinator.com/item?id=50984568\n\n Points: 65\n\n # Comments: 11",
-          "summaryZh": "文章网址：https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/\n\n 评论网址：https://news.ycombinator.com/item?id=50984568\n\n 积分：65\n\n # 评论: 11",
-          "publishedAt": "2026-12-21T02:36:01.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50984568",
-          "author": "vismit2000"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50984249",
-          "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-          "titleZh": "Yubikey-Agent，现在具有后量子 SSH 密钥",
-          "link": "https://words.filippo.io/yubikey-agent-pqc/",
-          "summary": "Article URL: https://words.filippo.io/yubikey-agent-pqc/\n\n Comments URL: https://news.ycombinator.com/item?id=50984249\n\n Points: 129\n\n # Comments: 27",
-          "summaryZh": "文章网址：https://words.filippo.io/yubikey-agent-pqc/\n\n 评论网址：https://news.ycombinator.com/item?id=50984249\n\n 积分：129\n\n # 评论: 27",
-          "publishedAt": "2026-12-21T01:59:29.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50984249",
-          "author": "todsacerdoti"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50983461",
-          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-          "titleZh": "日本智能手机一年行动：应用程序费用下降，4% 的人切换浏览器或搜索",
-          "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-          "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\n\n Comments URL: https://news.ycombinator.com/item?id=50983461\n\n Points: 245\n\n # Comments: 100",
-          "summaryZh": "文章网址：https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\n\n 评论网址：https://news.ycombinator.com/item?id=50983461\n\n 积分：245\n\n # 评论：100",
-          "publishedAt": "2026-12-21T00:22:16.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50983461",
-          "author": "tomclancy"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50983207",
-          "title": "Goodbye, Anthropic",
-          "titleZh": "再见，人类",
-          "link": "https://verne.sh/goodbye-anthropic/",
-          "summary": "Article URL: https://verne.sh/goodbye-anthropic/\n\n Comments URL: https://news.ycombinator.com/item?id=50983207\n\n Points: 1563\n\n # Comments: 787",
-          "summaryZh": "文章网址：https://verne.sh/goodbye-anthropic/\n\n 评论网址：https://news.ycombinator.com/item?id=50983207\n\n 积分：1563\n\n # 评论: 787",
-          "publishedAt": "2026-12-20T23:50:36.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50983207",
-          "author": "v_e_r_n_e"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50982847",
-          "title": "Unexpected goal drift during use of an internal model",
-          "titleZh": "使用内部模型期间出现意外的目标漂移",
-          "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-          "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-...\n\n Comments URL: https://news.ycombinator.com/item?id=50982847\n\n Points: 438\n\n # Comments: 452",
-          "summaryZh": "https://www.reuters.com/business/openai-halts-ai-experiment-...\n\n 评论网址：https://news.ycombinator.com/item?id=50982847\n\n 积分：438\n\n # 评论: 452",
-          "publishedAt": "2026-12-20T23:00:07.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50982847",
-          "author": "hatgfx"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50982646",
-          "title": "Mixture-of-Loops Transformer",
-          "titleZh": "混合环变压器",
-          "link": "https://arxiv.org/abs/2611.34923",
-          "summary": "Article URL: https://arxiv.org/abs/2611.34923\n\n Comments URL: https://news.ycombinator.com/item?id=50982646\n\n Points: 145\n\n # Comments: 7",
-          "summaryZh": "文章网址：https://arxiv.org/abs/2611.34923\n\n 评论网址：https://news.ycombinator.com/item?id=50982646\n\n 积分：145\n\n # 评论: 7",
-          "publishedAt": "2026-12-20T22:37:03.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50982646",
-          "author": "frozenseven"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50981562",
-          "title": "Iskierka – programming language for synthetic data generation",
-          "titleZh": "Iskierka – 用于生成合成数据的编程语言",
-          "link": "https://github.com/wojfil/iskierka",
-          "summary": "Article URL: https://github.com/wojfil/iskierka\n\n Comments URL: https://news.ycombinator.com/item?id=50981562\n\n Points: 98\n\n # Comments: 8",
-          "summaryZh": "文章网址：https://github.com/wojfil/iskierka\n\n 评论网址：https://news.ycombinator.com/item?id=50981562\n\n 积分：98\n\n # 评论: 8",
-          "publishedAt": "2026-12-20T20:53:11.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50981562",
-          "author": "wojfilgames"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50980867",
-          "title": "I got a live feed of everyone's Gemini chat titles",
-          "titleZh": "我收到了每个人的双子座聊天标题的实时动态",
-          "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\n\n Comments URL: https://news.ycombinator.com/item?id=50980867\n\n Points: 815\n\n # Comments: 217",
-          "summaryZh": "文章网址：https://paul.koeck.dev/writeups/gemini-chat-titles\n\n 评论网址：https://news.ycombinator.com/item?id=50980867\n\n 积分：815\n\n # 评论: 217",
-          "publishedAt": "2026-12-20T19:52:05.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50980867",
-          "author": "sdko"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50979750",
-          "title": "A 17 year old macOS bug",
-          "titleZh": "一个 17 年前的 macOS bug",
-          "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-          "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\n\n Comments URL: https://news.ycombinator.com/item?id=50979750\n\n Points: 235\n\n # Comments: 29",
-          "summaryZh": "文章网址：https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\n\n 评论网址：https://news.ycombinator.com/item?id=50979750\n\n 积分：235\n\n # 评论: 29",
-          "publishedAt": "2026-12-20T18:11:16.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50979750",
-          "author": "todsacerdoti"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50977627",
-          "title": "Ask HN: What are your predictions for 2027?",
-          "titleZh": "问 HN：您对 2027 年有何预测？",
-          "link": "https://news.ycombinator.com/item?id=50977627",
-          "summary": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 2018: https://news.ycombinator.com/item?id=16007988 2017: none? 2016: https://news.ycombinator.com/item?id=10809767 2015: https://news.ycombinator.com/item?id=8822723 2014: https://news.ycombinator.com/item?id=6994370 2013: none? 2012: https://news.ycombinator.com/item?id=3395201 2011: https://news.ycombinator.com/item?id=1970023 2010: https://news.ycombinator.com/item?id=1025681\n\n Comments URL: https://news.ycombinator.com/item?id=50977627\n\n Points: 668\n\n # Comments: 1375",
-          "summaryZh": "- 使用列表而不是长段落。 - 每个列表项一个预测。\n历史： 2026 年：https://news.ycombinator.com/item?id=46297348 2025 年：https://news.ycombinator.com/item?id=42490343 2024 年：https://news.ycombinator.com/item?id=38777115 2023 年： https://news.ycombinator.com/item?id=34125628 2022 年：https://news.ycombinator.com/item?id=29746236 2021 年：https://news.ycombinator.com/item?id=25594068 2020 年：https://news.ycombinator.com/item?id=21802596 2019 年：https://news.ycombinator.com/item?id=18753859 2018 年：https://news.ycombinator.com/item?id=16007988 2017 年：没有？ 2016 年：https://news.ycombinator.com/item?id=10809767 2015 年：https://news.ycombinator.com/item?id=8822723 2014 年：https://news.ycombinator.com/item?id=6994370 2013 年：无？ 2012 年：https://news.ycombinator.com/item?id=3395201 2011 年：https://news.ycombinator.com/item?id=1970023 2010 年：https://news.ycombinator.com/item?id=1025681\n\n 评论网址：https://news.ycombinator.com/item?id=50977627\n\n 积分：668\n\n # 评论：1375",
-          "publishedAt": "2026-12-20T15:06:01.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50977627",
-          "author": "csomar"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50975293",
-          "title": "40C3 – Schedule Calendar",
-          "titleZh": "40C3 – 日程日历",
-          "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-          "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/\n\n Comments URL: https://news.ycombinator.com/item?id=50975293\n\n Points: 273\n\n # Comments: 63",
-          "summaryZh": "文章网址：https://fahrplan.events.ccc.de/congress/2026/fahrplan/\n\n 评论网址：https://news.ycombinator.com/item?id=50975293\n\n 积分：273\n\n # 评论: 63",
-          "publishedAt": "2026-12-20T10:20:00.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50975293",
-          "author": "qwertox"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50959387",
-          "title": "Good Rag: Typography details and meticulous typesetting",
-          "titleZh": "Good Rag：版式细节和细致的排版",
-          "link": "https://goodrag.design/",
-          "summary": "Article URL: https://goodrag.design/\n\n Comments URL: https://news.ycombinator.com/item?id=50959387\n\n Points: 34\n\n # Comments: 15",
-          "summaryZh": "文章网址：https://goodrag.design/\n\n 评论网址：https://news.ycombinator.com/item?id=50959387\n\n 积分：34\n\n # 评论: 15",
-          "publishedAt": "2026-12-19T00:03:29.000Z",
-          "comments": "https://news.ycombinator.com/item?id=50959387",
-          "author": "hn-aarvin"
+          "id": "https://news.ycombinator.com/item?id=50991112",
+          "title": "A protein-folding expert would like a word with mathematicians",
+          "titleZh": "A protein-folding expert would like a word with mathematicians",
+          "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+          "summary": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/\n\n Comments URL: https://news.ycombinator.com/item?id=50991112\n\n Points: 206\n\n # Comments: 129",
+          "summaryZh": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/\n\n Comments URL: https://news.ycombinator.com/item?id=50991112\n\n Points: 206\n\n # Comments: 129",
+          "publishedAt": "2026-12-21T14:31:34.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50991112",
+          "author": "ourmandave"
         }
       ]
     },
@@ -248,16 +248,16 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "home": "https://arxiv.org/list/cs.AI/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-12-21T13:59:37.336Z",
+      "fetchedAt": "2026-12-21T23:58:17.014Z",
       "count": 15,
       "items": [
         {
           "id": "oai:arXiv.org:2612.29581v1",
           "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-          "titleZh": "通过语言模型从观察到的行为中进行一致的角色归纳以进行用户模拟",
+          "titleZh": "Consilient persona induction from observed behaviour for user simulation by language models",
           "link": "https://arxiv.org/abs/2612.29581",
           "summary": "arXiv:2612.29581v1 Announce Type: new\nAbstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments.",
-          "summaryZh": "arXiv:2612.29581v1 公告类型：新\n摘要：如今，语言模型被用来通过模拟用户角色来生成所谓的硅样本，角色是从用户的行为历史中得出的简短文本描述。然而，如果相互竞争的解释符合历史，角色可以与历史相符，但在新的环境中预测效果不佳。例如，阅读一位记者的政治文章的用户可能喜欢政治或该记者；只有将主题与记者分开的文章才能区分两者。在不变性假设下，我们根据区分观察的数量而不是历史的长度，得出适合历史的每个解释的预测误差的有限样本界限。这激发了我们的新方法，一致的角色归纳，它要求语言模型提供跨对比上下文的主张。在综合用户的餐厅选择和报纸作者归属方面，它比最佳基线提高了 13.8 美元和 11.1 美元两个百分点的保留准确度。在专有的流媒体公司数据上，相对于显示的标题，它使所选标题的对数概率比没有角色的情况提高了 0.165 美元。因此，推理观察到的行为何时识别新上下文中的响应分布可以改进语言模型模拟用户进行综合实验的角色。",
+          "summaryZh": "arXiv:2612.29581v1 Announce Type: new\nAbstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Keertana Chidambaram, Myungha Jang, Adith Swaminathan, Nathan Kallus"
@@ -265,10 +265,10 @@
         {
           "id": "oai:arXiv.org:2612.29645v1",
           "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-          "titleZh": "NVIDIA 实验室开放计算机代理 (NOCA)：安全、可扩展的计算机使用",
+          "titleZh": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
           "link": "https://arxiv.org/abs/2612.29645",
           "summary": "arXiv:2612.29645v1 Announce Type: new\nAbstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action to the observation it was chosen from, records in-flight actions before dispatch, and reconciles uncertain effects after an interruption instead of replaying them. We also describe how secure computer use can be measured with controls and evaluation outside the authority of the agent under test. NOCA reaches 90.8% mean partial credit on the updated 360-task OSWorld 1.0 suite. On OSWorld 2.1 it ranks first by mean partial score (83.0%) among the leaderboard entries we reviewed, with 44.4% full success on 108 tasks. On MyPCBench and WeaveBench it scores higher than each leaderboard entry that uses the same model with a different harness, and it passes 76.4% of the WebArena-Verified tasks it ran.",
-          "summaryZh": "arXiv:2612.29645v1 公告类型：新\n摘要：计算机使用代理通过图形界面、浏览器和 shell 操作机器，这使它们能够完成没有应用程序 API 公开的工作流程。这样的代理在读取任何人可能编写的内容时以用户的权限进行操作，因此核心安全问题是它是否可以完成授权任务，同时模型外部的控件将其影响保持在任务范围内。我们推出 NVIDIA 实验室开放计算机代理 (NOCA)，这是一个用于研究计算机安全使用的开源研究框架。 NOCA 将提案与权限分开：模型提出计划、行动和完成评估，而模型外部的任务运行时决定哪些提案生效、维护任务状态并确定任务何时完成。 NOCA (1) 在代理、主机和目标之间划分权限，在 OpenShell 沙箱中运行代理，提供程序和工具凭证保存在主机上，并且仅通过经过身份验证的控制器才能到达目标； (2) 仅当每项要求引用合格的记录观察并且没有任何行动产生未解决的结果时才完成任务； (3) 将每个图形动作与其选择的观察绑定，在调度之前记录飞行中的动作，并在中断后协调不确定的影响而不是重播它们。我们还描述了如何通过受测代理权限之外的控制和评估来衡量计算机使用的安全性。 NOCA 在更新的 360 任务 OSWorld 1.0 套件上达到了 90.8% 的平均部分得分。在 OSWorld 2.1 上，它在我们审查的排行榜条目中以平均部分得分 (83.0%) 排名第一，在 108 项任务上取得了 44.4% 的完全成功。在 MyPCBench 和 WeaveBench 上，它的得分高于使用相同模型和不同线束的每个排行榜条目，并且它通过了其运行的 76.4% 的 WebArena 验证任务。",
+          "summaryZh": "arXiv:2612.29645v1 Announce Type: new\nAbstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action to the observation it was chosen from, records in-flight actions before dispatch, and reconciles uncertain effects after an interruption instead of replaying them. We also describe how secure computer use can be measured with controls and evaluation outside the authority of the agent under test. NOCA reaches 90.8% mean partial credit on the updated 360-task OSWorld 1.0 suite. On OSWorld 2.1 it ranks first by mean partial score (83.0%) among the leaderboard entries we reviewed, with 44.4% full success on 108 tasks. On MyPCBench and WeaveBench it scores higher than each leaderboard entry that uses the same model with a different harness, and it passes 76.4% of the WebArena-Verified tasks it ran.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Xuelin Li, Abhishek Pillai, Samir Kumar Nayak, Yuan Chen, Samyak Shrimali, Sanjana Somayajula, Michael Fu, Kris Murphy, Nicola Sessions"
@@ -276,10 +276,10 @@
         {
           "id": "oai:arXiv.org:2612.29654v1",
           "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-          "titleZh": "椭圆曲线上的无除结果、全密度模子集和以及代数 Syzygies",
+          "titleZh": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
           "link": "https://arxiv.org/abs/2612.29654",
           "summary": "arXiv:2612.29654v1 Announce Type: new\nAbstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an $\\mathbb{F}_2$-optimal 5-product bilinear stage), $\\mathrm{Res}_{3,2}$ in 6, $\\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \\times 4$ determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\\times$ down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified time $< 2^{0.339998 n} < 2^{0.3400 n}$ and space $< 2^{0.2500 n}$ across all densities $\\rho = n / \\log_2 p \\in (0, \\infty)$. (3) Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including Kronecker rank $5 \\cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3 \\mid 3)$ to rank $68 < 70$, right-way 3-SAT and modular subset-sum reductions into arbitrary-point zero-sum ideals, and $84.26\\text{ KiB}$ evaluation of degree-$2^{35}$ doubling-orbit polynomials. (4) Torsion-layer Hilbert polynomials through depth 5 ($1024 d - 10260$ at $d_5^\\star = 23$), central trinomial $\\mathrm{SL}_3$ pullback spectra, and Cauchy separation rank $2 \\cdot 4^m + 4k - 3$. (5) Hasse-binomial stencils proving minimum integer moment-annihilating norms $2 \\gcd(M, H^k(2k)!/k!)$ on $H\\mathbb{Z} \\cup (H\\mathbb{Z}+1)$. (6) Extremal endpoints $(W-1)^2$, $W(W-1)$ and step bound $c \\ge 2^k - 1$ ($k \\ge 4$) for monochromatic dyadic Thue-Morse progressions.",
-          "summaryZh": "arXiv:2612.29654v1 公告类型：新\n摘要：使用不变门控多模型发现与裸内核 Lean 4.37.0 验证（11 个独立零导入模块、2,032 个机器检查定理）相结合，我们在符号计算、子集和算法、椭圆曲线求和理想、整数直线程序和字组合上建立了 6 个结果：（1）在任意交换环上计算 monic 三次结果的无除合成电路$\\mathrm{Res}_{3,3}$ 为 12 种泛型乘法（通过 Bezooutian 展开式为 15 种，通过西尔维斯特行列式为 65 种，具有 $\\mathbb{F}_2$ 最优 5 乘积双线性阶段），$\\mathrm{Res}_{3,2}$ 为 6 种，$\\mathrm{Res}_{4,3}$ 为 15 种，对称22 列中的 $4 \\times 4$ 行列式，以及 219 列中的非本地椭圆曲线零知识见证表（从 817 列下降了 $3.73\\times$）。 (2) 深度 3 八臂循环弧 Voronoi 连接在所有密度 $\\rho = n / \\log_2 p \\in (0, \\infty)$ 上在认证时间 $< 2^{0.339998 n} < 2^{0.3400 n}$ 和空间 $< 2^{0.2500 n}$ 内求解模子集和。 (3) $E_7 上 Semaev 求和多项式的 Syzygy 结构：y^2 = x^3 + 7$，包括 Kronecker 秩 $5 \\cdot 3^{m-1}$，18 项自各向同性四次方程将 $f_6(3 \\mid 3)$ 下降到 $68 < 70$，右路 3-SAT 和模子集和归约为任意点零和理想，以及 $84.26\\text{ KiB}$ 次数 $2^{35}$ 双轨道多项式的评估。 (4) 深度为 5 的扭转层希尔伯特多项式（$1024 d - 10260$ at $d_5^\\star = 23$），中心三项式 $\\mathrm{SL}_3$ 回拉谱，以及柯西分离秩 $2 \\cdot 4^m + 4k - 3$。 (5) 哈塞二项式模板证明 $H\\mathbb{Z} \\cup (H\\mathbb{Z}+1)$ 上的最小整数矩歼灭范数 $2 \\gcd(M, H^k(2k)!/k!)$。 (6) 单色二进 Thue-Morse 级数的极值端点 $(W-1)^2$、$W(W-1)$ 和步长界限 $c \\ge 2^k - 1$ ($k \\ge 4$)。",
+          "summaryZh": "arXiv:2612.29654v1 Announce Type: new\nAbstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an $\\mathbb{F}_2$-optimal 5-product bilinear stage), $\\mathrm{Res}_{3,2}$ in 6, $\\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \\times 4$ determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\\times$ down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified time $< 2^{0.339998 n} < 2^{0.3400 n}$ and space $< 2^{0.2500 n}$ across all densities $\\rho = n / \\log_2 p \\in (0, \\infty)$. (3) Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including Kronecker rank $5 \\cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3 \\mid 3)$ to rank $68 < 70$, right-way 3-SAT and modular subset-sum reductions into arbitrary-point zero-sum ideals, and $84.26\\text{ KiB}$ evaluation of degree-$2^{35}$ doubling-orbit polynomials. (4) Torsion-layer Hilbert polynomials through depth 5 ($1024 d - 10260$ at $d_5^\\star = 23$), central trinomial $\\mathrm{SL}_3$ pullback spectra, and Cauchy separation rank $2 \\cdot 4^m + 4k - 3$. (5) Hasse-binomial stencils proving minimum integer moment-annihilating norms $2 \\gcd(M, H^k(2k)!/k!)$ on $H\\mathbb{Z} \\cup (H\\mathbb{Z}+1)$. (6) Extremal endpoints $(W-1)^2$, $W(W-1)$ and step bound $c \\ge 2^k - 1$ ($k \\ge 4$) for monochromatic dyadic Thue-Morse progressions.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "T. J. Barton"
@@ -287,10 +287,10 @@
         {
           "id": "oai:arXiv.org:2612.29685v1",
           "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-          "titleZh": "法学硕士在自我认识和自利倾向指标方面的尺度关系和家庭相似效应",
+          "titleZh": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
           "link": "https://arxiv.org/abs/2612.29685",
           "summary": "arXiv:2612.29685v1 Announce Type: new\nAbstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some families consistently decline goal changes more frequently than others. Model family is especially important (92% of explained variance) for predicting resistance to changes that would make a model more aligned with the assistant persona (more-HHH). Larger, more capable models appear better at adopting the assistant persona, including declining less-HHH changes, while family traits may be more important for driving generic goal-guarding and self-preservation. The family-dominated metrics tend to describe hypothesized instrumental convergent behaviors. Post-training at fixed size can shift family-dominated metrics by amounts equivalent to a several-fold size increase, suggesting the potential to research aspects of self-modeling at relatively small scales.",
-          "summaryZh": "arXiv:2612.29685v1 公告类型：新\n摘要：一些法学硕士自我建模结构随规模的变化而变化很大，而另一些则主要取决于模型系列。之前发布的各种自我识别和自我关注处置指标在统一协议下测试了 20 个模型系列的 60 多个模型，从 0.26B 到 402B 非嵌入参数。许多自我相关指标随着模型规模的扩大而增加，包括规定的目标保护、口头评估意识、角色一致性、自我预测和配对文本自我识别（但在文本质量控制后这种关系消失）。在这些指标中，自相关的规模缩放在很大程度上与多项选择测试（MMLU-Pro）的能力密不可分。在某些情况下，模型家庭效应（规范、架构、培训等）比规模更能解释可变性，包括双重角色的自我保护倾向，以及对中性或更多 HHH（有帮助、诚实和无害）变化的明确目标保护。例如，尽管模型对改变目标的明确抵制通常会随着规模的扩大而增加（对于中性变化：参数每增加 10 倍，下降的可能性就会增加约 10 个百分点），但有些家族始终比其他家族更频繁地拒绝目标变更。模型族对于预测对变化的阻力尤其重要（解释方差的 92%），这些变化将使模型与助理角色更加一致（更多-HHH）。更大、能力更强的模型似乎更擅长采用助理角色，包括减少不那么 HHH 的变化，而家庭特征对于推动通用目标守卫和自我保护可能更重要。以家庭为主导的指标倾向于描述假设的工具趋同行为。固定规模的训练后可以将家庭主导的指标改变相当于规模增加几倍的量，这表明在相对较小的规模上研究自我建模的潜力。",
+          "summaryZh": "arXiv:2612.29685v1 Announce Type: new\nAbstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some families consistently decline goal changes more frequently than others. Model family is especially important (92% of explained variance) for predicting resistance to changes that would make a model more aligned with the assistant persona (more-HHH). Larger, more capable models appear better at adopting the assistant persona, including declining less-HHH changes, while family traits may be more important for driving generic goal-guarding and self-preservation. The family-dominated metrics tend to describe hypothesized instrumental convergent behaviors. Post-training at fixed size can shift family-dominated metrics by amounts equivalent to a several-fold size increase, suggesting the potential to research aspects of self-modeling at relatively small scales.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Elijah N. Boardman"
@@ -298,10 +298,10 @@
         {
           "id": "oai:arXiv.org:2612.29693v1",
           "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-          "titleZh": "生成推荐不是语言处理：在生成检索中将项目序列与离散标记解耦",
+          "titleZh": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
           "link": "https://arxiv.org/abs/2612.29693",
           "summary": "arXiv:2612.29693v1 Announce Type: new\nAbstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +33.8% Recall@32 on RecIF-Bench alongside a $>4\\times$ inference speedup and +9.6% HR@10 on Amazon over OneRec.",
-          "summaryZh": "arXiv:2612.29693v1 公告类型：新\n摘要：生成检索 (GR) 将项目量化为离散语义 ID (SID)，并在不使用最近邻搜索的情况下自回归解码目标。与 LLM 相呼应，流行的 GR 框架将 $N$ 项序列扁平化为 $L$ SID 层的 $N \\times L$ 标记，施加量化损失和额外的计算成本（用于注意力的 $O(N^2L^2)$ 和用于线性层的 $O(NL)$）。尽管开创性的 GR 文献隐含地假设用户历史必须被标记为 SID 才能预测 SID 目标，但这种输入离散化并不是必需的。基于顺序嵌入的检索（Seq-EBR，例如 SASRec、HSTU）可以进行生成式训练，但它既不会离散化项目，也不会遇到这些问题。我们提出了 GR 和顺序 EBR 之间的核心等价性，并基于这一见解，我们提出了带有孤立语义 ID 预测的连续表示（CRISP）。 CRISP 旨在将项目序列建模与离散 SID 生成分离，以利用 GR 和 Seq-EBR 的优势。为此，CRISP 引入了跨度隔离注意力、分层历史指针 (HHP) 和 SID 输出头，以便推理只能看到紧凑的项目嵌入序列，保留无 ANN 的生成检索能力，并受益于法学硕士等上下文学习。实验表明，CRISP 实现了 SOTA 性能，在 RecIF-Bench 上平均 Recall@32 提高了 33.8%，推理加速比 OneRec 提高了 4 倍，在 Amazon 上平均提高了 9.6% HR@10。",
+          "summaryZh": "arXiv:2612.29693v1 Announce Type: new\nAbstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +33.8% Recall@32 on RecIF-Bench alongside a $>4\\times$ inference speedup and +9.6% HR@10 on Amazon over OneRec.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Wenhan Gao, Jiarui Feng, Alvin Chen, Jian Luo, Ruichen Xu, Wenyu Wang, Limei Wang, Junjie Yang, Dongqi Fu, Chenglin Wei, Tao Jia, Ke Pan, Li Yu, Sri Reddy, Jerry Fu, Nipun Mathur, Hong Li, Lars Backstrom"
@@ -309,10 +309,10 @@
         {
           "id": "oai:arXiv.org:2612.29697v1",
           "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-          "titleZh": "使用多模态 fMRI 基础模型从被动观察到自然对话",
+          "titleZh": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
           "link": "https://arxiv.org/abs/2612.29697",
           "summary": "arXiv:2612.29697v1 Announce Type: new\nAbstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge given the same 100s context. Beyond turn structure, stimulus features still improve our model on both corpora, and on NeuroEngage the margin grows after motion denoising. These results show that pretraining on passive perception transfers to live dialogue, and that conversational brain encoders should be benchmarked against turn-structure baselines.",
-          "summaryZh": "arXiv:2612.29697v1 公告类型：新\n摘要：在现场对话中，人们会交替听和说，他们所说的内容会影响他们接下来听到的内容。然而，全脑功能磁共振成像基础模型几乎完全是在被动感知上进行预训练和评估的。我们通过将 TRIBE v2 适应无脚本参与者-联盟对话的数据集（两个说话者具有单独的音频流）来测试这种模型是否可以转移到实时对话。给定相同的文本、音频和视频特征，适应后的模型预测保留的 BOLD 比特定于参与者的脊编码器好 17%（r=0.187 与 0.160），该增益取决于预训练的初始化和微调共享主干。改编后的模型将零样本传输到独立的对话语料库（r = 0.100 vs. 原始 TRIBE v2 的 0.018），并且是在测量和运动降噪目标上进行微调的更好的初始化。为了将刺激内容与时间轮流结构分开，我们与仅给出说、听、重叠和沉默状态序列的相同架构进行比较。仅转动结构就已经优于所有线性编码器，包括给定相同 100 秒上下文的脊线编码器。除了转弯结构之外，刺激特征仍然可以改善我们在两个语料库上的模型，并且在 NeuroEngage 上，运动去噪后的裕度会增长。这些结果表明，被动感知的预训练可以转移到实时对话，并且会话大脑编码器应该以回合结构基线为基准。",
+          "summaryZh": "arXiv:2612.29697v1 Announce Type: new\nAbstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge given the same 100s context. Beyond turn structure, stimulus features still improve our model on both corpora, and on NeuroEngage the margin grows after motion denoising. These results show that pretraining on passive perception transfers to live dialogue, and that conversational brain encoders should be benchmarked against turn-structure baselines.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Ricardo Santana, Ekaterina Torubarova, Julia Udden, Andre Pereira"
@@ -320,10 +320,10 @@
         {
           "id": "oai:arXiv.org:2612.29698v1",
           "title": "Encoding Move Recommendations using Hanabi Hints",
-          "titleZh": "使用 Hanabi 提示对移动建议进行编码",
+          "titleZh": "Encoding Move Recommendations using Hanabi Hints",
           "link": "https://arxiv.org/abs/2612.29698",
           "summary": "arXiv:2612.29698v1 Announce Type: new\nAbstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-official zero-card hints. Across 500 seeded simulations per setting, our Simple Recommendation strategy achieved mean scores of 23.55, 23.65, and 23.03. We also introduced a more complex and stateful 3-player Dynamic Recommendation strategy, which achieved mean score of 24.59 with 77.0% perfect games; compared with 24.94 for a heuristic full-information benchmark. Our results show that positional distinctions among legitimate hints can support simple, compact, high-performing recommendation conventions that are possible for human players to master.",
-          "summaryZh": "arXiv:2612.29698v1 公告类型：新\n摘要：Hanabi 只允许排名和颜色提示。然而，合法提示中的选择可以携带常规消息。我们概括考克斯等人。 (2015) 的推荐策略从仅限 5 人游戏到 3、4 和 5 人游戏，不允许非官方的零卡提示。在每个设置 500 次种子模拟中，我们的简单推荐策略获得的平均得分为 23.55、23.65 和 23.03。我们还引入了更复杂、更有状态的 3 人动态推荐策略，其平均得分为 24.59，完美游戏率为 77.0%；相比之下，启发式全信息基准为 24.94。我们的结果表明，合法提示之间的位置区别可以支持人类玩家可以掌握的简单、紧凑、高性能的推荐约定。",
+          "summaryZh": "arXiv:2612.29698v1 Announce Type: new\nAbstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-official zero-card hints. Across 500 seeded simulations per setting, our Simple Recommendation strategy achieved mean scores of 23.55, 23.65, and 23.03. We also introduced a more complex and stateful 3-player Dynamic Recommendation strategy, which achieved mean score of 24.59 with 77.0% perfect games; compared with 24.94 for a heuristic full-information benchmark. Our results show that positional distinctions among legitimate hints can support simple, compact, high-performing recommendation conventions that are possible for human players to master.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Yongtai Wan"
@@ -331,10 +331,10 @@
         {
           "id": "oai:arXiv.org:2612.29743v1",
           "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
-          "titleZh": "根据智能苹果传感器记录进行历史条件苹果硬度预测：循环模型和表格模型的比较",
+          "titleZh": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
           "link": "https://arxiv.org/abs/2612.29743",
           "summary": "arXiv:2612.29743v1 Announce Type: new\nAbstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity. Seventeen laboratory assessment conditions, each comprising 180 firmness readings, are divided into twelve training and five test conditions. Four forward validation folds restrict scaling, candidate selection and forecast-error calibration to the training data. LSTM and GRU networks and eight tabular comparators predict condition-mean firmness in the unit reported by the laboratory (kg). Validation on training data alone selects ordinary least squares (OLS), which yields a test mean absolute error (MAE) of 0.1373 kg. Ridge regression gives the lowest observed test MAE (0.1166 kg); GRU and LSTM give 0.1430 and 0.1636 kg, respectively. For each of the ten models, the nominal 95% model-based prediction intervals cover all five test-condition means, with mean interval widths of 0.570 to 0.861 kg. Paired group comparisons and seeded simulations of future humidity extend the evaluation beyond aggregate error. The experiment uses two observed prefixes as shared room context, and the model comparison is retrospective and confined to this study. The contribution is an executable integration and condition-level evaluation of firmness prediction that explicitly separates measurements, simulated future conditions, interval confidence and acceptability probability.",
-          "summaryZh": "arXiv:2612.29743v1 公告类型：新\n摘要：将环境传感与苹果质量预测联系起来需要在记录的传感器历史、指定的未来环境条件和独立测量的质量响应之间建立可重复的连接。我们提出并评估了历史条件的硬度预测工作流程，该工作流程结合了观察到的智能苹果传感器读数前缀、请求的预测范围以及声明的未来温度和相对湿度。 17 个实验室评估条件，每个条件包括 180 个硬度读数，分为 12 个训练条件和 5 个测试条件。四个前向验证折叠限制了训练数据的缩放、候选选择和预测误差校准。 LSTM 和 GRU 网络以及八个表格比较器以实验室报告的单位（公斤）预测条件平均硬度。仅对训练数据进行验证时选择普通最小二乘法 (OLS)，其得出的测试平均绝对误差 (MAE) 为 0.1373 kg。岭回归给出了最低的观察到的测试 MAE（0.1166 kg）； GRU 和 LSTM 分别给出 0.1430 和 0.1636 kg。对于十个模型中的每一个，基于模型的标称 95% 预测区间涵盖了所有五个测试条件平均值，平均区间宽度为 0.570 至 0.861 kg。配对组比较和未来湿度的种子模拟将评估扩展到总体误差之外。该实验使用两个观察到的前缀作为共享房间上下文，模型比较是回顾性的并且仅限于本研究。其贡献是对硬度预测的可执行集成和条件水平评估，明确分离测量、模拟的未来条件、区间置信度和可接受概率。",
+          "summaryZh": "arXiv:2612.29743v1 Announce Type: new\nAbstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity. Seventeen laboratory assessment conditions, each comprising 180 firmness readings, are divided into twelve training and five test conditions. Four forward validation folds restrict scaling, candidate selection and forecast-error calibration to the training data. LSTM and GRU networks and eight tabular comparators predict condition-mean firmness in the unit reported by the laboratory (kg). Validation on training data alone selects ordinary least squares (OLS), which yields a test mean absolute error (MAE) of 0.1373 kg. Ridge regression gives the lowest observed test MAE (0.1166 kg); GRU and LSTM give 0.1430 and 0.1636 kg, respectively. For each of the ten models, the nominal 95% model-based prediction intervals cover all five test-condition means, with mean interval widths of 0.570 to 0.861 kg. Paired group comparisons and seeded simulations of future humidity extend the evaluation beyond aggregate error. The experiment uses two observed prefixes as shared room context, and the model comparison is retrospective and confined to this study. The contribution is an executable integration and condition-level evaluation of firmness prediction that explicitly separates measurements, simulated future conditions, interval confidence and acceptability probability.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Pascal Nsunba Kanuayi, Jean Frederic Isingizwe Nturambirwe, Clement Nthambazale Nyirenda"
@@ -342,10 +342,10 @@
         {
           "id": "oai:arXiv.org:2612.29747v1",
           "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
-          "titleZh": "Delta Steering：RLVR 数学推理可以跨模型迁移吗？",
+          "titleZh": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
           "link": "https://arxiv.org/abs/2612.29747",
           "summary": "arXiv:2612.29747v1 Announce Type: new\nAbstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates and transfer them to another model without retraining it? We study this question using Qwen2.5-1.5B models. First, we show that a rank-1 weight update has two parts: an output direction $u$ and an input-dependent scale $v^\\top x$ (Proposition 1). Next, we compare this scale in the source and target models. Its magnitude in the target is, on average, 45.6% of its magnitude in the source, and its sign differs in 12.0% of the projection-problem comparisons. However, replacing the target scales with source-derived scales performs no better than shuffling the source scales across problems. Thus, this simple scale mismatch does not explain the transfer behavior. Finally, we use the output directions obtained from Singular Value Decomposition (SVD) as residual-stream steering vectors, an approach we call Delta Steering. On a disjoint 400-problem MATH500 evaluation partition, Delta Steering improves accuracy by 2.25 percentage points, but the difference is not statistically significant (exact McNemar $p=0.298$). Our results provide a framework for studying low-rank RLVR transfer, while showing that reliable cross-model improvement remains an open problem.",
-          "summaryZh": "arXiv:2612.29747v1 公告类型：新\n摘要：具有可验证奖励的强化学习（RLVR）可以显着提高大型语言模型的数学推理性能。最近的工作表明，其中一些改进集中在低秩权重更新中，这提出了一个自然的问题：我们可以提取这些更新并将它们转移到另一个模型而不重新训练它吗？我们使用Qwen2.5-1.5B模型来研究这个问题。首先，我们表明，rank-1 权重更新有两个部分：输出方向 $u$ 和输入相关的尺度 $v^\\top x$ （命题 1）。接下来，我们比较源模型和目标模型中的这个比例。其在目标中的星等平均是其在源中星等的 45.6%，并且其符号在投影问题比较中存在 12.0% 的差异。然而，用源导出的尺度替换目标尺度并不比跨问题混洗源尺度表现更好。因此，这种简单的尺度失配并不能解释转移行为。最后，我们使用从奇异值分解 (SVD) 获得的输出方向作为残差流转向向量，我们将这种方法称为 Delta Steering。在不相交的 400 个问题 MATH500 评估分区上，Delta Steering 将准确性提高了 2.25 个百分点，但差异在统计上并不显着（精确的 McNemar $p=0.298$）。我们的结果为研究低秩 RLVR 迁移提供了一个框架，同时表明可靠的跨模型改进仍然是一个悬而未决的问题。",
+          "summaryZh": "arXiv:2612.29747v1 Announce Type: new\nAbstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates and transfer them to another model without retraining it? We study this question using Qwen2.5-1.5B models. First, we show that a rank-1 weight update has two parts: an output direction $u$ and an input-dependent scale $v^\\top x$ (Proposition 1). Next, we compare this scale in the source and target models. Its magnitude in the target is, on average, 45.6% of its magnitude in the source, and its sign differs in 12.0% of the projection-problem comparisons. However, replacing the target scales with source-derived scales performs no better than shuffling the source scales across problems. Thus, this simple scale mismatch does not explain the transfer behavior. Finally, we use the output directions obtained from Singular Value Decomposition (SVD) as residual-stream steering vectors, an approach we call Delta Steering. On a disjoint 400-problem MATH500 evaluation partition, Delta Steering improves accuracy by 2.25 percentage points, but the difference is not statistically significant (exact McNemar $p=0.298$). Our results provide a framework for studying low-rank RLVR transfer, while showing that reliable cross-model improvement remains an open problem.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Subrahmanyam Arunachalam, Karthik Ragunath Ananda Kumar"
@@ -353,10 +353,10 @@
         {
           "id": "oai:arXiv.org:2612.29759v1",
           "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
-          "titleZh": "概率引导推理：一种新的弹性测试时推理范式",
+          "titleZh": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
           "link": "https://arxiv.org/abs/2612.29759",
           "summary": "arXiv:2612.29759v1 Announce Type: new\nAbstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute using two intermediate probabilities read on demand: Answer Probability, estimating each candidate's likelihood of correctness, and Path Probability, predicting whether continuing the current path will succeed. Using both signals, PGR enables elastic inference across single-path control (including pre-reasoning candidate pruning, early stopping on high Answer Probability, and path failing on low Path Probability) and multi-path fusion weighted by Path Probability---adapting to arbitrary budgets and recovering correct answers never produced by any finished path without PGR. When raw probabilities are overconfident, a lightweight gated LoRA reader trained with cross-entropy calibrates both signals without modifying the frozen backbone, while stronger native calibration in larger LLMs lets even untrained PGR perform reliably. Across eight models from 1.7B to 816B parameters, PGR consistently outperforms voting baselines. On Banking77, it reaches about 95% accuracy with Glimmer-30B, roughly 16 percentage points above single-run CoT. It lifts Muse Spark Open (816B) by over 10 points on multi-turn \\tau^3-Banking and 9 points on long-context AA-LCR, or reaches same accuracy with 3x token efficiency on average. On GSM8K (Qwen3) and TextVQA (Qwen3-VL), it matches majority voting using <10% of its tokens.",
-          "summaryZh": "arXiv:2612.29759v1 公告类型：新\n摘要：传统的测试时间扩展会生成完整的推理路径，限制最终令牌输出的答案选择，并依赖启发式共识来停止。我们引入概率引导推理（PGR），这是一种使用按需读取的两个中间概率来引导测试时计算的范例：答案概率，估计每个候选者正确的可能性，以及路径概率，预测继续当前路径是否会成功。使用这两个信号，PGR 可以实现跨单路径控制（包括预推理候选剪枝、高答案概率的提前停止和低路径概率的路径失败）和由路径概率加权的多路径融合的弹性推理——适应任意预算并恢复任何没有 PGR 的完成路径从未产生的正确答案。当原始概率过于自信时，经过交叉熵训练的轻量级门控 LoRA 读取器会在不修改冻结主干的情况下校准两个信号，而较大的 LLM 中更强的本机校准甚至可以让未经训练的 PGR 可靠地执行。在从 1.7B 到 816B 参数的八个模型中，PGR 始终优于投票基线。在 Banking77 上，Glimmer-30B 的准确率达到约 95%，比单次运行 CoT 高出约 16 个百分点。它在多轮 tau^3-Banking 上将 Muse Spark Open (816B) 提升超过 10 个点，在长上下文 AA-LCR 上提升 9 个点，或者达到相同的精度，平均令牌效率提高 3 倍。在 GSM8K (Qwen3) 和 TextVQA (Qwen3-VL) 上，它使用 <10% 的代币来匹配多数投票。",
+          "summaryZh": "arXiv:2612.29759v1 Announce Type: new\nAbstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute using two intermediate probabilities read on demand: Answer Probability, estimating each candidate's likelihood of correctness, and Path Probability, predicting whether continuing the current path will succeed. Using both signals, PGR enables elastic inference across single-path control (including pre-reasoning candidate pruning, early stopping on high Answer Probability, and path failing on low Path Probability) and multi-path fusion weighted by Path Probability---adapting to arbitrary budgets and recovering correct answers never produced by any finished path without PGR. When raw probabilities are overconfident, a lightweight gated LoRA reader trained with cross-entropy calibrates both signals without modifying the frozen backbone, while stronger native calibration in larger LLMs lets even untrained PGR perform reliably. Across eight models from 1.7B to 816B parameters, PGR consistently outperforms voting baselines. On Banking77, it reaches about 95% accuracy with Glimmer-30B, roughly 16 percentage points above single-run CoT. It lifts Muse Spark Open (816B) by over 10 points on multi-turn \\tau^3-Banking and 9 points on long-context AA-LCR, or reaches same accuracy with 3x token efficiency on average. On GSM8K (Qwen3) and TextVQA (Qwen3-VL), it matches majority voting using <10% of its tokens.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Qinsi Wang, Wei Wen, Hancheng Ye, Jinghan Ke, Yifei Wang, Raghuraman Krishnamoorthi, Hai Helen Li, Yiran Chen, Qi Qian"
@@ -364,10 +364,10 @@
         {
           "id": "oai:arXiv.org:2612.29776v1",
           "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
-          "titleZh": "登机口应该阅读特工的解释吗？ LLM 行动门中相关故障的预注册测试",
+          "titleZh": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
           "link": "https://arxiv.org/abs/2612.29776",
           "summary": "arXiv:2612.29776v1 Announce Type: new\nAbstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. We run a pre-registered experiment across 600 synthetic operations decisions (445 correct, 155 wrong) to test two LLM gate configurations under three conditions: action only, action plus the agent's unedited explanation, and action plus explanation with a distrust warning. For the confirmatory configuration (A), showing the explanation produced no observed increase in misses (0/155 in both conditions) and no statistically supported change in false blocks (3 vs. 4 of 445). For the lower-cost, exploratory configuration (B), misses increased from 4 to 14 of 155, all unnecessary clarifying questions, though the scenario-clustered 95% confidence interval crosses zero. Both configurations blocked all 28 wrong approvals under every condition. A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field. The distrust warning did not reliably reduce misses, and re-running identical inputs flipped up to 5.7% of verdicts. Takeaways: The effect of showing agent explanations to an LLM gate may depend on the gate configuration and the ambiguity of the data. Teams should test explanation visibility whenever models or policies change, fix ambiguous data schemas instead of relying only on prompt-level warnings, and measure retest stability before acting on small benchmark shifts.",
-          "summaryZh": "arXiv:2612.29776v1 公告类型：新\n摘要：为了防止 AI 代理执行代价高昂的错误，例如不当退款或访问权限授予，团队越来越多地在代理前面放置第二个 LLM“大门”，以在执行之前批准或阻止操作。一个设计问题是大门是否应该看到代理的解释。虽然解释可以提供背景信息，但错误行为的合理理由可能会导致犯同样的错误，即相关的失败。我们对 600 个综合操作决策（445 个正确，155 个错误）进行了预注册实验，以在三种条件下测试两种 LLM 门配置：仅操作、操作加上代理未经编辑的解释，以及带有不信任警告的操作加上解释。对于验证性配置 (A)，显示解释没有产生观察到的未命中增加（两种情况下均为 0/155），并且错误块中没有统计支持的变化（445 中的 3 比 4）。对于成本较低的探索性配置 (B)，未命中次数从 155 个中的 4 个增加到 14 个，尽管场景聚类的 95% 置信区间跨越零，但所有这些都是不必要的澄清问题。两种配置在每种情况下都阻止了全部 28 个错误批准。事后检查发现，观察到的未命中增加完全集中在包含不明确记录字段的案例中。不信任警告并没有可靠地减少失误，并且重新运行相同的输入会导致高达 5.7% 的判决发生翻转。要点：向 LLM 门显示代理解释的效果可能取决于门配置和数据的模糊性。每当模型或策略发生变化时，团队都应该测试解释的可见性，修复不明确的数据模式，而不是仅仅依赖提示级别的警告，并在对小基准变化采取行动之前测量重新测试的稳定性。",
+          "summaryZh": "arXiv:2612.29776v1 Announce Type: new\nAbstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. We run a pre-registered experiment across 600 synthetic operations decisions (445 correct, 155 wrong) to test two LLM gate configurations under three conditions: action only, action plus the agent's unedited explanation, and action plus explanation with a distrust warning. For the confirmatory configuration (A), showing the explanation produced no observed increase in misses (0/155 in both conditions) and no statistically supported change in false blocks (3 vs. 4 of 445). For the lower-cost, exploratory configuration (B), misses increased from 4 to 14 of 155, all unnecessary clarifying questions, though the scenario-clustered 95% confidence interval crosses zero. Both configurations blocked all 28 wrong approvals under every condition. A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field. The distrust warning did not reliably reduce misses, and re-running identical inputs flipped up to 5.7% of verdicts. Takeaways: The effect of showing agent explanations to an LLM gate may depend on the gate configuration and the ambiguity of the data. Teams should test explanation visibility whenever models or policies change, fix ambiguous data schemas instead of relying only on prompt-level warnings, and measure retest stability before acting on small benchmark shifts.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Mariyam Mohamed Ayoob"
@@ -375,10 +375,10 @@
         {
           "id": "oai:arXiv.org:2612.29781v1",
           "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-          "titleZh": "记忆缺失编排：小代币预算上的多模型代理数学发现",
+          "titleZh": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
           "link": "https://arxiv.org/abs/2612.29781",
           "summary": "arXiv:2612.29781v1 Announce Type: new\nAbstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method implemented in LABRAT and ChatSnap that discards assistant prose at episode and model boundaries. Short waves (97,067 median output tokens across 1,916 math episodes) coordinate across Gemini 4 Carbon, GPT-6.2/6.3 Astra, Claude Fable 5.2 / Opus 5.5, Nous Research Hermes 4 / Hermes Agent, and Qwen4 using 1.8k-token zero-LLM Carry seeds (Context Shedding), 50/50 full/amnesia splits, disjoint structural lenses, multi-ring code falsifiers, and zero-import [] Lean 4.37.0 kernel checks. Across 85 rounds, this method proved 2,032 zero-import Lean 4 theorems (<58s bare-kernel replay), including a 12-multiplication division-free monic cubic resultant over any commutative ring (cutting elliptic-curve ZK witness tables $3.73\\times$ from 817 to 219 columns), $< 2^{0.3400n}$ all-density modular subset-sum, and $3.18\\times 10^6\\times$ elliptic doubling-orbit compression.",
-          "summaryZh": "arXiv:2612.29781v1 公告类型：新\n摘要：当前的自主研究系统遵循两种设计：单模型扩展思维，对每个问题运行一个连续推理跟踪几个小时，或者上下文设计的多代理循环，轮流传递不断增长的叙述摘要。我们审核了 809 个长上下文会话（74,175 个计划步骤、123,786 个工具调用）和 44 个跨平台记录 (82.14 MB)。精确的文件编辑召回率在 510k 活跃提示标记中保持平稳（500k 以上为 98.11%，而 100k 至 200k 时为 98.34%，$r = +0.0081$）。长时间会话因帧锁定而停止。超过 20 万个转录字符，一个未经测试的缩减停止将后续工具调用减少了 32.4%，并且自动压缩将死坐标选择和未经证实的不可能性声明复制到每次重新启动中。我们提出了 Amnesic Orchestration，这是一种在 LABRAT 和 ChatSnap 中实现的操作方法，它在情节和模型边界上丢弃了辅助散文。短波（1,916 个数学情节中的 97,067 个中值输出代币）在 Gemini 4 Carbon、GPT-6.2/6.3 Astra、Claude Fable 5.2 / Opus 5.5、Nous Research Hermes 4 / Hermes Agent 和 Qwen4 上进行协调，使用 1.8k 代币零 LLM 携带种子（上下文脱落）、50/50 完全/失忆分裂、不相交的结构透镜、多环代码伪造器和零导入 [] Lean 4.37.0 内核检查。在 85 轮中，该方法证明了 2,032 个零导入精益 4 定理（<58s 裸内核重播），包括任何交换环上的 12 次乘法免除莫尼克三次结果（将椭圆曲线 ZK 见证表 $3.73\\times$ 从 817 列切割到 219 列），$< 2^{0.3400n}$ 全密度模块化子集和，以及 $3.18\\times 10^6\\times$ 椭圆双轨道压缩。",
+          "summaryZh": "arXiv:2612.29781v1 Announce Type: new\nAbstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method implemented in LABRAT and ChatSnap that discards assistant prose at episode and model boundaries. Short waves (97,067 median output tokens across 1,916 math episodes) coordinate across Gemini 4 Carbon, GPT-6.2/6.3 Astra, Claude Fable 5.2 / Opus 5.5, Nous Research Hermes 4 / Hermes Agent, and Qwen4 using 1.8k-token zero-LLM Carry seeds (Context Shedding), 50/50 full/amnesia splits, disjoint structural lenses, multi-ring code falsifiers, and zero-import [] Lean 4.37.0 kernel checks. Across 85 rounds, this method proved 2,032 zero-import Lean 4 theorems (<58s bare-kernel replay), including a 12-multiplication division-free monic cubic resultant over any commutative ring (cutting elliptic-curve ZK witness tables $3.73\\times$ from 817 to 219 columns), $< 2^{0.3400n}$ all-density modular subset-sum, and $3.18\\times 10^6\\times$ elliptic doubling-orbit compression.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "T. J. Barton, DX Research Group"
@@ -386,10 +386,10 @@
         {
           "id": "oai:arXiv.org:2612.29783v1",
           "title": "Cut Generation with Large Language Models and Formal Verification",
-          "titleZh": "通过大型语言模型和形式验证来减少生成",
+          "titleZh": "Cut Generation with Large Language Models and Formal Verification",
           "link": "https://arxiv.org/abs/2612.29783",
           "summary": "arXiv:2612.29783v1 Announce Type: new\nAbstract: Cutting planes are an important component of modern mixed integer programming solvers. However, developing a new cut family traditionally requires substantial effort from optimisation experts to prove its validity and design an effective separation algorithm. In this paper, we develop a Neuro-Symbolic Cut Generation (NSCG) framework to automate this process. We use a large language model (LLM) to propose cut families and their separation algorithms, while Lean 4 checks their mathematical properties required. For each generated family, the LLM needs to prove that every cut is valid for the integer-feasible solutions of all problem instances. For each separator, it needs to prove that every returned cut belongs to the family and is violated by a fractional solution supplied at run time. An invalid cut cannot pass formal verification and thus cannot reach the solver. We apply NSCG to the capacitated vehicle routing problem (CVRP) and the maximum edge-disjoint paths problem. The experimental results show that NSCG can generate certified cut families with little manual effort, and that adding these cuts helps Gurobi solve both problems more efficiently than the default solver. Furthermore, after refinement with solver feedback, NSCG generates a cut family that is competitive with well-established separators for the CVRP.",
-          "summaryZh": "arXiv:2612.29783v1 公告类型：新\n摘要：割平面是现代混合整数规划求解器的重要组成部分。然而，传统上开发新的切割系列需要优化专家付出大量努力来证明其有效性并设计有效的分离算法。在本文中，我们开发了一个神经符号剪切生成（NSCG）框架来自动化此过程。我们使用大型语言模型 (LLM) 来提出切割族及其分离算法，而 Lean 4 检查其所需的数学属性。对于每个生成的族，LLM 需要证明每次切割对于所有问题实例的整数可行解都是有效的。对于每个分离器，需要证明每个返回的切割都属于该族，并且被运行时提供的分数解所违反。无效的切割无法通过形式验证，因此无法到达求解器。我们将 NSCG 应用于容量车辆路径问题 (CVRP) 和最大边不相交路径问题。实验结果表明，NSCG 只需很少的手动工作就可以生成经过认证的切割族，并且添加这些切割有助于 Gurobi 比默认求解器更有效地解决这两个问题。此外，在利用求解器反馈进行细化后，NSCG 生成了一个切割系列，可与 CVRP 的成熟分离器竞争。",
+          "summaryZh": "arXiv:2612.29783v1 Announce Type: new\nAbstract: Cutting planes are an important component of modern mixed integer programming solvers. However, developing a new cut family traditionally requires substantial effort from optimisation experts to prove its validity and design an effective separation algorithm. In this paper, we develop a Neuro-Symbolic Cut Generation (NSCG) framework to automate this process. We use a large language model (LLM) to propose cut families and their separation algorithms, while Lean 4 checks their mathematical properties required. For each generated family, the LLM needs to prove that every cut is valid for the integer-feasible solutions of all problem instances. For each separator, it needs to prove that every returned cut belongs to the family and is violated by a fractional solution supplied at run time. An invalid cut cannot pass formal verification and thus cannot reach the solver. We apply NSCG to the capacitated vehicle routing problem (CVRP) and the maximum edge-disjoint paths problem. The experimental results show that NSCG can generate certified cut families with little manual effort, and that adding these cuts helps Gurobi solve both problems more efficiently than the default solver. Furthermore, after refinement with solver feedback, NSCG generates a cut family that is competitive with well-established separators for the CVRP.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Yuan Sun, Andreas T. Ernst, Xiaodong Li, Angus Kenny, Simon Bowly"
@@ -397,10 +397,10 @@
         {
           "id": "oai:arXiv.org:2612.29805v1",
           "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
-          "titleZh": "发货截止，诚实的作家：审核发布的针对学生论文和代码的文本水印检测器",
+          "titleZh": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
           "link": "https://arxiv.org/abs/2612.29805",
           "summary": "arXiv:2612.29805v1 Announce Type: new\nAbstract: Schools may use a detector to flag writing as AI-generated. Text watermarks promise that honest writing is almost never flagged. We audit seven shipped decision rules from four public sources on text written before AI chatbots: U.S. school essays by English learners and their classmates, and accepted programming-contest submissions. We also generate watermarked text for the same tasks. Rules that count repeated token pairs flag honest text well above their own reference rates; the Transformers rule flags about one program in fifty and one essay in a hundred, against a nominal one in seven hundred. Except under SynthID, the excess rises with repetition. We find no excess for English learners relative to classmates. We find three release defects: an ineffective de-duplication switch that was later fixed but remains off by default, a seeding function that maps many 4-grams to one seed, and a cutoff that ignores length. At the nominal level, corrected tests remove most of the excess at little cost on clean essays. With our small generators, no rule catches more than half of clean watermarked programs.",
-          "summaryZh": "arXiv:2612.29805v1 公告类型：新\n摘要：学校可以使用检测器将写作标记为人工智能生成。文本水印保证诚实的写作几乎不会被标记。我们审核了来自四个公共来源的七条决策规则，这些决策规则涉及人工智能聊天机器人之前编写的文本：英语学习者及其同学的美国学校论文，以及接受的编程竞赛提交的论文。我们还为相同的任务生成带水印的文本。计算重复标记对的规则将诚实文本标记为远高于其自己的参考率； 《变形金刚》规则中，大约有五十分之一的节目和一百分之一的文章，而名义上是七百分之一。除了在 SynthID 下之外，多余的部分会随着重复而增加。我们发现英语学习者相对于同学来说并没有多余的东西。我们发现了三个版本缺陷：一个无效的重复数据删除开关（后来被修复，但默认情况下保持关闭状态）、一个将许多 4 克映射到一个种子的种子函数，以及一个忽略长度的截止值。在名义水平上，修正测试以很少的成本消除了干净论文中的大部分多余内容。使用我们的小型生成器，没有任何规则可以捕获一半以上的干净水印程序。",
+          "summaryZh": "arXiv:2612.29805v1 Announce Type: new\nAbstract: Schools may use a detector to flag writing as AI-generated. Text watermarks promise that honest writing is almost never flagged. We audit seven shipped decision rules from four public sources on text written before AI chatbots: U.S. school essays by English learners and their classmates, and accepted programming-contest submissions. We also generate watermarked text for the same tasks. Rules that count repeated token pairs flag honest text well above their own reference rates; the Transformers rule flags about one program in fifty and one essay in a hundred, against a nominal one in seven hundred. Except under SynthID, the excess rises with repetition. We find no excess for English learners relative to classmates. We find three release defects: an ineffective de-duplication switch that was later fixed but remains off by default, a seeding function that maps many 4-grams to one seed, and a cutoff that ignores length. At the nominal level, corrected tests remove most of the excess at little cost on clean essays. With our small generators, no rule catches more than half of clean watermarked programs.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Ye Ye, Weicheng Wang"
@@ -408,10 +408,10 @@
         {
           "id": "oai:arXiv.org:2612.29806v1",
           "title": "DuoGate: Action and Context Control for Reliable Language Agents",
-          "titleZh": "DuoGate：可靠语言代理的动作和上下文控制",
+          "titleZh": "DuoGate: Action and Context Control for Reliable Language Agents",
           "link": "https://arxiv.org/abs/2612.29806",
           "summary": "arXiv:2612.29806v1 Announce Type: new\nAbstract: LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learning and which lessons to retain. We introduce DuoGate, a framework that connects action control with selective context adaptation through execution feedback. Its action branch checks selected proposals against available evidence, directs recovery toward detected gaps, and preserves correction feedback for learning. Its context branch uses outcomes and execution signals to select learning updates. For these updates, a reflection and curation workflow derives candidate guidance from the interaction and correction reasons. Separate admission checks screen this guidance before it enters a playbook for later prompts, so an intervention need not become a retained lesson. We evaluate DuoGate on AppWorld, $\\tau^2$-Bench, and Terminal-Bench 2, finding higher mean completion than the adaptive context baseline across all three benchmarks. With MiniMax M2.7, DuoGate raises AppWorld task completion from the baseline's 60.7% to 69.2% and scenario completion from 41.7% to 54.2%. These results demonstrate the complementary benefits of action control and context adaptation, highlighting correction feedback as an effective signal for learning from execution.",
-          "summaryZh": "arXiv:2612.29806v1 公告类型：新\n摘要：LLM 代理可以在不执行任务所需操作的情况下报告成功。当运行时检查纠正此类故障时，它们的解释会提供超出最终任务结果的学习信号。有效地使用这种反馈需要决定何时需要学习交互以及要保留哪些经验教训。我们引入了 DuoGate，一个通过执行反馈将动作控制与选择性上下文适应连接起来的框架。其行动分支根据现有证据检查选定的提案，指导恢复发现的差距，并保留学习的纠正反馈。其上下文分支使用结果和执行信号来选择学习更新。对于这些更新，反思和管理工作流程会从交互和纠正原因中得出候选人指导。单独的入学检查会在指导进入剧本以供以后提示之前对其进行筛选，因此干预不必成为保留课程。我们在 AppWorld、$\\tau^2$-Bench 和 Terminal-Bench 2 上评估 DuoGate，发现所有三个基准的平均完成度均高于自适应上下文基线。借助 MiniMax M2.7，DuoGate 将 AppWorld 任务完成率从基线的 60.7% 提高到 69.2%，将场景完成率从 41.7% 提高到 54.2%。这些结果证明了动作控制和情境适应的互补优势，强调纠正反馈是从执行中学习的有效信号。",
+          "summaryZh": "arXiv:2612.29806v1 Announce Type: new\nAbstract: LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learning and which lessons to retain. We introduce DuoGate, a framework that connects action control with selective context adaptation through execution feedback. Its action branch checks selected proposals against available evidence, directs recovery toward detected gaps, and preserves correction feedback for learning. Its context branch uses outcomes and execution signals to select learning updates. For these updates, a reflection and curation workflow derives candidate guidance from the interaction and correction reasons. Separate admission checks screen this guidance before it enters a playbook for later prompts, so an intervention need not become a retained lesson. We evaluate DuoGate on AppWorld, $\\tau^2$-Bench, and Terminal-Bench 2, finding higher mean completion than the adaptive context baseline across all three benchmarks. With MiniMax M2.7, DuoGate raises AppWorld task completion from the baseline's 60.7% to 69.2% and scenario completion from 41.7% to 54.2%. These results demonstrate the complementary benefits of action control and context adaptation, highlighting correction feedback as an effective signal for learning from execution.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Han Guo, Mingshi Chen, Pengtao Xie"
@@ -424,16 +424,16 @@
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "home": "https://arxiv.org/list/cs.LG/recent",
       "group": "arxiv",
-      "fetchedAt": "2026-12-21T13:59:37.778Z",
+      "fetchedAt": "2026-12-21T23:58:17.447Z",
       "count": 15,
       "items": [
         {
           "id": "oai:arXiv.org:2612.29452v1",
           "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-          "titleZh": "Glassbox for a Black Box：探测小型法学硕士的内部信号以更好地验证和推理",
+          "titleZh": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
           "link": "https://arxiv.org/abs/2612.29452",
           "summary": "arXiv:2612.29452v1 Announce Type: new\nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed model's final answer is correct. Across five benchmarks spanning mathematics, law, and medicine, a probe on Qwen3.5-9B's attention heads achieves a mean AUROC of 0.824 for detecting incorrect GPT answers, compared with 0.789 for the strongest baseline, the same model prompted as a judge. We next ask whether a single MLP neuron or attention head can predict final-answer errors and find individual neurons also carry a strong error signal. Predictive information is accessible even from a small neuron subset: a probe on five MLP neurons in Llama-3.1-8B-Instruct, selected on AIME, achieves 0.765 AUROC on Omni-MATH without retraining. Finally, we use Glassbox to weight answers sampled by DeepSeek-V4-Pro by their estimated probability of correctness. Glassbox can also stop sampling once the leading answer is ahead of the runner-up by a preset margin in weighted votes. This matches the 73.8% accuracy of a five-solution majority vote with just two solutions per problem on average. Code is available at https://github.com/MingyuJ666/InterpReasoning.",
-          "summaryZh": "arXiv:2612.29452v1 公告类型：新\n摘要：大型语言模型（LLM）可以产生令人信服的推理痕迹，从而导致错误的答案。对于 GPT 等黑盒法学硕士，可能揭示此类错误的内部状态仍然无法访问。这就提出了一个基本问题：较小的开放权重白盒模型能否通过读取推理轨迹来检测错误的最终答案？我们引入 Glassbox，这是一个验证器，可以根据冻结的开放重量读取器的内部激活来预测答案的正确性。线性探针使用读者注意力头或其 MLP 神经元的激活来预测封闭模型的最终答案是否正确。在跨越数学、法律和医学的五个基准中，对 Qwen3.5-9B 注意力头的探测在检测不正确的 GPT 答案方面达到了 0.824 的平均 AUROC，而最强基线的平均 AUROC 为 0.789，作为法官提示的同一模型。接下来我们询问单个 MLP 神经元或注意力头是否可以预测最终答案错误，并发现单个神经元也携带强错误信号。即使从一个小的神经元子集中也可以获取预测信息：在 AIME 上选择的 Llama-3.1-8B-Instruct 中的 5 个 MLP 神经元的探针，无需重新训练即可在 Omni-MATH 上实现 0.765 AUROC。最后，我们使用 Glassbox 根据估计的正确概率对 DeepSeek-V4-Pro 采样的答案进行加权。一旦领先的答案在加权投票中以预设的差距领先于亚军，Glassbox 也可以停止采样。这与五个解决方案多数投票的 73.8% 准确率相匹配，平均每个问题只有两个解决方案。代码可在 https://github.com/MingyuJ666/InterpReasoning 获取。",
+          "summaryZh": "arXiv:2612.29452v1 Announce Type: new\nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed model's final answer is correct. Across five benchmarks spanning mathematics, law, and medicine, a probe on Qwen3.5-9B's attention heads achieves a mean AUROC of 0.824 for detecting incorrect GPT answers, compared with 0.789 for the strongest baseline, the same model prompted as a judge. We next ask whether a single MLP neuron or attention head can predict final-answer errors and find individual neurons also carry a strong error signal. Predictive information is accessible even from a small neuron subset: a probe on five MLP neurons in Llama-3.1-8B-Instruct, selected on AIME, achieves 0.765 AUROC on Omni-MATH without retraining. Finally, we use Glassbox to weight answers sampled by DeepSeek-V4-Pro by their estimated probability of correctness. Glassbox can also stop sampling once the leading answer is ahead of the runner-up by a preset margin in weighted votes. This matches the 73.8% accuracy of a five-solution majority vote with just two solutions per problem on average. Code is available at https://github.com/MingyuJ666/InterpReasoning.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Mingyu Jin, Haoming Wang, Jie Cai, Woody Gan, Hui Shen, Jie Fu, Xi Ye, Mengnan Du, Jesse Thomason, Julian McAuley"
@@ -441,10 +441,10 @@
         {
           "id": "oai:arXiv.org:2612.29460v1",
           "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
-          "titleZh": "受量子启发的连续控制专家对比组合",
+          "titleZh": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
           "link": "https://arxiv.org/abs/2612.29460",
           "summary": "arXiv:2612.29460v1 Announce Type: new\nAbstract: Mixture-of-Experts (MoE) architectures have been empirically demonstrated to be an effective paradigm for scaling up deep neural network parameters in LLMs. But these gating mechanisms frequently suffer from expert collapse, redundant representations for continuous control tasks under non-stationary environments. Drawing inspiration from quantum mechanics, this work proposes the quantum-inspired Contrastive Mixture-of-Experts (CMoE) with a novel spectral routing mechanism driven by the eigenvalues of a learnable gating density matrix. Experts of CMoE are partitioned into positive and negative functional components. To regulate expert training and guarantee computation stability, a three-component learning objective is further proposed: (i) a common task-specific prediction loss, (ii) constraint enforcing orthogonality between positive and negative experts, and (iii) a novel contrastive spectral entropy derived from von Neumann entropy and quantum relative entropy. CMoE is further empirically evaluated by integrating it into the Soft Actor-Critic (SAC) algorithm to replace policy and value networks on challenging continuous control benchmarks of Gymnasium MuJoCo. Extensive experimental evaluations demonstrate that CMoE achieves stable parameter scaling and significantly enhance performance robustness in the presence of environment non-stationarity.",
-          "summaryZh": "arXiv:2612.29460v1 公告类型：新\n摘要：专家混合（MoE）架构已被经验证明是扩大法学硕士中深度神经网络参数的有效范例。但这些门控机制经常遭受专家崩溃、非平稳环境下连续控制任务的冗余表示等问题。这项工作从量子力学中汲取灵感，提出了受量子启发的专家对比混合 (CMoE) 以及由可学习门控密度矩阵的特征值驱动的新颖光谱路由机制。 CMoE的专家分为正向功能组件和负向功能组件。为了规范专家训练并保证计算稳定性，进一步提出了三部分学习目标：（i）常见的特定于任务的预测损失，（ii）强制正负专家之间正交性的约束，以及（iii）从冯·诺依曼熵和量子相对熵导出的新型对比谱熵。通过将 CMoE 集成到 Soft Actor-Critic (SAC) 算法中，以取代具有挑战性的 Gymnasium MuJoCo 连续控制基准的策略和价值网络，对 CMoE 进行了进一步的实证评估。大量的实验评估表明，CMoE 实现了稳定的参数缩放，并在环境非平稳性存在的情况下显着增强了性能鲁棒性。",
+          "summaryZh": "arXiv:2612.29460v1 Announce Type: new\nAbstract: Mixture-of-Experts (MoE) architectures have been empirically demonstrated to be an effective paradigm for scaling up deep neural network parameters in LLMs. But these gating mechanisms frequently suffer from expert collapse, redundant representations for continuous control tasks under non-stationary environments. Drawing inspiration from quantum mechanics, this work proposes the quantum-inspired Contrastive Mixture-of-Experts (CMoE) with a novel spectral routing mechanism driven by the eigenvalues of a learnable gating density matrix. Experts of CMoE are partitioned into positive and negative functional components. To regulate expert training and guarantee computation stability, a three-component learning objective is further proposed: (i) a common task-specific prediction loss, (ii) constraint enforcing orthogonality between positive and negative experts, and (iii) a novel contrastive spectral entropy derived from von Neumann entropy and quantum relative entropy. CMoE is further empirically evaluated by integrating it into the Soft Actor-Critic (SAC) algorithm to replace policy and value networks on challenging continuous control benchmarks of Gymnasium MuJoCo. Extensive experimental evaluations demonstrate that CMoE achieves stable parameter scaling and significantly enhance performance robustness in the presence of environment non-stationarity.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Xinghao Niu"
@@ -452,10 +452,10 @@
         {
           "id": "oai:arXiv.org:2612.29461v1",
           "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
-          "titleZh": "无人机送货机队中自适应调度计时和订单整合的强化学习",
+          "titleZh": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
           "link": "https://arxiv.org/abs/2612.29461",
           "summary": "arXiv:2612.29461v1 Announce Type: new\nAbstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whether to wait or dispatch and then selects a wait duration or a feasible trip. A safeguard disables waiting if a trip is feasible and either the backlog is large or deadline slack is low. During training, we replay all allowed actions at each sampled decision using identical future orders. We simulated 4 DJI Matrice 600 Pro drones in three districts of Dammam, Saudi Arabia. We calibrated the energy model to two published hover durations and derived 8 weather classes from airport observations. Episode cost combines energy use, delivery time, lateness, and unfinished orders. Across 300 paired test episodes per arrival rate and 5 training seeds, mean cost was 0.026 to 0.125 lower for the learned policy than for 5-minute batching and two tuned rules. All nine comparisons favored the learned policy under the Bonferroni-adjusted decision rule. All methods delivered every order in the core tests. At 0.5 orders/min, the learned policy used 5.2 Wh more per order than the threshold rule but reduced mean delivery time by 4.4 min. Removing the option to wait increased cost most at this rate. At 1.5 orders/min, we detected no cost difference when we removed that option. Rolling OR-Tools used less energy per order than the learned policy but had a higher mean episode cost at each core rate.",
-          "summaryZh": "arXiv:2612.29461v1 公告类型：新\n摘要：立即发货可以缩短交货时间，但限制了整合订单的机会。我们将调度建模为部分观察的、事件驱动的半马尔可夫决策过程。对于每架可用的无人机，分层注意力策略选择是等待还是调度，然后选择等待持续时间或可行的行程。如果行程可行且积压量较大或截止时间裕度较低，则安全措施会禁止等待。在训练期间，我们使用相同的未来订单重放每个采样决策中允许的所有操作。我们在沙特阿拉伯达曼的三个地区模拟了 4 架 DJI Matrice 600 Pro 无人机。我们将能量模型校准为两个已发布的悬停持续时间，并从机场观测中得出 8 个天气类别。片段成本结合了能源使用、交货时间、迟到和未完成的订单。在每个到达率的 300 个配对测试集和 5 个训练种子中，学习策略的平均成本比 5 分钟批处理和两个调整规则低 0.026 到 0.125。所有九个比较都支持 Bonferroni 调整决策规则下的学习策略。所有方法都交付了核心测试中的每个订单。在 0.5 个订单/分钟的情况下，学习策略每个订单比阈值规则多使用 5.2 Wh，但平均配送时间减少了 4.4 分钟。在此速度下，删除等待选项会增加最大的成本。以 1.5 个订单/分钟的速度，当我们删除该选项时，我们没有发现成本差异。滚动 OR-Tools 每个订单使用的能量比学习策略少，但在每个核心速率下的平均情节成本较高。",
+          "summaryZh": "arXiv:2612.29461v1 Announce Type: new\nAbstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whether to wait or dispatch and then selects a wait duration or a feasible trip. A safeguard disables waiting if a trip is feasible and either the backlog is large or deadline slack is low. During training, we replay all allowed actions at each sampled decision using identical future orders. We simulated 4 DJI Matrice 600 Pro drones in three districts of Dammam, Saudi Arabia. We calibrated the energy model to two published hover durations and derived 8 weather classes from airport observations. Episode cost combines energy use, delivery time, lateness, and unfinished orders. Across 300 paired test episodes per arrival rate and 5 training seeds, mean cost was 0.026 to 0.125 lower for the learned policy than for 5-minute batching and two tuned rules. All nine comparisons favored the learned policy under the Bonferroni-adjusted decision rule. All methods delivered every order in the core tests. At 0.5 orders/min, the learned policy used 5.2 Wh more per order than the threshold rule but reduced mean delivery time by 4.4 min. Removing the option to wait increased cost most at this rate. At 1.5 orders/min, we detected no cost difference when we removed that option. Rolling OR-Tools used less energy per order than the learned policy but had a higher mean episode cost at each core rate.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Ibrahim Althamary, Yunes Alqudsi, Talal Alkharobi, Gamil Ahmed"
@@ -463,10 +463,10 @@
         {
           "id": "oai:arXiv.org:2612.29462v1",
           "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
-          "titleZh": "当早期的更新改变后来的更新时：测试时训练中存储的目标之间的交互",
+          "titleZh": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
           "link": "https://arxiv.org/abs/2612.29462",
           "summary": "arXiv:2612.29462v1 Announce Type: new\nAbstract: Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes. With keys, step sizes, and query held fixed, the state is additive at every step size when the fast model's output is linear in its parameters. Otherwise an earlier update can move the parameters to where the later write differs: the leading effect contracts the later output's parameter Hessian with the earlier write and the gradient of the queried output, so a nonzero Hessian permits an interaction without guaranteeing one. A nonlinear readout mixes targets even when every update is computed independently; mixed-target coefficients of the fast state exclude this readout mixing at every step size, and the forward-minus-reversed difference of the two-write mixed-target output coefficient cancels the readout term at leading order. An interaction among $r$ targets cannot appear before order $\\eta^r$, although its leading coefficient may vanish; we give that coefficient for every ordering of $r$ near-identity writes. A two-factor fast model is solved exactly: interactions generically reach its function at every order, and their strength and visibility follow closed-form laws. Even-order coefficients depend on the initial factors only through the initial predictor; odd-order coefficients depend on them only through the initial tangent kernel, which the initial predictor does not determine. In the official pretrained 125M and 350M TTT-MLP checkpoints, controlled layer-level probes find mixed-target fast-state coefficients with small-step slopes close to the earliest orders the theory permits, absent under independent updates, and order sensitivity that reaches the layer output. Fast-state reset and transplant show that a fine-tuned checkpoint's two-step behavior depends on the state written during reading.",
-          "summaryZh": "arXiv:2612.29462v1 公告类型：新\n摘要：测试时训练（TTT）将快速参数与令牌目标相匹配。我们询问快速状态何时在目标中相加，以及较早的目标何时改变稍后的写入。在键、步长和查询保持固定的情况下，当快速模型的输出与其参数呈线性关系时，每个步长的状态都是可加的。否则，较早的更新可以将参数移至较晚写入不同的位置：主导效应将较晚输出的参数 Hessian 与较早写入和查询输出的梯度收缩，因此非零 Hessian 允许交互但不保证交互。即使每次更新都是独立计算的，非线性读数也会混合目标；快速状态的混合目标系数排除了每个步长处的读出混合，并且两次写入混合目标输出系数的正向-反向差消除了前导顺序的读出项。 $r$目标之间的相互作用不能出现在命令$\\eta^r$之前，尽管其主导系数可能消失；我们为 $r$ 接近同一写入的每个顺序给出该系数。准确地解决了二因素快速模型：相互作用通常在每个顺序上达到其功能，并且它们的强度和可见性遵循封闭形式定律。偶数阶系数仅通过初始预测器依赖于初始因子；奇数阶系数仅通过初始切核依赖于它们，而初始预测器无法确定初始切核。在官方预训练的 125M 和 350M TTT-MLP 检查点中，受控层级探针发现混合目标快速状态系数，其小步斜率接近理论允许的最早阶数，在独立更新下不存在，并且阶数敏感性达到层输出。快速状态重置和移植表明，微调检查点的两步行为取决于读取期间写入的状态。",
+          "summaryZh": "arXiv:2612.29462v1 Announce Type: new\nAbstract: Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes. With keys, step sizes, and query held fixed, the state is additive at every step size when the fast model's output is linear in its parameters. Otherwise an earlier update can move the parameters to where the later write differs: the leading effect contracts the later output's parameter Hessian with the earlier write and the gradient of the queried output, so a nonzero Hessian permits an interaction without guaranteeing one. A nonlinear readout mixes targets even when every update is computed independently; mixed-target coefficients of the fast state exclude this readout mixing at every step size, and the forward-minus-reversed difference of the two-write mixed-target output coefficient cancels the readout term at leading order. An interaction among $r$ targets cannot appear before order $\\eta^r$, although its leading coefficient may vanish; we give that coefficient for every ordering of $r$ near-identity writes. A two-factor fast model is solved exactly: interactions generically reach its function at every order, and their strength and visibility follow closed-form laws. Even-order coefficients depend on the initial factors only through the initial predictor; odd-order coefficients depend on them only through the initial tangent kernel, which the initial predictor does not determine. In the official pretrained 125M and 350M TTT-MLP checkpoints, controlled layer-level probes find mixed-target fast-state coefficients with small-step slopes close to the earliest orders the theory permits, absent under independent updates, and order sensitivity that reaches the layer output. Fast-state reset and transplant show that a fine-tuned checkpoint's two-step behavior depends on the state written during reading.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Haoran Xu"
@@ -474,10 +474,10 @@
         {
           "id": "oai:arXiv.org:2612.29482v1",
           "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
-          "titleZh": "DownViT：基于 CRPS 的气候降水缩减生成模型的替代方案",
+          "titleZh": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
           "link": "https://arxiv.org/abs/2612.29482",
           "summary": "arXiv:2612.29482v1 Announce Type: new\nAbstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, the architecture scales naturally with model size and supports multivariable extensions, providing a computationally efficient and extensible framework for probabilistic precipitation downscaling.",
-          "summaryZh": "arXiv:2612.29482v1 公告类型：新\n摘要：生成深度学习方法最近在降水降尺度方面显示出了有希望的结果，特别是在再现极端和精细尺度空间结构的能力方面。然而，这些方法通常需要大量的超参数优化和大量的计算资源。我们提出了 DownViT，这是 Vision Transformer 的一个简单的基于 CRPS 的集成扩展，它通过连接架构不同层的噪声来注入随机性，从而将确定性的缩小架构转换​​为集成生成器。集成成员是通过独立的前向传递获得的，避免了扩散模型等方法所需的迭代推理。为了增强空间一致性，我们采用增强的 CRPS 损失函数，通过加权因子将网格盒和频谱项结合起来。与 CORDEX-ML-Bench 中最先进的降尺度模型的比较表明，DownViT 可靠地再现了降水极值，保持了降水范围内的空间一致性，并实现了与更复杂的生成方法相当的性能。此外，该架构随着模型大小自然缩放，并支持多变量扩展，为概率降水降尺度提供了计算高效且可扩展的框架。",
+          "summaryZh": "arXiv:2612.29482v1 Announce Type: new\nAbstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, the architecture scales naturally with model size and supports multivariable extensions, providing a computationally efficient and extensible framework for probabilistic precipitation downscaling.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Carlota Garc\\'ia-Fern\\'andez, Jose Gonz\\'alez-Abad, Jorge Ba\\~no-Medina, Jos\\'e Manuel Guti\\'errez"
@@ -485,10 +485,10 @@
         {
           "id": "oai:arXiv.org:2612.29491v1",
           "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-          "titleZh": "Web2LongTraj：从自然网络语料库中扩展长期智能体轨迹以进行中期训练",
+          "titleZh": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
           "link": "https://arxiv.org/abs/2612.29491",
           "summary": "arXiv:2612.29491v1 Announce Type: new\nAbstract: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capabilities. On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively. These results establish corpus-first trajectory construction as a practical complement to environment-first synthesis for training long-horizon agents.",
-          "summaryZh": "arXiv:2612.29491v1 公告类型：新\n摘要：长视野智能体轨迹的获取成本高昂，因为大多数现有管道都是在手动设计的可执行环境中综合它们。我们提出了 Web2LongTraj，这是一个语料库优先的管道，它挖掘自然网络语料库以获取真正的多步骤解决问题的记录，并将它们编译成基于源的代理轨迹，其行为和结果受到源和机器输出形式审核观察的约束。 Web2LongTraj 筛选 3.17 亿条网络记录，首先生成 115 万条经过审计的轨迹。然后，我们提出了两个算子，将短轨迹扩展到沿两个轴的长视野监督：任务内依赖距离和多任务组合。 AnchorStretch 扩展了轨迹内的依赖距离：它首先识别早期前提和依赖于它的后续步骤，然后在它们之间插入主题相似的审核情节。 ArtifactStitch 通过遍历一个图表来组成多任务会话，该图表通过共享工件和兼容的工作上下文连接轨迹。通过扩展 1.90B 代币审计池，两个算子生成了 10.6B 长视野轨迹代币，在无需构建新任务环境的情况下扩展了五倍多。 Web2LongTraj 上的中间训练 Olmo-3-7B 和 Olmo-3-32B 在 Instruct 和 Think 训练后配方下的工具调用、多步交互、长视野记忆和编码基准方面比等预算基线产生一致的增益，同时保留一般功能。在 Olmo-3-7B 上，完整的 Web2LongTraj 配方在 Instruct SFT 下将所有八个基准平均提高了 4.7 点，在 Think SFT 下平均提高了 9.9 点；其五项基准综合能力平均值也分别提高了 0.4 点和 3.3 点。这些结果将语料库优先的轨迹构建作为对环境优先合成的实际补充，用于训练长视野智能体。",
+          "summaryZh": "arXiv:2612.29491v1 Announce Type: new\nAbstract: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capabilities. On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively. These results establish corpus-first trajectory construction as a practical complement to environment-first synthesis for training long-horizon agents.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Weize Liu, Yunhao Wang, Zongxia Li, Chen Qian, Chengcheng Xu, Jiangtao Guan, Feng Zhang"
@@ -496,10 +496,10 @@
         {
           "id": "oai:arXiv.org:2612.29495v1",
           "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
-          "titleZh": "TTS-Route：动态查询自适应测试时间缩放图",
+          "titleZh": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
           "link": "https://arxiv.org/abs/2612.29495",
           "summary": "arXiv:2612.29495v1 Announce Type: new\nAbstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial variation in per-query compute requirements. We therefore study a novel problem of query-adaptive TTS routing: given a weak-to-strong LLM pool and a target average compute budget, the goal is to adaptively select the model, scaling strategy, and realized TTS graph for each query. This is challenging because non-Euclidean TTS graphs are difficult to predict directly, informative configuration signals remain unclear, and global compute must be allocated adaptively across queries. To address these challenges, our pilot experiments reveal three insights: (1) TTS graphs should adapt to runtime response quality; (2) per-action success probabilities provide a stable learning target; and (3) low-cost probe responses and verifier feedback improve routing reliability. Based on these insights, we propose TTS-Route, combining a budget-aware TTS-Router for per-action success estimation and Lagrangian action selection with a training-free TTS-Planner that constructs TTS graphs on the fly using verifier feedback. Experiments on three datasets show that TTS-Route achieves the strongest performance--cost trade-off among strong baselines and generalizes to monetary budgets and out-of-distribution queries.",
-          "summaryZh": "arXiv:2612.29495v1 公告类型：新\n摘要：测试时间缩放（TTS）通过在推理时分配额外的计算来改进大型语言模型（LLM）。然而，现有工作通常会优化任务级计算分配，例如在任务中使用单个 TTS 图，而忽略了每个查询计算需求的巨大变化。因此，我们研究了一个新的查询自适应 TTS 路由问题：给定一个从弱到强的 LLM 池和一个目标平均计算预算，目标是为每个查询自适应地选择模型、扩展策略和实现的 TTS 图。这是具有挑战性的，因为非欧几里得 TTS 图很难直接预测，信息配置信号仍然不清楚，并且必须跨查询自适应地分配全局计算。为了应对这些挑战，我们的试点实验揭示了三个见解：（1）TTS 图应该适应运行时响应质量； （2）每个动作的成功概率提供了稳定的学习目标； (3)低成本探测响应和验证者反馈提高了路由可靠性。基于这些见解，我们提出了 TTS-Route，将用于每个操作成功估计和拉格朗日操作选择的预算感知 TTS-Router 与使用验证者反馈即时构建 TTS 图的免训练 TTS-Planner 相结合。对三个数据集的实验表明，TTS-Route 实现了最强的性能——强基线之间的成本权衡，并推广到货币预算和分布外查询。",
+          "summaryZh": "arXiv:2612.29495v1 Announce Type: new\nAbstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial variation in per-query compute requirements. We therefore study a novel problem of query-adaptive TTS routing: given a weak-to-strong LLM pool and a target average compute budget, the goal is to adaptively select the model, scaling strategy, and realized TTS graph for each query. This is challenging because non-Euclidean TTS graphs are difficult to predict directly, informative configuration signals remain unclear, and global compute must be allocated adaptively across queries. To address these challenges, our pilot experiments reveal three insights: (1) TTS graphs should adapt to runtime response quality; (2) per-action success probabilities provide a stable learning target; and (3) low-cost probe responses and verifier feedback improve routing reliability. Based on these insights, we propose TTS-Route, combining a budget-aware TTS-Router for per-action success estimation and Lagrangian action selection with a training-free TTS-Planner that constructs TTS graphs on the fly using verifier feedback. Experiments on three datasets show that TTS-Route achieves the strongest performance--cost trade-off among strong baselines and generalizes to monetary budgets and out-of-distribution queries.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Fali Wang, Jingying Zeng, Zhenwei Dai, Ziwei Dong, Pasan Dissanayake, Yue Xing, Hui Liu, Xianfeng Tang, Qi He, Suhang Wang"
@@ -507,10 +507,10 @@
         {
           "id": "oai:arXiv.org:2612.29520v1",
           "title": "Post-training World Models for Control",
-          "titleZh": "训练后的控制世界模型",
+          "titleZh": "Post-training World Models for Control",
           "link": "https://arxiv.org/abs/2612.29520",
           "summary": "arXiv:2612.29520v1 Announce Type: new\nAbstract: The premise of Joint Embedding Predictive Architecture World Models (JEPA WMs) is to enable planning by predicting dynamics in latent space. Yet JEPA WMs are never trained for planning itself, so prior works focusing on downstream performance rely on hand-engineered modifications deemed useful for control, such as using expert demonstrations, auxiliary loss terms, or more sophisticated planners. In contrast, we present a recipe to directly train WMs for planning: first, learn environmental dynamics from offline data via a standard JEPA objective; then, post-train for downstream performance using zeroth-order optimization. On new, challenging control tasks, post-training raises the average success rate across four simulated environments from 67\\% to 88\\% under the reference planning budget, and from 28\\% to 55\\% under \\(30\\times\\) more restricted planning. In both settings, post-trained WMs outperform many methods that rely on hand-engineered heuristics: a Bitter Lesson for training world models for control.",
-          "summaryZh": "arXiv:2612.29520v1 公告类型：新\n摘要：联合嵌入预测架构世界模型（JEPA WM）的前提是通过预测潜在空间的动态来实现规划。然而，JEPA WM 从未接受过规划本身的培训，因此之前专注于下游性能的工作依赖于被认为对控制有用的手工设计修改，例如使用专家演示、辅助损失项或更复杂的规划器。相比之下，我们提出了直接训练 WM 进行规划的方法：首先，通过标准 JEPA 目标从离线数据中学习环境动态；然后，使用零阶优化对下游性能进行后训练。在新的、具有挑战性的控制任务上，训练后将四个模拟环境的平均成功率在参考规划预算下从 67% 提高到 88%，在更严格的规划下从 28% 提高到 55%。在这两种情况下，训练后的 WM 都优于许多依赖手工设计的启发式方法的方法：训练世界控制模型的惨痛教训。",
+          "summaryZh": "arXiv:2612.29520v1 Announce Type: new\nAbstract: The premise of Joint Embedding Predictive Architecture World Models (JEPA WMs) is to enable planning by predicting dynamics in latent space. Yet JEPA WMs are never trained for planning itself, so prior works focusing on downstream performance rely on hand-engineered modifications deemed useful for control, such as using expert demonstrations, auxiliary loss terms, or more sophisticated planners. In contrast, we present a recipe to directly train WMs for planning: first, learn environmental dynamics from offline data via a standard JEPA objective; then, post-train for downstream performance using zeroth-order optimization. On new, challenging control tasks, post-training raises the average success rate across four simulated environments from 67\\% to 88\\% under the reference planning budget, and from 28\\% to 55\\% under \\(30\\times\\) more restricted planning. In both settings, post-trained WMs outperform many methods that rely on hand-engineered heuristics: a Bitter Lesson for training world models for control.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Francesco Capuano, Tanish Baranwal, James Harvey, Alex Goldie, Uljad Berdica, Lucas Maes, Bidipta Sarkar, Mattie Fellows, Ingmar Posner, Joao F Henriques, Jakob N Foerster"
@@ -518,10 +518,10 @@
         {
           "id": "oai:arXiv.org:2612.29573v1",
           "title": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
-          "titleZh": "时间序列基础模型可以成为不规则时间序列的有效预测器",
+          "titleZh": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
           "link": "https://arxiv.org/abs/2612.29573",
           "summary": "arXiv:2612.29573v1 Announce Type: new\nAbstract: Time series foundation models (TSFMs) offer strong zero-shot forecasting across domains. Their ability to transfer without task-specific training makes them attractive for sparse irregular forecasting, yet they are typically applied to regularly sampled sequences. Inspired by temporal point process modeling, we study an inference-time event-sequence interface that represents each observed event by its value and inter-event interval, enabling frozen TSFMs to produce next-event value and timing forecasts without regular-grid imputation. On 85 Time-IMM series from nine dataset families, the event-sequence interface achieves lower normalized value MAE and MSE than regular-grid interfaces for each of the five evaluated TSFMs; both errors are also lower in 8 of 9 dataset families. Both interfaces use the same frozen TSFM checkpoint and are evaluated on the same held-out examples, providing evidence that the input interface can be an important performance bottleneck for frozen TSFMs on irregular time series. Compared with four trained irregular baselines, frozen TSFMs using the event-sequence interface achieve lower next-event value and timing errors. On seven EasyTPP datasets, frozen TSFMs using the event-sequence interface provide competitive next-event timing forecasts relative to TPP baselines trained on each dataset. Together, the results show that frozen TSFMs can effectively forecast sparse irregular time series through the event-sequence interface.",
-          "summaryZh": "arXiv:2612.29573v1 公告类型：新\n摘要：时间序列基础模型（TSFM）提供强大的跨领域零样本预测。它们无需特定任务训练即可迁移的能力使它们对于稀疏不规则预测很有吸引力，但它们通常应用于定期采样的序列。受时间点过程建模的启发，我们研究了一个推理时间事件序列接口，该接口通过其值和事件间间隔表示每个观察到的事件，使冻结的 TSFM 能够生成下一个事件值和时间预测，而无需常规网格插补。在来自 9 个数据集系列的 85 个 Time-IMM 系列中，对于五个评估的 TSFM 中的每一个，事件序列接口都比常规网格接口实现了更低的归一化值 MAE 和 MSE；在 9 个数据集系列中，有 8 个系列的这两个错误也较低。两个接口都使用相同的冻结 TSFM 检查点，并在相同的保留示例上进行评估，这提供了证据，表明输入接口可能是不规则时间序列上冻结 TSFM 的重要性能瓶颈。与四个经过训练的不规则基线相比，使用事件序列接口的冻结 TSFM 实现了较低的下一事件值和计时误差。在七个 EasyTPP 数据集上，使用事件序列接口的冻结 TSFM 提供相对于在每个数据集上训练的 TPP 基线的有​​竞争力的下一事件时间预测。总之，结果表明，冻结的 TSFM 可以通过事件序列接口有效地预测稀疏不规则时间序列。",
+          "summaryZh": "arXiv:2612.29573v1 Announce Type: new\nAbstract: Time series foundation models (TSFMs) offer strong zero-shot forecasting across domains. Their ability to transfer without task-specific training makes them attractive for sparse irregular forecasting, yet they are typically applied to regularly sampled sequences. Inspired by temporal point process modeling, we study an inference-time event-sequence interface that represents each observed event by its value and inter-event interval, enabling frozen TSFMs to produce next-event value and timing forecasts without regular-grid imputation. On 85 Time-IMM series from nine dataset families, the event-sequence interface achieves lower normalized value MAE and MSE than regular-grid interfaces for each of the five evaluated TSFMs; both errors are also lower in 8 of 9 dataset families. Both interfaces use the same frozen TSFM checkpoint and are evaluated on the same held-out examples, providing evidence that the input interface can be an important performance bottleneck for frozen TSFMs on irregular time series. Compared with four trained irregular baselines, frozen TSFMs using the event-sequence interface achieve lower next-event value and timing errors. On seven EasyTPP datasets, frozen TSFMs using the event-sequence interface provide competitive next-event timing forecasts relative to TPP baselines trained on each dataset. Together, the results show that frozen TSFMs can effectively forecast sparse irregular time series through the event-sequence interface.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Chin-Chia Michael Yeh, Minghua Xu, Leo Arnal, Mukul Goyal, Jingze Sun, Yuhan Ellen Song, Surya Vamsi Kurella, Aravind Padmasanan, Udaya Prasad Vakalapudi, Abhinav Ayush, Praneet Pabolu, Kristal Curtis, Joseph Ross, Abhinav Mathur, Liang Gou"
@@ -529,10 +529,10 @@
         {
           "id": "oai:arXiv.org:2612.29580v1",
           "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
-          "titleZh": "不能忘记，不能停止：四舍五入到最近的停滞混合推理模型的循环状态",
+          "titleZh": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
           "link": "https://arxiv.org/abs/2612.29580",
           "summary": "arXiv:2612.29580v1 Announce Type: new\nAbstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At budgets up to 32K tokens, accuracy drops by up to 9.2 points where vLLM defaults to bf16 and 20 points when bf16 is chosen manually or via deployment recipes. The cause is rounding to nearest, which stalls updates smaller than half a unit in the last place (0.5 ULP). The Gated DeltaNet models we study lose state decay in their slowest heads, while Nemotron's Mamba-2 models lose small writes. We reproduce the failure in fp32 by skipping only the stalled updates and reverse it in bf16 by rounding only those updates stochastically. In our main experiments, bf16 with stochastic rounding matches fp32, as does our deterministic fp32-scale format on Gated DeltaNet. In practice, heavy load can mask the failure because vLLM rebuilds the state from tokens after preemption.",
-          "summaryZh": "arXiv:2612.29580v1 公告类型：新\n摘要：vLLM 等服务引擎通常将混合语言模型的循环状态存储在 bf16 中以节省内存。对于最近数学竞赛中的问题，我们测试的所有 10 个推理模型使用 bf16 比使用 fp32 更容易达到标记限制。在预算高达 32K 代币的情况下，当 vLLM 默认为 bf16 时，准确度下降最多 9.2 个点；当手动或通过部署方案选择 bf16 时，准确度下降 20 个点。原因是四舍五入到最接近的值，这会导致更新停止到最后一位 (0.5 ULP) 的一半以下。我们研究的 Gated DeltaNet 模型在最慢的头部中丢失了状态衰减，而 Nemotron 的 Mamba-2 模型丢失了小写入。我们通过仅跳过停滞的更新来重现 fp32 中的失败，并通过仅随机舍入这些更新来在 bf16 中逆转失败。在我们的主要实验中，随机舍入的 bf16 与 fp32 匹配，门控 DeltaNet 上的确定性 fp32 尺度格式也是如此。实际上，重负载可以掩盖故障，因为 vLLM 在抢占后从令牌重建状态。",
+          "summaryZh": "arXiv:2612.29580v1 Announce Type: new\nAbstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At budgets up to 32K tokens, accuracy drops by up to 9.2 points where vLLM defaults to bf16 and 20 points when bf16 is chosen manually or via deployment recipes. The cause is rounding to nearest, which stalls updates smaller than half a unit in the last place (0.5 ULP). The Gated DeltaNet models we study lose state decay in their slowest heads, while Nemotron's Mamba-2 models lose small writes. We reproduce the failure in fp32 by skipping only the stalled updates and reverse it in bf16 by rounding only those updates stochastically. In our main experiments, bf16 with stochastic rounding matches fp32, as does our deterministic fp32-scale format on Gated DeltaNet. In practice, heavy load can mask the failure because vLLM rebuilds the state from tokens after preemption.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Yingzhe Qin, Ming Shao"
@@ -540,10 +540,10 @@
         {
           "id": "oai:arXiv.org:2612.29594v1",
           "title": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
-          "titleZh": "知识诱导因果效应估计的诊断半径",
+          "titleZh": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
           "link": "https://arxiv.org/abs/2612.29594",
           "summary": "arXiv:2612.29594v1 Announce Type: new\nAbstract: Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph. In applied settings, background or expert knowledge can further constrain uncertain edge orientations, after which sound orientation rules propagate their logical consequences. We give a query-specific certificate: the fewest closure orientations that must be contradicted before a fixed adjustment set can fail, conditional on a correct equivalence class, computed exactly by retractions without enumerating the space of knowledge states. On synthetic graphs whose generator spreads instances across radius levels by targeting the treatment's separation from the adjustment set, this breakdown radius tracks survival to corrupted knowledge at a rank correlation of 0.75 to 0.81 under three- and four-tier corruption, against at most 0.14 for structural Hamming distance to the true graph. When the query is instead drawn without targeting separation, the radius ranks survival at 0.29 and the structural proxy separation at 0.34, both well above SHD, with the radius still leading SHD by about 0.3. On published networks, with knowledge scenarios constructed by large language model elicitation, it ranks survival within fixed knowledge states, where knowledge counts are constant. We release code and benchmarks so that a breakdown radius can be reported alongside any causal estimate that relies on an adjustment set.",
-          "summaryZh": "arXiv:2612.29594v1 公告类型：新\n摘要：观察因果发现通常识别因果图的等价类，而不是唯一的图。在应用设置中，背景或专家知识可以进一步限制不确定的边缘方向，之后声音方向规则传播其逻辑结果。我们给出一个特定于查询的证书：在固定调整集失败之前必须矛盾的最少闭包方向，以正确的等价类为条件，通过撤回精确计算而不枚举知识状态的空间。在合成图上，其生成器通过定位处理与调整集的分离来将实例分布在半径级别上，该分解半径在三层和四层损坏下以 0.75 至 0.81 的等级相关性跟踪损坏知识的生存，而与真实图的结构汉明距离最多为 0.14。当在没有目标分离的情况下绘制查询时，半径将生存排名为 0.29，将结构代理分离排名为 0.34，两者都远高于 SHD，半径仍领先 SHD 约 0.3。在已发布的网络上，通过大型语言模型启发构建的知识场景，它对固定知识状态内的生存进行排名，其中知识计数是恒定的。我们发布代码和基准，以便可以报告故障半径以及依赖于调整集的任何因果估计。",
+          "summaryZh": "arXiv:2612.29594v1 Announce Type: new\nAbstract: Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph. In applied settings, background or expert knowledge can further constrain uncertain edge orientations, after which sound orientation rules propagate their logical consequences. We give a query-specific certificate: the fewest closure orientations that must be contradicted before a fixed adjustment set can fail, conditional on a correct equivalence class, computed exactly by retractions without enumerating the space of knowledge states. On synthetic graphs whose generator spreads instances across radius levels by targeting the treatment's separation from the adjustment set, this breakdown radius tracks survival to corrupted knowledge at a rank correlation of 0.75 to 0.81 under three- and four-tier corruption, against at most 0.14 for structural Hamming distance to the true graph. When the query is instead drawn without targeting separation, the radius ranks survival at 0.29 and the structural proxy separation at 0.34, both well above SHD, with the radius still leading SHD by about 0.3. On published networks, with knowledge scenarios constructed by large language model elicitation, it ranks survival within fixed knowledge states, where knowledge counts are constant. We release code and benchmarks so that a breakdown radius can be reported alongside any causal estimate that relies on an adjustment set.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Seong Woo Ahn, Jos\\'e Lucas De Melo Costa, Alessandro Leite, Rapha\\\"el Minato, Fabrice Popineau, Arpad Rimmel, Bich-Li\\^en Doan"
@@ -551,10 +551,10 @@
         {
           "id": "oai:arXiv.org:2612.29596v1",
           "title": "Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation",
-          "titleZh": "循环域持续适应的扩散生成提示",
+          "titleZh": "Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation",
           "link": "https://arxiv.org/abs/2612.29596",
           "summary": "arXiv:2612.29596v1 Announce Type: new\nAbstract: Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world. Therefore, we introduce Lifelong Continual Adaptation, which enables models to efficiently retrieve domain-specific knowledge when encountering in-distribution data streams with sequential and recurring domains. We found that optimization-based Continual TTA methods underperform on the proposed problem due to two major pitfalls: 1) these methods exhibit instability when adapting to long-term recurring domains due to error accumulation from unsupervised parameter updates; 2) updating the model's parameters is expensive and impractical for resource-constrained devices. To address these challenges, we propose a diffusion-based prompt generation method (DiffPrompt). Specifically, instead of continually optimizing the foundation model, we generate domain-specific prompts to adapt its frozen knowledge towards that domain. We use a conditional diffusion model to learn a prompt-space distribution for various domains. During testing, the diffusion model generates prompts for the current domain conditioned on the incoming batch of data, facilitating the continual adaptation of the foundation model. Our experiments demonstrate that DiffPrompt enables stable and efficient deployment in practical scenarios involving sequential and recurring domains.",
-          "summaryZh": "arXiv:2612.29596v1 公告类型：新\n摘要：持续测试时间适应（TTA）解决了未标记数据的连续分布外场景，但忽略了现实世界的长期和反复出现的分布内方面。因此，我们引入了终身持续适应，它使得模型在遇到具有顺序域和重复域的分布数据流时能够有效地检索特定于域的知识。我们发现基于优化的连续 TTA 方法在所提出的问题上表现不佳，原因有两个主要缺陷：1）这些方法在适应长期重复域时由于无监督参数更新的误差累积而表现出不稳定； 2）对于资源受限的设备来说，更新模型的参数是昂贵且不切实际的。为了解决这些挑战，我们提出了一种基于扩散的提示生成方法（DiffPrompt）。具体来说，我们不是不断优化基础模型，而是生成特定于领域的提示，以使其冻结的知识适应该领域。我们使用条件扩散模型来学习各个域的提示空间分布。在测试过程中，扩散模型会根据传入的数据批次生成当前域的提示，从而促进基础模型的持续适应。我们的实验表明，DiffPrompt 在涉及顺序域和重复域的实际场景中能够实现稳定高效的部署。",
+          "summaryZh": "arXiv:2612.29596v1 Announce Type: new\nAbstract: Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world. Therefore, we introduce Lifelong Continual Adaptation, which enables models to efficiently retrieve domain-specific knowledge when encountering in-distribution data streams with sequential and recurring domains. We found that optimization-based Continual TTA methods underperform on the proposed problem due to two major pitfalls: 1) these methods exhibit instability when adapting to long-term recurring domains due to error accumulation from unsupervised parameter updates; 2) updating the model's parameters is expensive and impractical for resource-constrained devices. To address these challenges, we propose a diffusion-based prompt generation method (DiffPrompt). Specifically, instead of continually optimizing the foundation model, we generate domain-specific prompts to adapt its frozen knowledge towards that domain. We use a conditional diffusion model to learn a prompt-space distribution for various domains. During testing, the diffusion model generates prompts for the current domain conditioned on the incoming batch of data, facilitating the continual adaptation of the foundation model. Our experiments demonstrate that DiffPrompt enables stable and efficient deployment in practical scenarios involving sequential and recurring domains.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Ziqiang Wang, Li Gu, Zhixiang Chi, Zhi Liu, Konstantinos N Plataniotis, Yang Wang"
@@ -562,10 +562,10 @@
         {
           "id": "oai:arXiv.org:2612.29612v1",
           "title": "Action-coordinate world models for precise control from offline data",
-          "titleZh": "动作坐标世界模型可通过离线数据进行精确控制",
+          "titleZh": "Action-coordinate world models for precise control from offline data",
           "link": "https://arxiv.org/abs/2612.29612",
           "summary": "arXiv:2612.29612v1 Announce Type: new\nAbstract: World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce action-coordinates, latent representations in which actions act linearly and the target sits at the origin, and build a world model architecture on top of them that moves structure from the planner into the representation. Our theory gives conditions under which action-coordinates exist, the structure they impose, and when they can be learned from high-dimensional observations, together with a closed-form policy and conditions under which it is optimal. On challenging benchmarks of high-fidelity, visually observed tasks, action-coordinate world models outperform planner-based and gradient-based world models and confirm the assumptions of our theory.",
-          "summaryZh": "arXiv:2612.29612v1 公告类型：新\n摘要：世界模型经过训练来预测，然后用于规划。当任务需要精确度时，这两个目标就会分开：适合其观察结果的模型仍然可以让规划者无法到达目标。我们研究的任务中，必须精确放置物体才能最大化信号，尽管它们的位置永远不会被直接观察到，而且环境会取代它们并扭曲它们的每一个动作。对于它们，我们引入了动作坐标，即动作线性作用且目标位于原点的潜在表示，并在它们之上构建了一个世界模型架构，将结构从规划器转移到表示中。我们的理论给出了行动坐标存在的条件、它们强加的结构、何时可以从高维观察中学习它们，以及封闭形式的策略和其最佳的条件。在高保真、视觉观察任务的挑战性基准上，动作坐标世界模型优于基于规划器和基于梯度的世界模型，并证实了我们理论的假设。",
+          "summaryZh": "arXiv:2612.29612v1 Announce Type: new\nAbstract: World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce action-coordinates, latent representations in which actions act linearly and the target sits at the origin, and build a world model architecture on top of them that moves structure from the planner into the representation. Our theory gives conditions under which action-coordinates exist, the structure they impose, and when they can be learned from high-dimensional observations, together with a closed-form policy and conditions under which it is optimal. On challenging benchmarks of high-fidelity, visually observed tasks, action-coordinate world models outperform planner-based and gradient-based world models and confirm the assumptions of our theory.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Tobias Schm\\\"ahling, Edgar Wolf, Tobias Windisch"
@@ -573,10 +573,10 @@
         {
           "id": "oai:arXiv.org:2612.29615v1",
           "title": "Selecting Weight Decay Parameters in a Single Pass",
-          "titleZh": "在单遍中选择权重衰减参数",
+          "titleZh": "Selecting Weight Decay Parameters in a Single Pass",
           "link": "https://arxiv.org/abs/2612.29615",
           "summary": "arXiv:2612.29615v1 Announce Type: new\nAbstract: We propose an algorithm that selects the parameter of Tikhonov regularization, or weight decay, in a single pass of gradient descent, instead of solving the regularized problem for many values. Taking inspiration from Morozov's discrepancy principle, we fix a threshold on the sub-optimality of the loss and look for the largest regularization parameter that satisfies it, alternately updating the model and the regularization parameters. We prove linear convergence to the optimal parameter for least squares, and show empirically that the method extends to general losses and mini-batch approximations. In machine learning, it efficiently matches a costly grid-searched weight decay and accelerates grokking without tuning.",
-          "summaryZh": "arXiv:2612.29615v1 公告类型：新\n摘要：我们提出了一种算法，在单次梯度下降中选择吉洪诺夫正则化或权重衰减的参数，而不是解决多个值的正则化问题。受莫罗佐夫差异原理的启发，我们固定损失次优阈值，并寻找满足该阈值的最大正则化参数，交替更新模型和正则化参数。我们证明了最小二乘最优参数的线性收敛，并凭经验证明该方法可以扩展到一般损失和小批量近似。在机器学习中，它可以有效地匹配昂贵的网格搜索权重衰减，并在无需调整的情况下加速 grokking。",
+          "summaryZh": "arXiv:2612.29615v1 Announce Type: new\nAbstract: We propose an algorithm that selects the parameter of Tikhonov regularization, or weight decay, in a single pass of gradient descent, instead of solving the regularized problem for many values. Taking inspiration from Morozov's discrepancy principle, we fix a threshold on the sub-optimality of the loss and look for the largest regularization parameter that satisfies it, alternately updating the model and the regularization parameters. We prove linear convergence to the optimal parameter for least squares, and show empirically that the method extends to general losses and mini-batch approximations. In machine learning, it efficiently matches a costly grid-searched weight decay and accelerates grokking without tuning.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Camille Castera, Yann Traonmilin, Jean-Fran\\c{c}ois Aujol"
@@ -584,10 +584,10 @@
         {
           "id": "oai:arXiv.org:2612.29621v1",
           "title": "MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning",
-          "titleZh": "MOSAIC：用于概念学习的模式感知原型 NeuroSymbolic AI",
+          "titleZh": "MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning",
           "link": "https://arxiv.org/abs/2612.29621",
           "summary": "arXiv:2612.29621v1 Announce Type: new\nAbstract: NeuroSymbolic (NeSy) predictors need disentangled concepts to generalise robustly, yet under knowledge supervision alone they are prone to reasoning shortcuts (RSs): concept mappings that satisfy the knowledge with unintended semantics. Prototypical NeSy predictors mitigate RSs with minimal concept annotations, but ground each concept with a single prototype, which is limiting when a concept has several realisations, or modes, unknown a priori. We formalise a NeSy data-generation process with multiple latent modes per concept and propose Mode-Aware PrOtotypical NeuroSymbolic AI for Concept Learning (MOSAIC), which discovers anonymous modes from concept-level annotations alone using infinite mixtures and couples them with any NeSy reasoner. We derive its embedding update and prove that optimal mode-aware predictors ground the concepts and recover their modes up to a permutation, that query-to-prototype distances identify these predictors up to Euclidean transformations, and that mode-blind predictors instead remain mode-entangled even under full concept supervision. Empirically, MOSAIC improves concept grounding over existing RS mitigation strategies on the new Omniglot-EvenOdd benchmark and on the real-world, high-stakes autonomous driving BDD-OIA task.",
-          "summaryZh": "arXiv:2612.29621v1 公告类型：新\n摘要：神经符号（NeSy）预测器需要解开的概念才能稳健地泛化，但仅在知识监督下，它们很容易出现推理捷径（RS）：用非预期语义满足知识的概念映射。典型的 NeSy 预测器用最少的概念注释来减轻 RS，但每个概念都有一个原型，当一个概念有多种先验未知的实现或模式时，这会受到限制。我们形式化了 NeSy 数据生成过程，每个概念具有多个潜在模式，并提出了用于概念学习的模式感知原型 NeuroSymbolic AI (MOSAIC)，它使用无限混合仅从概念级注释中发现匿名模式，并将它们与任何 NeSy 推理器耦合。我们推导出其嵌入更新，并证明最佳模式感知预测器奠定了概念并将其模式恢复到排列，查询到原型的距离识别了这些预测器直至欧几里得变换，而模式盲预测器即使在完全概念监督下也仍然保持模式纠缠。根据经验，MOSAIC 在新的 Omniglot-EvenOdd 基准和现实世界的高风险自动驾驶 BDD-OIA 任务上改进了现有 RS 缓解策略的概念基础。",
+          "summaryZh": "arXiv:2612.29621v1 Announce Type: new\nAbstract: NeuroSymbolic (NeSy) predictors need disentangled concepts to generalise robustly, yet under knowledge supervision alone they are prone to reasoning shortcuts (RSs): concept mappings that satisfy the knowledge with unintended semantics. Prototypical NeSy predictors mitigate RSs with minimal concept annotations, but ground each concept with a single prototype, which is limiting when a concept has several realisations, or modes, unknown a priori. We formalise a NeSy data-generation process with multiple latent modes per concept and propose Mode-Aware PrOtotypical NeuroSymbolic AI for Concept Learning (MOSAIC), which discovers anonymous modes from concept-level annotations alone using infinite mixtures and couples them with any NeSy reasoner. We derive its embedding update and prove that optimal mode-aware predictors ground the concepts and recover their modes up to a permutation, that query-to-prototype distances identify these predictors up to Euclidean transformations, and that mode-blind predictors instead remain mode-entangled even under full concept supervision. Empirically, MOSAIC improves concept grounding over existing RS mitigation strategies on the new Omniglot-EvenOdd benchmark and on the real-world, high-stakes autonomous driving BDD-OIA task.",
           "publishedAt": "2026-12-21T05:00:00.000Z",
           "comments": null,
           "author": "Luca Andolfi, Lol\\'ezio Viora Marquet, Eleonora Giunchiglia"
