@@ -1,0 +1,266 @@
+{
+  "source": "content/feeds.json",
+  "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-21T03:38:57.143Z",
+  "date": "2026-12-21",
+  "feedCount": 3,
+  "itemCount": 20,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "errors": [],
+  "feeds": [
+    {
+      "id": "hacker-news",
+      "title": "Hacker News",
+      "url": "https://hnrss.org/frontpage",
+      "home": "https://news.ycombinator.com/",
+      "group": "community",
+      "fetchedAt": "2026-12-21T03:38:41.642Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=50984976",
+          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+          "titleZh": "孟加拉国多家银行暂停数字服务以应对网络攻击风险",
+          "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+          "summary": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661\n\n Comments URL: https://news.ycombinator.com/item?id=50984976\n\n Points: 4\n\n # Comments: 1",
+          "summaryZh": "文章网址：https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661\n\n 评论网址：https://news.ycombinator.com/item?id=50984976\n\n 积分：4\n\n # 评论: 1",
+          "publishedAt": "2026-12-21T03:14:44.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50984976",
+          "author": "el_io"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50984921",
+          "title": "Anthropic designed Rattle to prevent ML research",
+          "titleZh": "Anthropic 设计 Rattle 来阻止机器学习研究",
+          "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+          "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923\n\n Comments URL: https://news.ycombinator.com/item?id=50984921\n\n Points: 12\n\n # Comments: 1",
+          "summaryZh": "文章网址：https://twitter.com/macintogdev/status/2134722652149358923\n\n 评论网址：https://news.ycombinator.com/item?id=50984921\n\n 积分：12\n\n # 评论: 1",
+          "publishedAt": "2026-12-21T03:09:08.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50984921",
+          "author": "emrah"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50984235",
+          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+          "titleZh": "安永研究：58% 的员工表示检查人工智能代理的输出需要付出更多努力",
+          "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\n\n Comments URL: https://news.ycombinator.com/item?id=50984235\n\n Points: 32\n\n # Comments: 14",
+          "summaryZh": "文章网址：https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-reDesign\n\n 评论网址：https://news.ycombinator.com/item?id=50984235\n\n 积分：32\n\n # 评论: 14",
+          "publishedAt": "2026-12-21T01:58:31.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50984235",
+          "author": "nreece"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50984133",
+          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "titleZh": "在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验",
+          "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+          "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\n\n Comments URL: https://news.ycombinator.com/item?id=50984133\n\n Points: 70\n\n # Comments: 22",
+          "summaryZh": "文章网址：https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\n\n 评论网址：https://news.ycombinator.com/item?id=50984133\n\n 积分：70\n\n # 评论: 22",
+          "publishedAt": "2026-12-21T01:45:19.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50984133",
+          "author": "myth_drannon"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50984048",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "titleZh": "Anthropic 阻止 Claude 被用来预训练新的人工智能模型",
+          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\n\n Comments URL: https://news.ycombinator.com/item?id=50984048\n\n Points: 137\n\n # Comments: 24",
+          "summaryZh": "文章网址：https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\n\n 评论网址：https://news.ycombinator.com/item?id=50984048\n\n 积分：137\n\n # 评论: 24",
+          "publishedAt": "2026-12-21T01:30:52.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50984048",
+          "author": "pcvarmint"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50983794",
+          "title": "I Quit My Job",
+          "titleZh": "我辞掉工作",
+          "link": "https://www.lowimpactfruit.com/p/i-quit-my-job",
+          "summary": "Article URL: https://www.lowimpactfruit.com/p/i-quit-my-job\n\n Comments URL: https://news.ycombinator.com/item?id=50983794\n\n Points: 12\n\n # Comments: 2",
+          "summaryZh": "文章网址：https://www.lowimpactfruit.com/p/i-quit-my-job\n\n 评论网址：https://news.ycombinator.com/item?id=50983794\n\n 积分：12\n\n # 评论: 2",
+          "publishedAt": "2026-12-21T00:57:43.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50983794",
+          "author": "mnky9800n"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50983734",
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "titleZh": "Anthropic 的开发者强烈反对已正式打破 GitHub 记录",
+          "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667\n\n Comments URL: https://news.ycombinator.com/item?id=50983734\n\n Points: 220\n\n # Comments: 134",
+          "summaryZh": "文章网址：https://twitter.com/hanoverr56/status/2134663585133412667\n\n 评论网址：https://news.ycombinator.com/item?id=50983734\n\n 积分：220\n\n # 评论: 134",
+          "publishedAt": "2026-12-21T00:50:08.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50983734",
+          "author": "g42gregory"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50983657",
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "titleZh": "Anthropic 的终局：人工智能护栏由法律强制执行，由密码学验证",
+          "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails\n\n Comments URL: https://news.ycombinator.com/item?id=50983657\n\n Points: 191\n\n # Comments: 48",
+          "summaryZh": "文章网址：https://danclark.org/blog/anthropic-verified-ai-guardrails\n\n 评论网址：https://news.ycombinator.com/item?id=50983657\n\n 积分：191\n\n # 评论: 48",
+          "publishedAt": "2026-12-21T00:41:17.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50983657",
+          "author": "zanek"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50983558",
+          "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+          "titleZh": "Windows NT 4.0 的 AVI 驱动程序中未记录的复活节彩蛋 (mciavi32.dll)",
+          "link": "https://news.ycombinator.com/item?id=50983558",
+          "summary": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ... click click Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The video stops, then the credits scroll up over a black background with rainbow-coloured text. Tested on Windows NT 4.0 Build 1381, service pack 6. mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR/MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 / 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E) To test this on your own copy: 1. Locate the DLL. On an installed system, it's %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it's compressed as \\I386\\MCIAVI32.DL_ (use command \"expand MCIAVI32.DL_ mciavi32.dll\" to decompress). 2. Check the resource (no disassembler needed). The credits sit in a custom resource of type \"MMSCR\", name \"MMS\", XOR-encrypted with a running key, 0x80 | (i & 0x7f). With Python and pefile (pip install pefile): python -c \"import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)=='MMSCR'][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&127) for i,b in enumerate(d)).split(b'@')[0].decode('latin1'))\" MCIAVI32.DLL\n\n If you don't have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n python -c \"import sys;print(bytes(b^(128|i&127) for i,b in enumerate(open(sys.argv[1],'rb').read())).split(b'@')[0].decode('latin1'))\" MMS.bin\n\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window's procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L\"MMSCR\". If anyone has seen this before, let me know in the comments.\n\n Comments URL: https://news.ycombinator.com/item?id=50983558\n\n Points: 54\n\n # Comments: 10",
+          "summaryZh": "Windows NT 4.0 的 AVI 播放驱动程序 mciavi32.dll（为 mplay32.exe 提供支持的 Windows MCI 驱动程序的视频以及基本上通过 MCI 播放 AVI 的任何其他程序）有一个隐藏的制作人员屏幕。我在标准复活节彩蛋索引中找不到此记录。查看实际操作 (GIF)：https://i.imgur.com/lMyhlc7.gif 要触发它，请在 MCI 的默认播放窗口中播放 AVI 文件（例如，mplay32.exe，文件>打开>[无论文件是什么，WINNT\\clock.avi 就足够了]）。然后，左键单击视口 8 次，分组为 2-4-2： 单击单击...单击单击单击...单击单击 组内的单击间隔必须在 300 毫秒以下，两次暂停必须在 500 毫秒到 1500 毫秒之间。这用摩尔斯电码拼写出“AVI”(.- ...- ..)。只有间隙是计时的，所以点和破折号并不重要。视频停止，然后片尾字幕在带有彩虹色文本的黑色背景上向上滚动。在 Windows NT 4.0 Build 1381、service pack 6 上测试。mciavi32.dll 4.00，链接 1999-02-23，90,896 字节\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\n我的构建中资源 MMSCR/MMS 为 1,100 字节\n数组位于文件偏移量 0x108C0 / 0x108E0\n单击检查位于文件偏移 0xCB1E (VA 0x7641CB1E) 要在您自己的副本上进行测试： 1. 找到 DLL。在已安装的系统上，它是 %SystemRoot%\\system32\\MCIAVI32.DLL。在安装光盘上，它被压缩为\\I386\\MCIAVI32.DL_（使用命令“expand MCIAVI32.DL_ mciavi32.dll”解压）。 2. 检查资源（无需反汇编程序）。积分位于“MMSCR”类型的自定义资源中，名称为“MMS”，使用运行密钥 0x80 | 进行异或加密。 (i & 0x7f)。使用Python和pefile（pip install pefile）： python -c \"import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)=='MMSCR'][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&127) for i,b in enumerate(d)).split(b'@')[0].decode('latin1'))\" MCIAVI32.DLL\n\n 如果您没有 pefile，请使用 Resource Hacker 等工具将其解压为 MMS.bin 并运行：\n\n python -c \"导入 sys;print(bytes(b^(128|i&127) for i,b in enumerate(open(sys.argv[1],'rb').read())).split(b'@')[0].decode('latin1'))\" MMS.bin\n\n3. 单击间隙在.data 中的两个由七个DWORD 组成的数组中定义。 300,1500,300,300,300,1500,300（上）和 0,500,0,0,0,500,0（下）。播放窗口过程的 WM_LBUTTONDOWN 情况调用 timeGetTime，检查两个数组的间隙，计数到 7，停止",
+          "publishedAt": "2026-12-21T00:30:04.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50983558",
+          "author": "bienestre"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50983461",
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "titleZh": "日本智能手机一年行动：应用程序费用下降，4% 的人切换浏览器或搜索",
+          "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+          "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\n\n Comments URL: https://news.ycombinator.com/item?id=50983461\n\n Points: 79\n\n # Comments: 26",
+          "summaryZh": "文章网址：https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\n\n 评论网址：https://news.ycombinator.com/item?id=50983461\n\n 积分：79\n\n # 评论: 26",
+          "publishedAt": "2026-12-21T00:22:16.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50983461",
+          "author": "tomclancy"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50983207",
+          "title": "Goodbye, Anthropic",
+          "titleZh": "再见，人类",
+          "link": "https://verne.sh/goodbye-anthropic/",
+          "summary": "Article URL: https://verne.sh/goodbye-anthropic/\n\n Comments URL: https://news.ycombinator.com/item?id=50983207\n\n Points: 377\n\n # Comments: 197",
+          "summaryZh": "文章网址：https://verne.sh/goodbye-anthropic/\n\n 评论网址：https://news.ycombinator.com/item?id=50983207\n\n 积分：377\n\n # 评论：197",
+          "publishedAt": "2026-12-20T23:50:36.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50983207",
+          "author": "v_e_r_n_e"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50982994",
+          "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+          "titleZh": "2026 年黑客攻击呈指数级增长 - CVE 增长了 32 倍",
+          "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+          "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages\n\n Comments URL: https://news.ycombinator.com/item?id=50982994\n\n Points: 143\n\n # Comments: 80",
+          "summaryZh": "文章网址：https://www.petervijeh.com/projects/hacks-and-outages\n\n 评论网址：https://news.ycombinator.com/item?id=50982994\n\n 积分：143\n\n # 评论: 80",
+          "publishedAt": "2026-12-20T23:18:37.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50982994",
+          "author": "p-s-v"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50982646",
+          "title": "Mixture-of-Loops Transformer",
+          "titleZh": "混合环变压器",
+          "link": "https://arxiv.org/abs/2611.34923",
+          "summary": "Article URL: https://arxiv.org/abs/2611.34923\n\n Comments URL: https://news.ycombinator.com/item?id=50982646\n\n Points: 51\n\n # Comments: 2",
+          "summaryZh": "文章网址：https://arxiv.org/abs/2611.34923\n\n 评论网址：https://news.ycombinator.com/item?id=50982646\n\n 积分：51\n\n # 评论: 2",
+          "publishedAt": "2026-12-20T22:37:03.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50982646",
+          "author": "frozenseven"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50981562",
+          "title": "Iskierka – programming language for synthetic data generation",
+          "titleZh": "Iskierka – 用于生成合成数据的编程语言",
+          "link": "https://github.com/wojfil/iskierka",
+          "summary": "Article URL: https://github.com/wojfil/iskierka\n\n Comments URL: https://news.ycombinator.com/item?id=50981562\n\n Points: 60\n\n # Comments: 4",
+          "summaryZh": "文章网址：https://github.com/wojfil/iskierka\n\n 评论网址：https://news.ycombinator.com/item?id=50981562\n\n 积分：60\n\n # 评论: 4",
+          "publishedAt": "2026-12-20T20:53:11.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50981562",
+          "author": "wojfilgames"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50980867",
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "titleZh": "我收到了每个人的双子座聊天标题的实时动态",
+          "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\n\n Comments URL: https://news.ycombinator.com/item?id=50980867\n\n Points: 547\n\n # Comments: 167",
+          "summaryZh": "文章网址：https://paul.koeck.dev/writeups/gemini-chat-titles\n\n 评论网址：https://news.ycombinator.com/item?id=50980867\n\n 积分：547\n\n # 评论: 167",
+          "publishedAt": "2026-12-20T19:52:05.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50980867",
+          "author": "sdko"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50979897",
+          "title": "3FS: High Performance Distributed Filesystem",
+          "titleZh": "3FS：高性能分布式文件系统",
+          "link": "https://github.com/deepseek-ai/3fs",
+          "summary": "Article URL: https://github.com/deepseek-ai/3fs\n\n Comments URL: https://news.ycombinator.com/item?id=50979897\n\n Points: 264\n\n # Comments: 54",
+          "summaryZh": "文章网址：https://github.com/deepseek-ai/3fs\n\n 评论网址：https://news.ycombinator.com/item?id=50979897\n\n 积分：264\n\n # 评论: 54",
+          "publishedAt": "2026-12-20T18:22:56.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50979897",
+          "author": "anigbrowl"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50979750",
+          "title": "A 17 year old macOS bug",
+          "titleZh": "一个 17 年前的 macOS bug",
+          "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+          "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\n\n Comments URL: https://news.ycombinator.com/item?id=50979750\n\n Points: 166\n\n # Comments: 19",
+          "summaryZh": "文章网址：https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\n\n 评论网址：https://news.ycombinator.com/item?id=50979750\n\n 积分：166\n\n # 评论: 19",
+          "publishedAt": "2026-12-20T18:11:16.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50979750",
+          "author": "todsacerdoti"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50979374",
+          "title": "Lode Runner 2099 (now with online vs/coop play)",
+          "titleZh": "Lode Runner 2099（现在支持在线对战/合作游戏）",
+          "link": "https://loderunner2099.techpique.com",
+          "summary": "Article URL: https://loderunner2099.techpique.com\n\n Comments URL: https://news.ycombinator.com/item?id=50979374\n\n Points: 82\n\n # Comments: 30",
+          "summaryZh": "文章网址：https://loderunner2099.techpique.com\n\n 评论网址：https://news.ycombinator.com/item?id=50979374\n\n 积分：82\n\n # 评论: 30",
+          "publishedAt": "2026-12-20T17:41:43.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50979374",
+          "author": "indigodaddy"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50977627",
+          "title": "Ask HN: What are your predictions for 2027?",
+          "titleZh": "问 HN：您对 2027 年有何预测？",
+          "link": "https://news.ycombinator.com/item?id=50977627",
+          "summary": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 2018: https://news.ycombinator.com/item?id=16007988 2017: none? 2016: https://news.ycombinator.com/item?id=10809767 2015: https://news.ycombinator.com/item?id=8822723 2014: https://news.ycombinator.com/item?id=6994370 2013: none? 2012: https://news.ycombinator.com/item?id=3395201 2011: https://news.ycombinator.com/item?id=1970023 2010: https://news.ycombinator.com/item?id=1025681\n\n Comments URL: https://news.ycombinator.com/item?id=50977627\n\n Points: 418\n\n # Comments: 979",
+          "summaryZh": "- 使用列表而不是长段落。 - 每个列表项一个预测。\n历史： 2026 年：https://news.ycombinator.com/item?id=46297348 2025 年：https://news.ycombinator.com/item?id=42490343 2024 年：https://news.ycombinator.com/item?id=38777115 2023 年： https://news.ycombinator.com/item?id=34125628 2022 年：https://news.ycombinator.com/item?id=29746236 2021 年：https://news.ycombinator.com/item?id=25594068 2020 年：https://news.ycombinator.com/item?id=21802596 2019 年：https://news.ycombinator.com/item?id=18753859 2018 年：https://news.ycombinator.com/item?id=16007988 2017 年：没有？ 2016 年：https://news.ycombinator.com/item?id=10809767 2015 年：https://news.ycombinator.com/item?id=8822723 2014 年：https://news.ycombinator.com/item?id=6994370 2013 年：无？ 2012 年：https://news.ycombinator.com/item?id=3395201 2011 年：https://news.ycombinator.com/item?id=1970023 2010 年：https://news.ycombinator.com/item?id=1025681\n\n 评论网址：https://news.ycombinator.com/item?id=50977627\n\n 积分：418\n\n #评论：979",
+          "publishedAt": "2026-12-20T15:06:01.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50977627",
+          "author": "csomar"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50976255",
+          "title": "Block Anthropic traffic from your websites",
+          "titleZh": "阻止来自您网站的人为流量",
+          "link": "https://github.com/LEXUGE/robotic",
+          "summary": "Article URL: https://github.com/LEXUGE/robotic\n\n Comments URL: https://news.ycombinator.com/item?id=50976255\n\n Points: 1432\n\n # Comments: 607",
+          "summaryZh": "文章网址：https://github.com/LEXUGE/robotic\n\n 评论网址：https://news.ycombinator.com/item?id=50976255\n\n 积分：1432\n\n # 评论: 607",
+          "publishedAt": "2026-12-20T12:37:23.000Z",
+          "comments": "https://news.ycombinator.com/item?id=50976255",
+          "author": "ashbreaker"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "title": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "home": "https://arxiv.org/list/cs.AI/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-21T03:38:42.067Z",
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "title": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "home": "https://arxiv.org/list/cs.LG/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-21T03:38:42.481Z",
+      "count": 0,
+      "items": []
+    }
+  ]
+}
