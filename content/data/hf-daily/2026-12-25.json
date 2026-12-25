@@ -1,0 +1,415 @@
+{
+  "source": "huggingface.co/api/daily_papers",
+  "attribution": "Data from Hugging Face Daily Papers (community curation). All rights belong to the original authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-25T15:28:55.741Z",
+  "date": "2026-12-25",
+  "sort": "trending",
+  "count": 15,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "papers": [
+    {
+      "id": "2607.23687",
+      "title": "GNM Head: A Generative aNthropometric Model of the human head",
+      "summary": "Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated imagery. However, existing publicly available models are typically limited in anatomical scope, modeling only outer geometry while ignoring intra-oral and ocular structures, and frequently suffer from reduced geometric quality stemming from low-fidelity input datasets. In this report we introduce a new parametric model dubbed Generative aNthropometric Model (GNM), named as a homophone of the human genome. GNM encompasses the head, face, neck, eyeballs, teeth, and tongue, and it is built on an extensive database of high-resolution 3D scans combined with high-quality anatomy specific artist-made samples. This report details the data provenance, the model architecture including the specialized sub-models for the ocular and intra-oral structures, and shows its SotA performance on fitting target 3D face scans. To foster community innovation, the complete GNM framework is made publicly available.",
+      "summaryZh": "人体头部的参数模型是传统上用于计算机视觉和图形动画、渲染和重建的重要工具。最近，它们在生成大视觉模型中充当关键的调节信号，允许对生成的图像进行严格的空间控制。然而，现有的公开可用模型通常在解剖范围上受到限制，仅对外部几何结构进行建模，而忽略口腔内和眼部结构，并且经常会因低保真度输入数据集而导致几何质量下降。在本报告中，我们介绍了一种新的参数模型，称为生成人体测量模型（GNM），以人类基因组的同音字命名。 GNM 涵盖头部、面部、颈部、眼球、牙齿和舌头，它建立在高分辨率 3D 扫描的广泛数据库与高质量解剖学特定艺术家制作的样本的基础上。该报告详细介绍了数据来源、模型架构（包括眼部和口腔内结构的专用子模型），并展示了其在拟合目标 3D 面部扫描方面的 SotA 性能。为了促进社区创新，完整的 GNM 框架已公开。",
+      "titleZh": "GNM 头部：人体头部的生成人体测量模型",
+      "authors": [
+        "Stylianos Ploumpis",
+        "Jan Bednarik",
+        "Gaspard Zoss",
+        "Ruslan Guseinov",
+        "Luca Prasso",
+        "Prashanth Chandran",
+        "Oliver Boyne",
+        "Vasileios Choutas",
+        "Timo Bolkart",
+        "Daoye Wang",
+        "Menglei Chai",
+        "Di Qiu"
+      ],
+      "publishedAt": "2026-07-26T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-07-28T00:00:00.000Z",
+      "submitter": "taesiri",
+      "upvotes": 13,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2607.23687",
+        "arxiv": "https://arxiv.org/abs/2607.23687",
+        "pdf": "https://arxiv.org/pdf/2607.23687"
+      }
+    },
+    {
+      "id": "2610.14224",
+      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+      "summary": "LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, open-world tasks are typically unseen during the harness design phase and novel at test time, leaving no ground-truth verifiers to reliably guide online harness edits. Second, the RSI process remains highly task-specific and fails to generalize to novel scenarios. We introduce Harness^2, a plug-and-play, recursive agent harnessing framework that addresses these challenges through two connected levels of recursion. Task-level recursion refines the current task's harness using a contrastive Propose-Probe-Compose step that reliably guides edits without ground-truth verifiers, and can be scaled further via parallel or sequential recursion. Harnessing-level recursion then extracts experience from these edits to update a continual improvement harness, enabling the agent to better adapt to future tasks. Across three professional benchmarks and four model-harness configurations, a single step consistently improves GLM-5 and Gemini 3.5 Flash over their base harnesses, yielding gains of up to 11.5 points on WorkBuddy-Bench, 4.5 points on JobBench, and 11.8 percentage points on LAB, with further gains as the task-level recursion budget increases.",
+      "summaryZh": "LLM 代理的能力不仅取决于其底层模型，还取决于其执行工具。递归自我改进（RSI）提供了一种有前途的方法来自动改进这些工具。然而，在开放世界环境中部署 RSI 仍然面临两个关键挑战。首先，开放世界任务通常在线束设计阶段是看不见的，并且在测试时是新颖的，因此没有真实的验证者来可靠地指导在线线束编辑。其次，RSI 过程仍然高度特定于任务，无法推广到新场景。我们引入了 Harness^2，这是一个即插即用的递归代理利用框架，它通过两个连接的递归级别来解决这些挑战。任务级递归使用对比性的 Propose-Probe-Compose 步骤来细化当前任务的控制，该步骤可以在没有真实验证器的情况下可靠地指导编辑，并且可以通过并行或顺序递归进一步扩展。然后，利用级递归从这些编辑中提取经验，以更新持续改进的利用，使代理能够更好地适应未来的任务。在三个专业基准测试和四种模型线束配置中，一步即可持续改进 GLM-5 和 Gemini 3.5 Flash 的基本线束，在 WorkBuddy-Bench 上获得高达 11.5 个百分点的收益，在 JobBench 上获得 4.5 个百分点，在 LAB 上获得 11.8 个百分点，并且随着任务级递归预算的增加，收益还会进一步增加。",
+      "titleZh": "Harness^2：开放世界的递归代理利用",
+      "authors": [
+        "Ruiyao Xu",
+        "Yanfei Chen",
+        "Zhongying CuiZhu",
+        "Bhavana Dalvi Mishra",
+        "Yifei Ming",
+        "Han Yu",
+        "Rujun Han",
+        "Chen-Yu Lee",
+        "Tomas Pfister"
+      ],
+      "publishedAt": "2026-10-09T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-10-14T00:00:00.000Z",
+      "submitter": "ruiyaox",
+      "upvotes": 83,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2610.14224",
+        "arxiv": "https://arxiv.org/abs/2610.14224",
+        "pdf": "https://arxiv.org/pdf/2610.14224"
+      }
+    },
+    {
+      "id": "2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+      "summaryZh": "计算机使用代理 (CUA) 正在朝着实时人类与人工智能桌面协作的方向发展。然而，现有的开源CUA仍然是回合制的，依赖重量级推理，无法满足实时要求，而新兴的全双工多模态模型（例如MiniCPM-o 4.5）主要针对口语对话而设计，无法满足桌面任务的要求。本文介绍了 MiniSkydive，一种用于实时计算机使用和交互的免训练全双工代理。 MiniSkydive 基于三个核心设计。首先，我们将连续的视听感知与动作执行分离，允许代理在用户说话时主动采取行动，并立即对中断做出响应。其次，我们在共享上下文中统一快速执行（系统 1）和慢速推理（系统 2），将低延迟 GUI 控制与按需精心规划相结合。第三，我们将紧凑的滚动上下文与原始交互历史的按需调用相结合，限制上下文长度而不丢失记忆细节。将这些设计结合起来可以实现快速响应的桌面协作和可靠的长期计算机使用。我们进行实验来验证 MiniSkydive 的有效性。在桌面任务上，MiniSkydive 与 OSWorld-Verified 上的深思熟虑的 CUA 相匹配，步数减少了 18.4%，同时超过实时 CUA Freefall 28.1%。在我们的受控实时基准测试 Skydive-Arena 上，我们发现当前开源代理和闭源 Skydive 之间存在明显差距，但 MiniSkydive 在归一化分数上仍然超过实时 CUA Open-Skydive 22.6%。对于 OmniInteract 上的流式交互，它在 Global IA-QTF1 中的性能优于所有全双工和全模式基准（例如 Gemini 2.5 Flash Live 和 MiniCPM-o 4.5）至少 12.9%，从而提供响应更快、更可靠的用户体验。",
+      "titleZh": "MiniSkydive：探索用于实时计算机使用和交互的开源全双工代理",
+      "authors": [
+        "Chang Nie",
+        "Xiaoyu Liu",
+        "Yuhao Ji",
+        "Shaoqi Dong",
+        "Yuxuan Du",
+        "Chaoyou Fu"
+      ],
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
+      "submitter": "BradyFU",
+      "upvotes": 92,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.35593",
+        "arxiv": "https://arxiv.org/abs/2612.35593",
+        "pdf": "https://arxiv.org/pdf/2612.35593"
+      }
+    },
+    {
+      "id": "2612.10354",
+      "title": "Nanolize Code with Agents",
+      "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
+      "summaryZh": "现代开源库积累了多年的可选功能、兼容性层和分散的抽象，而代理编写的代码加速了这种增长。这种膨胀增加了认知负担，直接导致编码代理理解、修改和运行代码的代币成本更高。简单地压缩行数并不能消除这种结构混乱。我们提出了 nanolize，它将跨不同领域和编程语言的软件存储库（保留所有功能或选定的子集）重写为紧凑的、行为保留的实现，从而降低了下游代币成本。 nanolize 将重写与验证分开。代理使用原始存储库的行为规范从头开始重写存储库。在测试任何新代码之前，原始存储库上的测试和基线输出将作为行为检查得到加强和冻结，以验证重写是否保留了选定的行为。在包括著名的大型计算机视觉框架 Detectron2 在内的 9 个开源存储库中，nanolize 将以代币衡量的代码大小平均减少了 45.3%，同时通过了所有 715 项冻结行为检查。在涵盖 7 种语言（包括 C、C++、Rust 和 Go）的 14 个额外存储库中，代码大小平均下降了 58.8%，通过了全部 603 项冻结检查。在单独的下游 Detectron2 理解任务中，代理使用重写后的标记比原始标记少 36.5%。",
+      "titleZh": "使用代理纳米化代码",
+      "authors": [
+        "Yukang Chen",
+        "Weian Mao",
+        "Yi Ge",
+        "Tianhe Ren",
+        "Wei Huang",
+        "Bohan Zhang",
+        "Shuai Yang",
+        "Zhengqin Li",
+        "Shaoteng Liu",
+        "Zeming Li",
+        "Haotong Lin",
+        "Xihui Liu"
+      ],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+      "submitter": "AaronHuangWei",
+      "upvotes": 30,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.10354",
+        "arxiv": "https://arxiv.org/abs/2612.10354",
+        "pdf": "https://arxiv.org/pdf/2612.10354"
+      }
+    },
+    {
+      "id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "summaryZh": "惨痛的教训认为，我们在人工智能系统中构建的知识最初会有所帮助，但最终会被通用方法所超越。我们表明，这一教训现在已经涉及到代理安全带。主流工具代表模型决定了很多事情——提示规定了如何处理任务，工具套件和超时确定了如何行动，阈值压缩决定了要记住什么——并且每一个这样的决定都是在模型看到任务之前确定的。对于较弱的模型，这些预设是一个拐杖；对于前沿模型来说，它们变成了一个笼子。我们推出了 Freehand，这是一种建立在一个规则之上的通用工具：给模型一个外壳、它自己的内存和一个仪表，然后让它决定其他一切。 Freehand 跨越五个领域和三个前沿模型系列，同时性能更好、成本更低、速度更快。它在所有 11 种设置中比每个模型（Codex、Claude Code 和 Gemini CLI）的第一方工具的得分平均高出 5.1 分，成本降低 49%，并且平均运行速度最快：在受控的并排重新运行中，其他每个工具的时间要长 17-62%。它还优于 OpenCode、Pi、DeepSeek Harness 和仅 bash 的 Harness，但仍修复了其工作流程和超时，而对于较低层的模型，第一方 Harness 再次获胜。随着模型变得越来越强大，最好的工具就是决定性最小的工具。代码：https://github.com/microsoft/FreeHand",
+      "titleZh": "写意：特工安全带的惨痛教训",
+      "authors": [
+        "Zezi Zeng",
+        "Yuke Zhao",
+        "Muzhao Tian",
+        "Yifan Yang",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Bohan Zhuang",
+        "Jihua Zhu",
+        "Chong Luo"
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+      "submitter": "Yif29",
+      "upvotes": 120,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.02442",
+        "arxiv": "https://arxiv.org/abs/2612.02442",
+        "pdf": "https://arxiv.org/pdf/2612.02442"
+      }
+    },
+    {
+      "id": "2612.22573",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+      "summaryZh": "简单的预训练视觉编码器可以仅通过潜在预测掌握 360^circ 全景几何吗？在球体上，3D 摄像机旋转既不会遮挡表面，也不依赖于场景深度：每个观看方向都保留其物理特性，同时在 2D 等距柱状网格上进行非线性变形。利用这种精确的光线对应关系，360^circ-JEPA 通过一个非常简单的目标，将未经修改的视觉编码器适应未标记的全景图——沿着对齐的物理光线预测动量教师表示，实例化为连续嵌入或学习的原型分布。一次传递 85k 全景图仅需 1.5 个 GPU 小时，部署推理成本保持不变，极坐标语义保留量增加一倍以上，同时在 DINOv3-L 上将深度精度提高 10 个以上点。将目标形状与坐标传输分开表明，预测旋转帧上已经可见的光线通过直接抑制投影引起的特征漂移来驱动大部分增益。在没有任务先验或架构定制的情况下，相同的方法可以改进 16 个不同的预训练主干中的 15 个的旋转分割，甚至升级任务提取的全景编码器，同时在 6 个 DINOv3 容量上单调缩放，从 21M 到 6.7B 参数，达到 54.98 直立和 54.49 旋转 mIoU，几乎缩小了方向差距。最后，我们引入 360RepBench，评估由 30,000 对 PanoEnhance-10K 数据集提供支持的 14 个感知、几何和恢复轨迹的冻结表示。",
+      "titleZh": "360°-JEPA：潜在预测就是您所需要的",
+      "authors": [
+        "Yao Zhang",
+        "Shijie Lian",
+        "Bin Yu",
+        "Haishan Liu",
+        "Changti Wu",
+        "Hang Phung",
+        "Zheng Hu",
+        "Kai Hu",
+        "Yichao Du",
+        "Zhirui Zhang",
+        "Zhaoyang Zeng",
+        "Yu Wu"
+      ],
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "submitter": "Sydelora",
+      "upvotes": 290,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.22573",
+        "arxiv": "https://arxiv.org/abs/2612.22573",
+        "pdf": "https://arxiv.org/pdf/2612.22573"
+      }
+    },
+    {
+      "id": "2612.29558",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2, which animates a given 3D asset to follow the motion of a video, by building on generic VecSet latents of pretrained 3D generators. Our key insight is to factorize this 3D latent into a fixed identity, describing the shape of the asset, and a compact pose, given by a sparse set of explicit deformation nodes on its surface. Specifically, a learned decoupler extracts an identity from the latent, and, its counterpart, the coupler combines it with the nodes of any new pose to recover the latent of the animated asset. Animation thus reduces to generating pose sequences, with a motion diffusion model conditioned on the video and on the identity extracted once from the reference. This motion space is compact, with only 128 nodes per frame instead of thousands of latent tokens, and representation-agnostic, so that a single motion diffusion model animates both meshes and 3D Gaussians. Moreover, since the identity is never generated, it cannot drift, even on long sequences. On ActionBench, ActionMeshV2 outperforms prior work for both representations while being 11x faster than ActionMesh end to end, and improves over it by up to 23% on long sequences.",
+      "summaryZh": "对 3D 资源进行动画处理应该改变它的移动方式，而不是它的内容。然而，最近的前馈视频转 4D 方法要么在每一帧重新生成资产的 3D 潜伏，这成本高昂并且会导致其形状退化，要么仅生成特定于网格顶点或 3D 高斯的运动。我们引入了 ActionMeshV2，它通过构建预训练 3D 生成器的通用 VecSet 潜在变量，对给定的 3D 资源进行动画处理以跟随视频的运动。我们的主要见解是将这种 3D 潜在因素分解为固定的身份，描述资产的形状，以及由其表面上的一组稀疏的显式变形节点给出的紧凑姿势。具体来说，学习解耦器从潜在对象中提取身份，而其对应的耦合器将其与任何新姿势的节点组合起来，以恢复动画资产的潜在对象。因此，动画简化为生成姿势序列，其中运动扩散模型以视频和从参考中提取的身份为条件。该运动空间很紧凑，每帧只有 128 个节点，而不是数千个潜在标记，并且与表示无关，因此单个运动扩散模型可以对网格和 3D 高斯进行动画处理。此外，由于身份永远不会生成，因此即使在长序列上，它也不会漂移。在 ActionBench 上，ActionMeshV2 在这两种表示方面均优于之前的工作，同时比 ActionMesh 端到端快 11 倍，并且在长序列上改进高达 23%。",
+      "titleZh": "ActionMeshV2：用于长 4D 生成的自监督 3D 形状分解",
+      "authors": [
+        "Remy Sabathier",
+        "David Novotny",
+        "Niloy J. Mitra",
+        "Tom Monnier"
+      ],
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
+      "submitter": "Remy",
+      "upvotes": 12,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.29558",
+        "arxiv": "https://arxiv.org/abs/2612.29558",
+        "pdf": "https://arxiv.org/pdf/2612.29558"
+      }
+    },
+    {
+      "id": "2412.20138",
+      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "summary": "Significant progress has been made in automated problem-solving using\nsocieties of agents powered by large language models (LLMs). In finance,\nefforts have largely focused on single-agent systems handling specific tasks or\nmulti-agent frameworks independently gathering data. However, the multi-agent\nsystems' potential to replicate real-world trading firms' collaborative\ndynamics remains underexplored. TradingAgents proposes a novel stock trading\nframework inspired by trading firms, featuring LLM-powered agents in\nspecialized roles such as fundamental analysts, sentiment analysts, technical\nanalysts, and traders with varied risk profiles. The framework includes Bull\nand Bear researcher agents assessing market conditions, a risk management team\nmonitoring exposure, and traders synthesizing insights from debates and\nhistorical data to make informed decisions. By simulating a dynamic,\ncollaborative trading environment, this framework aims to improve trading\nperformance. Detailed architecture and extensive experiments reveal its\nsuperiority over baseline models, with notable improvements in cumulative\nreturns, Sharpe ratio, and maximum drawdown, highlighting the potential of\nmulti-agent LLM frameworks in financial trading. TradingAgents is available at\nhttps://github.com/TauricResearch/TradingAgents.",
+      "summaryZh": "使用自动化解决问题取得了重大进展\n由大型语言模型 (LLM) 提供支持的代理协会。在金融领域，\n工作主要集中在处理特定任务的单代理系统或\n多代理框架独立收集数据。然而，多代理\n系统复制现实世界贸易公司协作的潜力\n动力学仍有待探索。 TradingAgents 提出了一种新颖的股票交易方式\n受贸易公司启发的框架，以法学硕士支持的代理为特色\n专业角色，例如基本面分析师、情绪分析师、技术分析师\n具有不同风险状况的分析师和交易员。该框架包括 Bull\n贝尔斯登研究人员评估市场状况，风险管理团队\n监控风险敞口，交易者从辩论中综合见解\n历史数据以做出明智的决策。通过模拟动态，\n协作交易环境，该框架旨在改善交易\n性能。详细的架构和广泛的实验揭示了它的\n优于基线模型，累积显着改进\n回报率、夏普比率和最大回撤，凸显了\n金融交易中的多代理法学硕士框架。交易代理可在\nhttps://github.com/TauricResearch/TradingAgents。",
+      "titleZh": "TradingAgents：多代理LLM金融交易框架",
+      "authors": [
+        "Yijia Xiao",
+        "Edward Sun",
+        "Di Luo",
+        "Wei Wang"
+      ],
+      "publishedAt": "2024-12-28T12:54:06.000Z",
+      "submittedOnDailyAt": "2024-12-28T07:54:06.000Z",
+      "submitter": null,
+      "upvotes": 177,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2412.20138",
+        "arxiv": "https://arxiv.org/abs/2412.20138",
+        "pdf": "https://arxiv.org/pdf/2412.20138"
+      }
+    },
+    {
+      "id": "2612.27220",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+      "summaryZh": "在音乐源分离中，我们的目标是将立体声音乐录音分解为一组单独的音轨，每个音轨隔离一个特定的乐器或一组乐器。目前，大多数系统都考虑四干惯例来分离给定的混合物：鼓、贝斯、人声和吸收所有其他乐器的剩余其他乐器。在这项工作中，我们引入了 DeFormer，这是一种音乐源分离模型，能够将给定的混合物分离为 12 个乐器组轨道（主干）。由于目标分布中的细微差别，例如稀疏性、频谱（或音色）纠缠等，将任务从 4 个扩展到 12 个，需要对特定仪器的线索具有更高的敏感性。DeFormer 通过将在分离过程中扩展跨源交互的架构与适应稀疏和倾斜监督的训练方法相结合来解决这些挑战。在我们保留的集合中，DeFormer 在 12 个目标上达到了 6.59 dB 平均 cSDR，比我们在相同目标计数下重新训练的四个基线中最接近的基线领先 1.06 dB。 DeFormer 还表明，在一般音频质量和相邻源出血方面的主观表现存在显着差距，这是在一项涉及具有专业音乐制作背景的领域专家注释者进行的人体研究中测量的。",
+      "titleZh": "DeFormer：基于潜在的音乐源分离超越四个茎",
+      "authors": [
+        "Or Tal",
+        "Yossi Adi"
+      ],
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "submitter": "ortal1602",
+      "upvotes": 18,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.27220",
+        "arxiv": "https://arxiv.org/abs/2612.27220",
+        "pdf": "https://arxiv.org/pdf/2612.27220"
+      }
+    },
+    {
+      "id": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
+      "summaryZh": "我们推出 Vidu S3，这是一个用于角色交互、视频编辑和代码驱动游戏的模型系列。每个都使用大型混合专家主干，并在消费级 GPU 上实时输出 1080p 视频。 Vidu S3-Avatar 根据语音、文本指令和视觉参考生成角色视频。用户可以要求角色在直播期间移动、处理物体或更换衣服和背景。 Vidu S3-Editing对传入的视频流进行编辑，包括服装变化、风格转换、背景替换、主题替换、本地编辑和视觉效果。 Vidu S3-Game 将游戏描述转变为可玩的世界：代理编写和更新游戏代码，而流视频模型以选定的视觉风格呈现低保真 RGB 游戏玩法。所有三种型号都支持同步左眼和右眼视图以进行空间交互。从 2026 年 12 月 7 日开始，模型权重将在 Hugging Face (https://huggingface.co/GensPI/Vidu-S3) 和 GitHub (https://github.com/shengshu-ai/Vidu-S3) 上提供代码。",
+      "titleZh": "Vidu S3：实时交互、编辑和代码驱动游戏",
+      "authors": [
+        "Jintao Zhang",
+        "Kai Jiang",
+        "Jintao Chen",
+        "Deyuan Liu",
+        "Yaole Wang",
+        "Xu Wang",
+        "Jungang Li",
+        "Zinan Guo",
+        "Qi Jia",
+        "Kunyan Dai",
+        "Xiaohang Wang",
+        "Yangshuai Liu"
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+      "submitter": "jt-zhang",
+      "upvotes": 185,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.05429",
+        "arxiv": "https://arxiv.org/abs/2612.05429",
+        "pdf": "https://arxiv.org/pdf/2612.05429"
+      }
+    },
+    {
+      "id": "2309.06180",
+      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
+      "summary": "High throughput serving of large language models (LLMs) requires batching\nsufficiently many requests at a time. However, existing systems struggle\nbecause the key-value cache (KV cache) memory for each request is huge and\ngrows and shrinks dynamically. When managed inefficiently, this memory can be\nsignificantly wasted by fragmentation and redundant duplication, limiting the\nbatch size. To address this problem, we propose PagedAttention, an attention\nalgorithm inspired by the classical virtual memory and paging techniques in\noperating systems. On top of it, we build vLLM, an LLM serving system that\nachieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV\ncache within and across requests to further reduce memory usage. Our\nevaluations show that vLLM improves the throughput of popular LLMs by\n2-4times with the same level of latency compared to the state-of-the-art\nsystems, such as FasterTransformer and Orca. The improvement is more pronounced\nwith longer sequences, larger models, and more complex decoding algorithms.\nvLLM's source code is publicly available at\nhttps://github.com/vllm-project/vllm",
+      "summaryZh": "大型语言模型 (LLM) 的高吞吐量服务需要批处理\n一次有足够多的请求。然而，现有系统却举步维艰\n因为每个请求的键值缓存（KV缓存）内存巨大并且\n动态增长和收缩。当管理效率低下时，该内存可能会被\n碎片和冗余重复造成了极大的浪费，限制了\n批量大小。为了解决这个问题，我们提出PagedAttention，一个注意力机制\n算法的灵感来自于经典的虚拟内存和分页技术\n操作系统。在此基础上，我们构建了 vLLM，一个 LLM 服务系统，\n实现 (1) KV 缓存内存近乎零浪费和 (2) KV 灵活共享\n在请求内和请求之间进行缓存，以进一步减少内存使用。我们的\n评估表明，vLLM 通过以下方式提高了流行 LLM 的吞吐量：\n与最先进的技术相比，相同延迟水平下的 2-4 倍\n系统，例如 FasterTransformer 和 Orca。改善效果更加明显\n具有更长的序列、更大的模型和更复杂的解码算法。\nvLLM 的源代码可在以下位置公开获取：\nhttps://github.com/vllm-project/vllm",
+      "titleZh": "大型语言模型的高效内存管理\n  分页注意力",
+      "authors": [
+        "Woosuk Kwon",
+        "Zhuohan Li",
+        "Siyuan Zhuang",
+        "Ying Sheng",
+        "Lianmin Zheng",
+        "Cody Hao Yu",
+        "Joseph E. Gonzalez",
+        "Hao Zhang",
+        "Ion Stoica"
+      ],
+      "publishedAt": "2023-09-12T12:50:04.000Z",
+      "submittedOnDailyAt": "2023-09-13T00:00:00.000Z",
+      "submitter": "akhaliq",
+      "upvotes": 84,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2309.06180",
+        "arxiv": "https://arxiv.org/abs/2309.06180",
+        "pdf": "https://arxiv.org/pdf/2309.06180"
+      }
+    },
+    {
+      "id": "2508.02739",
+      "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "summary": "The success of large-scale pre-training paradigm, exemplified by Large\nLanguage Models (LLMs), has inspired the development of Time Series Foundation\nModels (TSFMs). However, their application to financial candlestick (K-line)\ndata remains limited, often underperforming non-pre-trained architectures.\nMoreover, existing TSFMs often overlook crucial downstream tasks such as\nvolatility prediction and synthetic data generation. To address these\nlimitations, we propose Kronos, a unified, scalable pre-training framework\ntailored to financial K-line modeling. Kronos introduces a specialized\ntokenizer that discretizes continuous market information into token sequences,\npreserving both price dynamics and trade activity patterns. We pre-train Kronos\nusing an autoregressive objective on a massive, multi-market corpus of over 12\nbillion K-line records from 45 global exchanges, enabling it to learn nuanced\ntemporal and cross-asset representations. Kronos excels in a zero-shot setting\nacross a diverse set of financial tasks. On benchmark datasets, Kronos boosts\nprice series forecasting RankIC by 93% over the leading TSFM and 87% over the\nbest non-pre-trained baseline. It also achieves a 9% lower MAE in volatility\nforecasting and a 22% improvement in generative fidelity for synthetic K-line\nsequences. These results establish Kronos as a robust, versatile foundation\nmodel for end-to-end financial time series analysis. Our pre-trained model is\npublicly available at https://github.com/shiyu-coder/Kronos.",
+      "summaryZh": "大规模预训练范式的成功，以 Large 为例\n语言模型（LLM）启发了时间序列基金会的发展\n模型 (TSFM)。然而，它们在金融烛台（K 线）中的应用\n数据仍然有限，通常表现不佳非预先训练的架构。\n此外，现有的 TSFM 常常忽视关键的下游任务，例如\n波动率预测和合成数据生成。为了解决这些\n针对局限性，我们提出了 Kronos，一个统一的、可扩展的预训练框架\n为金融K线建模量身定制。 Kronos 推出了专门的\n标记器将连续的市场信息离散化为标记序列，\n保持价格动态和贸易活动模式。我们预训练 Kronos\n在超过 12 个的庞大、多市场语料库上使用自回归目标\n全球45家交易所十亿K线记录，细致入微\n时间和跨资产表示。 Kronos 擅长零射击设置\n跨越一系列不同的财务任务。在基准数据集上，Kronos 有所提升\n价格系列预测 RankIC 比领先的 TSFM 高 93%，比领先的 TSFM 高 87%\n最佳非预训练基线。它还实现了波动性 MAE 降低 9%\n预测，合成 K 线的生成保真度提高 22%\n序列。这些结果使 Kronos 成为一个强大、多功能的基础\n端到端金融时间序列分析模型。我们的预训练模型是\n可在 https://github.com/shiyu-coder/Kronos 公开获取。",
+      "titleZh": "Kronos：金融市场语言的基础模型",
+      "authors": [
+        "Yu Shi",
+        "Zongliang Fu",
+        "Shuo Chen",
+        "Bohan Zhao",
+        "Wei Xu",
+        "Changshui Zhang",
+        "Jian Li"
+      ],
+      "publishedAt": "2025-08-02T13:15:59.000Z",
+      "submittedOnDailyAt": "2025-08-02T09:15:59.000Z",
+      "submitter": null,
+      "upvotes": 67,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2508.02739",
+        "arxiv": "https://arxiv.org/abs/2508.02739",
+        "pdf": "https://arxiv.org/pdf/2508.02739"
+      }
+    },
+    {
+      "id": "2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+      "summaryZh": "语言通过字符传达含义，图像和视频捕捉像素的外观和运动，音频将声音记录为波形。在这些表示中，只有语言在单词和短语层面具有明确的语义。多模态模型通常将视觉和听觉信号压缩为潜在表示，然后学习将它们与语言对齐。为了弥合不同表示中的语义差距，我们提出将可执行代码作为共享表示。它的元素指定要渲染的内容并公开控制结果的参数。基于这一见解，我们引入了 Qwen-SVG，它将视觉、语言和音频生成统一在一个代码生成问题中。 CodeLanguage 将多语言文本表示为排版字符或书法轮廓。 CodeImage 用路径和渐变描述对象，CodeVideo 指定这些对象如何移动。为了将语音、音效和音乐纳入同一代码文档中，我们引入了 CodeAudio，这是一种基于改进的离散余弦变换的紧凑表示形式。 JavaScript 渲染器根据代码中存储的量化余弦系数、可调增益和频带能量合成波形。通过九项任务，我们演示了通用代码生成公式如何支持统一的多模式生成。主页链接为https://github.com/QwenLM/Qwen-SVG",
+      "titleZh": "Qwen-SVG：通过纯代码表示统一视觉-语言-音频生成",
+      "authors": [
+        "Zekai Zhang",
+        "Yanran Zhang",
+        "Shengming Yin",
+        "Kun Yan",
+        "Xiao Xu",
+        "Dayiheng Liu",
+        "Bo Zheng",
+        "Chenfei Wu"
+      ],
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+      "submitter": "Yanran21",
+      "upvotes": 97,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2612.15631",
+        "arxiv": "https://arxiv.org/abs/2612.15631",
+        "pdf": "https://arxiv.org/pdf/2612.15631"
+      }
+    },
+    {
+      "id": "2407.16741",
+      "title": "OpenDevin: An Open Platform for AI Software Developers as Generalist\n  Agents",
+      "summary": "Software is one of the most powerful tools that we humans have at our\ndisposal; it allows a skilled programmer to interact with the world in complex\nand profound ways. At the same time, thanks to improvements in large language\nmodels (LLMs), there has also been a rapid development in AI agents that\ninteract with and affect change in their surrounding environments. In this\npaper, we introduce OpenDevin, a platform for the development of powerful and\nflexible AI agents that interact with the world in similar ways to those of a\nhuman developer: by writing code, interacting with a command line, and browsing\nthe web. We describe how the platform allows for the implementation of new\nagents, safe interaction with sandboxed environments for code execution,\ncoordination between multiple agents, and incorporation of evaluation\nbenchmarks. Based on our currently incorporated benchmarks, we perform an\nevaluation of agents over 15 challenging tasks, including software engineering\n(e.g., SWE-Bench) and web browsing (e.g., WebArena), among others. Released\nunder the permissive MIT license, OpenDevin is a community project spanning\nacademia and industry with more than 1.3K contributions from over 160\ncontributors and will improve going forward.",
+      "summaryZh": "软件是我们人类拥有的最强大的工具之一\n处置；它允许熟练的程序员与复杂的世界进行交互\n和深刻的方法。同时得益于大语言的改进\n模型（法学硕士），人工智能代理也得到了快速发展，\n与周围环境相互作用并影响其变化。在这个\n论文中，我们介绍了 OpenDevin，一个用于开发功能强大且\n灵活的人工智能代理，以类似于人类的方式与世界互动\n人类开发人员：通过编写代码、与命令行交互和浏览\n网络。我们描述了该平台如何允许实施新的\n代理，与沙盒环境安全交互以执行代码，\n多个主体之间的协调以及评估的结合\n基准。根据我们当前纳入的基准，我们执行\n对代理进行超过 15 项挑战性任务的评估，包括软件工程\n（例如，SWE-Bench）和网页浏览（例如，WebArena）等。已发布\n在 MIT 许可下，OpenDevin 是一个社区项目，涵盖\n学术界和工业界超过 160 人做出了超过 1,300 份贡献\n贡献者并将继续改进。",
+      "titleZh": "OpenDevin：面向多面手的人工智能软件开发人员的开放平台\n  代理商",
+      "authors": [
+        "Xingyao Wang",
+        "Boxuan Li",
+        "Yufan Song",
+        "Frank F. Xu",
+        "Xiangru Tang",
+        "Mingchen Zhuge",
+        "Jiayi Pan",
+        "Yueqi Song",
+        "Bowen Li",
+        "Jaskirat Singh",
+        "Hoang H. Tran",
+        "Fuqiang Li"
+      ],
+      "publishedAt": "2024-07-23T17:50:43.000Z",
+      "submittedOnDailyAt": "2024-07-25T00:00:00.000Z",
+      "submitter": "akhaliq",
+      "upvotes": 90,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2407.16741",
+        "arxiv": "https://arxiv.org/abs/2407.16741",
+        "pdf": "https://arxiv.org/pdf/2407.16741"
+      }
+    },
+    {
+      "id": "2512.10685",
+      "title": "Sharp Monocular View Synthesis in Less Than a Second",
+      "summary": "We present SHARP, an approach to photorealistic view synthesis from a single image. Given a single photograph, SHARP regresses the parameters of a 3D Gaussian representation of the depicted scene. This is done in less than a second on a standard GPU via a single feedforward pass through a neural network. The 3D Gaussian representation produced by SHARP can then be rendered in real time, yielding high-resolution photorealistic images for nearby views. The representation is metric, with absolute scale, supporting metric camera movements. Experimental results demonstrate that SHARP delivers robust zero-shot generalization across datasets. It sets a new state of the art on multiple datasets, reducing LPIPS by 25-34% and DISTS by 21-43% versus the best prior model, while lowering the synthesis time by three orders of magnitude. Code and weights are provided at https://github.com/apple/ml-sharp",
+      "summaryZh": "我们提出了 SHARP，一种从单个图像合成逼真视图的方法。给定一张照片，SHARP 会回归所描绘场景的 3D 高斯表示的参数。在标准 GPU 上，通过神经网络的单个前馈传递，这一过程可在不到一秒的时间内完成。然后可以实时渲染由 SHARP 生成的 3D 高斯表示，为附近的视图生成高分辨率的逼真图像。该表示是公制的，具有绝对比例，支持公制相机移动。实验结果表明，SHARP 在跨数据集上提供了强大的零样本泛化能力。它在多个数据集上树立了新的技术水平，与先前最佳模型相比，LPIPS 减少了 25-34%，DISTS 减少了 21-43%，同时将合成时间降低了三个数量级。代码和权重位于 https://github.com/apple/ml-sharp",
+      "titleZh": "不到一秒即可实现清晰的单目视图合成",
+      "authors": [
+        "Lars Mescheder",
+        "Wei Dong",
+        "Shiwei Li",
+        "Xuyang Bai",
+        "Marcel Santos",
+        "Peiyun Hu",
+        "Bruno Lecouat",
+        "Mingmin Zhen",
+        "Amaël Delaunoy",
+        "Tian Fang",
+        "Yanghai Tsin",
+        "Stephan R. Richter"
+      ],
+      "publishedAt": "2025-12-11T14:34:11.000Z",
+      "submittedOnDailyAt": "2025-12-15T00:00:00.000Z",
+      "submitter": "amael-apple",
+      "upvotes": 30,
+      "urls": {
+        "hf": "https://huggingface.co/papers/2512.10685",
+        "arxiv": "https://arxiv.org/abs/2512.10685",
+        "pdf": "https://arxiv.org/pdf/2512.10685"
+      }
+    }
+  ]
+}
