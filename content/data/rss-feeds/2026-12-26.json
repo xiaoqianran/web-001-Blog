@@ -1,0 +1,598 @@
+{
+  "source": "content/feeds.json",
+  "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-26T04:14:13.933Z",
+  "date": "2026-12-26",
+  "feedCount": 3,
+  "itemCount": 50,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "errors": [],
+  "feeds": [
+    {
+      "id": "hacker-news",
+      "title": "Hacker News",
+      "url": "https://hnrss.org/frontpage",
+      "home": "https://news.ycombinator.com/",
+      "group": "community",
+      "fetchedAt": "2026-12-26T04:13:38.361Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=51056536",
+          "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+          "titleZh": "即将到来的技术奇点，Vernor Vinge (1993)",
+          "link": "https://mindstalk.net/vinge/vinge-sing.html",
+          "summary": "Article URL: https://mindstalk.net/vinge/vinge-sing.html\n\n Comments URL: https://news.ycombinator.com/item?id=51056536\n\n Points: 3\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://mindstalk.net/vinge/vinge-sing.html\n\n 评论网址：https://news.ycombinator.com/item?id=51056536\n\n 积分：3\n\n # 评论: 0",
+          "publishedAt": "2026-12-26T02:23:44.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51056536",
+          "author": "thelastgallon"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51056347",
+          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "titleZh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
+          "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "summary": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\n\n Comments URL: https://news.ycombinator.com/item?id=51056347\n\n Points: 74\n\n # Comments: 85",
+          "summaryZh": "文章网址：https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\n\n 评论网址：https://news.ycombinator.com/item?id=51056347\n\n 积分：74\n\n # 评论: 85",
+          "publishedAt": "2026-12-26T01:55:21.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51056347",
+          "author": "doener"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51056331",
+          "title": "In-browser STM32 bare metal Arduino-like IDE",
+          "titleZh": "浏览器内 STM32 裸机类 Arduino IDE",
+          "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+          "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\n\n Comments URL: https://news.ycombinator.com/item?id=51056331\n\n Points: 8\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\n\n 评论网址：https://news.ycombinator.com/item?id=51056331\n\n 积分：8\n\n # 评论: 0",
+          "publishedAt": "2026-12-26T01:53:14.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51056331",
+          "author": "drozd"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51055742",
+          "title": "Thin NbP wires outperform copper in computer chips",
+          "titleZh": "在计算机芯片中，细 NbP 线的性能优于铜",
+          "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+          "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\n\n Comments URL: https://news.ycombinator.com/item?id=51055742\n\n Points: 19\n\n # Comments: 13",
+          "summaryZh": "文章网址：https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\n\n 评论网址：https://news.ycombinator.com/item?id=51055742\n\n 积分：19\n\n # 评论: 13",
+          "publishedAt": "2026-12-26T00:39:14.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51055742",
+          "author": "rbanffy"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51055724",
+          "title": "Dolphin Progress Release 2612",
+          "titleZh": "海豚进度发布 2612",
+          "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+          "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\n\n Comments URL: https://news.ycombinator.com/item?id=51055724\n\n Points: 77\n\n # Comments: 15",
+          "summaryZh": "文章网址：https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\n\n 评论网址：https://news.ycombinator.com/item?id=51055724\n\n 积分：77\n\n # 评论: 15",
+          "publishedAt": "2026-12-26T00:37:41.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51055724",
+          "author": "exploraz"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51055600",
+          "title": "Bash is the only tool a coding agent needs",
+          "titleZh": "Bash 是编码代理所需的唯一工具",
+          "link": "https://ytimesy.com/blog/bash-only",
+          "summary": "Article URL: https://ytimesy.com/blog/bash-only\n\n Comments URL: https://news.ycombinator.com/item?id=51055600\n\n Points: 84\n\n # Comments: 77",
+          "summaryZh": "文章网址：https://ytimesy.com/blog/bash-only\n\n 评论网址：https://news.ycombinator.com/item?id=51055600\n\n 积分：84\n\n # 评论: 77",
+          "publishedAt": "2026-12-26T00:25:10.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51055600",
+          "author": "hkpatel"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51055548",
+          "title": "Hardening Neural Networks for Space",
+          "titleZh": "强化太空神经网络",
+          "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+          "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\n\n Comments URL: https://news.ycombinator.com/item?id=51055548\n\n Points: 26\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\n\n 评论网址：https://news.ycombinator.com/item?id=51055548\n\n 积分：26\n\n # 评论: 0",
+          "publishedAt": "2026-12-26T00:19:57.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51055548",
+          "author": "gmays"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51054983",
+          "title": "Evil Attractor States in LLMs",
+          "titleZh": "法学硕士中的邪恶吸引子状态",
+          "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\n\n Comments URL: https://news.ycombinator.com/item?id=51054983\n\n Points: 126\n\n # Comments: 70",
+          "summaryZh": "文章网址：https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\n\n 评论网址：https://news.ycombinator.com/item?id=51054983\n\n 积分：126\n\n # 评论: 70",
+          "publishedAt": "2026-12-25T23:17:07.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51054983",
+          "author": "crab2"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51054657",
+          "title": "150 Years of the Telephone",
+          "titleZh": "电话 150 年",
+          "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+          "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone\n\n Comments URL: https://news.ycombinator.com/item?id=51054657\n\n Points: 67\n\n # Comments: 19",
+          "summaryZh": "文章网址：https://spectrum.ieee.org/ieee-150-years-telephone\n\n 评论网址：https://news.ycombinator.com/item?id=51054657\n\n 积分：67\n\n # 评论: 19",
+          "publishedAt": "2026-12-25T22:34:07.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51054657",
+          "author": "sohkamyung"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51053511",
+          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "titleZh": "Daedlock/hyperbox：超快速电子邮件客户端。 Linux、macOS 和 Windows",
+          "link": "https://github.com/daedlock/hyperbox",
+          "summary": "Article URL: https://github.com/daedlock/hyperbox\n\n Comments URL: https://news.ycombinator.com/item?id=51053511\n\n Points: 139\n\n # Comments: 71",
+          "summaryZh": "文章网址：https://github.com/daedlock/hyperbox\n\n 评论网址：https://news.ycombinator.com/item?id=51053511\n\n 积分：139\n\n # 评论: 71",
+          "publishedAt": "2026-12-25T20:26:59.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51053511",
+          "author": "aiNohY6g"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51053272",
+          "title": "I Built a Ruby Compiler",
+          "titleZh": "我构建了一个 Ruby 编译器",
+          "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+          "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\n\n Comments URL: https://news.ycombinator.com/item?id=51053272\n\n Points: 117\n\n # Comments: 65",
+          "summaryZh": "文章网址：https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\n\n 评论网址：https://news.ycombinator.com/item?id=51053272\n\n 积分：117\n\n # 评论: 65",
+          "publishedAt": "2026-12-25T20:05:39.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51053272",
+          "author": "azhenley"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51053188",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "titleZh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+          "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\n\n Comments URL: https://news.ycombinator.com/item?id=51053188\n\n Points: 260\n\n # Comments: 146",
+          "summaryZh": "文章网址：https://twitter.com/_sholtodouglas/status/2136543791209455758\n\n 评论网址：https://news.ycombinator.com/item?id=51053188\n\n 积分：260\n\n # 评论: 146",
+          "publishedAt": "2026-12-25T19:58:31.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51053188",
+          "author": "enraged_camel"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51053147",
+          "title": "Ask HN: What fiction books have you been reading in 2026?",
+          "titleZh": "问 HN：2026 年您读了哪些小说？",
+          "link": "https://news.ycombinator.com/item?id=51053147",
+          "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories. I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me. The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.\n\n Comments URL: https://news.ycombinator.com/item?id=51053147\n\n Points: 235\n\n # Comments: 426",
+          "summaryZh": "其他书籍线索几乎完全倾向于非小说类书籍。不过我对黑客正在阅读的小说很感兴趣。无论是古代经典、19 世纪作家、最近出版的小说、严肃的文学作品还是轻松有趣的夏季读物。今年你读了什么？至于我自己，我终于读到了查尔斯·狄更斯的《两个城市的故事》。 《狗的力量》，接下来是《卡特尔》，最后是《边境》，这三部作品构成了唐·温斯洛的《卡特尔》系列。这是我很长时间以来读过的第一部惊悚/犯罪系列小说，它让我想读更多此类故事。我第三次尝试詹姆斯·乔伊斯的《尤利西斯》，此时我已经准备好接受它不适合我。我今年读的最后一本推荐的书是司汤达的《红与黑》。我在书店随机挑选了这本书，并且比我想象的更喜欢它。\n\n 评论网址：https://news.ycombinator.com/item?id=51053147\n\n 积分：235\n\n # 评论: 426",
+          "publishedAt": "2026-12-25T19:53:20.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51053147",
+          "author": "floweronthehill"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51053113",
+          "title": "Hy4.1 Flash",
+          "titleZh": "Hy4.1闪存",
+          "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash\n\n Comments URL: https://news.ycombinator.com/item?id=51053113\n\n Points: 130\n\n # Comments: 36",
+          "summaryZh": "文章网址：https://github.com/Tencent-Hunyuan/Hy4.1-flash\n\n 评论网址：https://news.ycombinator.com/item?id=51053113\n\n 积分：130\n\n # 评论: 36",
+          "publishedAt": "2026-12-25T19:50:33.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51053113",
+          "author": "tosh"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51052363",
+          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+          "titleZh": "宇航员进行平安夜太空行走以修复国际空间站",
+          "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+          "summary": "https://www.space.com/space-exploration/international-space-...\n\n Comments URL: https://news.ycombinator.com/item?id=51052363\n\n Points: 137\n\n # Comments: 12",
+          "summaryZh": "https://www.space.com/space-exploration/international-space-...\n\n 评论网址：https://news.ycombinator.com/item?id=51052363\n\n 积分：137\n\n # 评论: 12",
+          "publishedAt": "2026-12-25T18:32:19.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51052363",
+          "author": "tosh"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51052301",
+          "title": "Challenging projects every programmer should try (2019)",
+          "titleZh": "每个程序员都应该尝试的具有挑战性的项目 (2019)",
+          "link": "https://austinhenley.com/blog/challengingprojects.html",
+          "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html\n\n Comments URL: https://news.ycombinator.com/item?id=51052301\n\n Points: 150\n\n # Comments: 78",
+          "summaryZh": "文章网址：https://austinhenley.com/blog/challengingprojects.html\n\n 评论网址：https://news.ycombinator.com/item?id=51052301\n\n 积分：150\n\n # 评论: 78",
+          "publishedAt": "2026-12-25T18:26:27.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51052301",
+          "author": "azhenley"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51052051",
+          "title": "Freenet 1.0",
+          "titleZh": "自由网1.0",
+          "link": "https://freenet.org/about/news/freenet-1-0/",
+          "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/\n\n Comments URL: https://news.ycombinator.com/item?id=51052051\n\n Points: 835\n\n # Comments: 280",
+          "summaryZh": "文章网址：https://freenet.org/about/news/freenet-1-0/\n\n 评论网址：https://news.ycombinator.com/item?id=51052051\n\n 积分：835\n\n # 评论：280",
+          "publishedAt": "2026-12-25T18:01:56.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51052051",
+          "author": "theanonymousone"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51051998",
+          "title": "World's largest telescope dome perform its first half-turn",
+          "titleZh": "世界上最大的望远镜圆顶完成首次半转",
+          "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+          "summary": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912\n\n Comments URL: https://news.ycombinator.com/item?id=51051998\n\n Points: 99\n\n # Comments: 36",
+          "summaryZh": "文章网址：https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912\n\n 评论网址：https://news.ycombinator.com/item?id=51051998\n\n 积分：99\n\n # 评论: 36",
+          "publishedAt": "2026-12-25T17:57:49.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51051998",
+          "author": "Tomte"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51051890",
+          "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+          "titleZh": "Show HN: Rogue – 编辑开放权重语言模型而不使用拒绝向量",
+          "link": "https://github.com/italianconcerto/roguelm",
+          "summary": "Article URL: https://github.com/italianconcerto/roguelm\n\n Comments URL: https://news.ycombinator.com/item?id=51051890\n\n Points: 73\n\n # Comments: 10",
+          "summaryZh": "文章网址：https://github.com/italianconcerto/roguelm\n\n 评论网址：https://news.ycombinator.com/item?id=51051890\n\n 积分：73\n\n # 评论: 10",
+          "publishedAt": "2026-12-25T17:48:18.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51051890",
+          "author": "johnnysilicio"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51051835",
+          "title": "Leonard Bernstein – What is a Melody? [video]",
+          "titleZh": "伦纳德·伯恩斯坦 – 什么是旋律？ [视频]",
+          "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+          "summary": "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I\n\n Comments URL: https://news.ycombinator.com/item?id=51051835\n\n Points: 75\n\n # Comments: 11",
+          "summaryZh": "文章网址：https://www.youtube.com/watch?v=rytQgMhjh5I\n\n 评论网址：https://news.ycombinator.com/item?id=51051835\n\n 积分：75\n\n # 评论: 11",
+          "publishedAt": "2026-12-25T17:44:51.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51051835",
+          "author": "thunderbong"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "title": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "home": "https://arxiv.org/list/cs.AI/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-26T04:13:38.979Z",
+      "count": 15,
+      "items": [
+        {
+          "id": "oai:arXiv.org:2612.39780v1",
+          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "titleZh": "语言模型智能体可以从 DNA 和蛋白质模型的权重中推断出什么",
+          "link": "https://arxiv.org/abs/2612.39780",
+          "summary": "arXiv:2612.39780v1 Announce Type: new\nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the clade correctly in only 13 of 36 and 7 of 12 attempts, respectively. Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade. Fable 5.2 recovered the sequence period of all ten models trained with period 5 or 7, and when provided with attention measurements, Fable 5.2 and Opus 5.5 answered correctly on every attempt under both prompts. Across four ESM-2 model sizes, Opus 5.5 recovered 99.6% of the scrambled amino-acid assignments and identified 85% of the top attention heads for residue contacts in the largest model. In this study, we show how to disentangle the contributions of model weights, reference labels and prior knowledge to an agent's interpretation. By linking features such as residue contacts to individual components of biological foundation models, we can turn observations about what these models have learned into measurable hypotheses about how they make predictions.",
+          "summaryZh": "arXiv:2612.39780v1 公告类型：新\n摘要：最近的工作报告称，语言模型代理可以直接从神经网络的权重推断神经网络的属性。对于生物序列模型，我们通常感兴趣的是模型从训练数据中学到了什么，包括哪些生物体贡献了序列、它学习了哪些任务以及它识别了哪些主题。我们在禁止前向传递和互联网访问的 Python 沙箱中测试了五个大型语言模型 (LLM)，其中两个是前沿模型，三个是开放权重模型。我们在不改变其功能的情况下打乱了每个目标的权重，并改变了代理可用的信息。仅从权重来看，Opus 5.5 在所有 54 次尝试中正确排序了检查点，并在 72 次尝试中的 69 次中识别了编辑类型。给定 8 个未标记的参考，Opus 5.5 和 Fable 5.2 总是从目标的训练分支中找到两个 DNA 模型，但分别在 36 次尝试中的 13 次和 12 次尝试中仅正确命名了 7 次。在五个法学硕士中，分支准确度从仅使用变压器块的 6-50% 上升到每个分支有一个标记参考的 92-100%。 Fable 5.2 恢复了用周期 5 或 7 训练的所有十个模型的序列周期，并且当提供注意力测量时，Fable 5.2 和 Opus 5.5 在两种提示下的每次尝试都正确回答。在四种 ESM-2 模型大小中，Opus 5.5 恢复了 99.6% 的乱序氨基酸分配，并识别了最大模型中残基接触的 85% 的顶级关注头。在这项研究中，我们展示了如何理清模型权重、参考标签和先验知识对代理解释的贡献。通过将残基接触等特征与生物基础模型的各个组成部分联系起来，我们可以将对这些模型所学到的内容的观察转化为关于它们如何进行预测的可测量的假设。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Charalampos Koilakos, Alexandros Tzanakakis, Ilias Georgakopoulos-Soares"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39815v1",
+          "title": "Safe Automated Research",
+          "titleZh": "安全自动化研究",
+          "link": "https://arxiv.org/abs/2612.39815",
+          "summary": "arXiv:2612.39815v1 Announce Type: new\nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.",
+          "summaryZh": "arXiv:2612.39815v1 公告类型：新\n摘要：随着人工智能系统在推理和解决问题方面的能力接近人类水平，我们面临着前所未有的机遇：对齐研究的自动化。这篇论文重新定义了超级对齐问题，从控制超级智能到创建值得信赖的自动化研究助理，他们可以在对齐问题上工作数千小时。关键的见解是，解决这一更紧迫的挑战使我们能够将我们的研究能力提高几个数量级，从而改变我们解决更困难的对齐问题的能力。通过三种互补的多主体方法，我们开发了实用的框架，以确保自动化研究人员与其预期目的保持一致。首先，我们介绍 Shaper，它展示了能力较差的系统如何通过战略交互影响更复杂的系统，从而在复杂环境中实现高出 45% 的集体奖励。其次，我们开发了辩论协议，可以验证人工智能生成的研究成果，让非专家法官在缺乏领域知识的情况下评估专家结论时的准确率达到 88%。最后，我们创建了用于扩展部署的自适应监控系统，通过动态行为评估将有害输出减少了 80%，同时保持了 98% 的能力。这些方法特别适合人工智能研究自动化，其中验证比规范更为重要，时间鲁棒性可以防止逐渐漂移，并且安全性与能力相乘。通过关注人类水平的自动化研究人员而不是抽象的超级智能，这项工作为我们现在面临的关键过渡时期提供了直接的实用价值。我们安全监督自动化研究人员的能力的每一次进步都会直接增强我们解决对齐挑战的能力，为引导我们走向更强大的系统奠定基础。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Akbir Khan"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39824v1",
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "titleZh": "纳米医学基础模型的设计与分析",
+          "link": "https://arxiv.org/abs/2612.39824",
+          "summary": "arXiv:2612.39824v1 Announce Type: new\nAbstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the proposed workflow advances the development of privacy-preserving, edge-deployable nano-scale medical foundation models.",
+          "summaryZh": "arXiv:2612.39824v1 公告类型：新\n摘要：本研究提出了一种可重复的工作流程，用于从头开始设计和分析用于医学问答 (QA) 的亚 1 亿参数仅解码器语言模型 (LM)。该工作流程集成了合成数据生成、架构超参数调整以及测量训练集记忆、释义泛化和基于知识的泛化的三级评估方法。使用 Qwen3-14B 作为教师模型生成了约 318,000 个样本的综合数据集，超参数调整导致选择了 5150 万参数架构。使用 ChatGPT-5 在黄金标准数据集上进行评估，所提出的模型正确回答了 38% 的问题，而 BioGPT（3.47M 参数）的正确率仅为 13%，这表明定制的小型模型可以胜过特定领域模型近七倍的大小。在所有能力级别中，英语流利度和语法正确性始终超过 90%。为了展示本地、低资源推理的实用性，该模型被部署到 ROBOTIS OP3 人形机器人上，用于设备上的医疗 QA。总体而言，所提出的工作流程推进了隐私保护、可边缘部署的纳米级医学基础模型的开发。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Yen-Che Hsiao, Abhishek Dutta"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39826v1",
+          "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+          "titleZh": "移动船舶滚动卫星调度的增量观测机会生成",
+          "link": "https://arxiv.org/abs/2612.39826",
+          "summary": "arXiv:2612.39826v1 Announce Type: new\nAbstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cached evaluations at shared absolute timestamps. Under consistent deterministic prediction, propagation, sampling, and refinement, DAIM produces the same opportunities as full recomputation within the discrete geometric model. Experiments using AIS-based orbital replay show that the batch observation-opportunity generator (DAIM-G) reduces runtime by 86.03\\%--97.78\\% relative to two adapted interpolation methods. With matched preprocessing, the complete DAIM pipeline reduces update runtime by 4.07\\% while maintaining identical candidate opportunities.",
+          "summaryZh": "arXiv:2612.39826v1 公告类型：新\n摘要：随着自动识别系统（AIS）报告和成像请求的变化，移动船舶的滚动地平线卫星调度需要更新观测机会。这封信为几何可见性窗口和请求约束的执行范围开发了依赖性感知增量维护（DAIM）。特定对的依赖签名识别需要重新计算的可见性状态，而兼容的对在共享绝对时间戳处重用缓存的评估。在一致的确定性预测、传播、采样和细化下，DAIM 产生与离散几何模型内完全重新计算相同的机会。使用基于 AIS 的轨道重放的实验表明，相对于两种适应的插值方法，批量观测机会生成器 (DAIM-G) 将运行时间减少了 86.03\\%--97.78\\%。通过匹配的预处理，完整的 DAIM 管道将更新运行时间减少了 4.07%，同时保持相同的候选机会。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "He Wang, Yeye Liu, Jingbo Huang, Lining Liu, Junyu Wu, Yanjie Song, Xinwei Wang"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39836v1",
+          "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+          "titleZh": "可扩展性定律可以推断吗？逆行性能曲线的跨域基准",
+          "link": "https://arxiv.org/abs/2612.39836",
+          "summary": "arXiv:2612.39836v1 Announce Type: new\nAbstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional forms give near-best fits on all curves across ten fields. Yet no form is preferred on most curves. Before the observed optimum, selected fits often remain increasing beyond the fitting window. Letting their recommended sizes extend farther can increase performance loss. On this corpus, a close fit alone does not reliably predict the optimum. We release the corpus, function library, and pipeline as a reproducible foundation for mechanism-based universality classes that explain when, why, and how systems scale.",
+          "summaryZh": "arXiv:2612.39836v1 公告类型：新\n摘要：可扩展性定律在各个学科中以不同的名称出现，从阿姆达尔定律到群体机器人中的干扰模型。这些传统在很大程度上仍然是相互脱节的，特别是在达到最佳状态之后性能下降的情况下。我们询问数据驱动的函数形式选择是否预测了超出测量范围的最佳值，或者仅仅描述了测量的状态。据我们所知，我们组装了第一个跨学科的逆行性能曲线基准和一个模型选择管道。值得注意的是，三种函数形式对十个字段的所有曲线提供了近乎最佳的拟合。然而，在大多数曲线上没有一种形式是优选的。在观察到最佳值之前，选定的拟合通常会保持增加超出拟合窗口。让它们推荐的大小延伸得更远可能会增加性能损失。在此语料库中，仅靠紧密拟合并不能可靠地预测最优值。我们发布语料库、函数库和管道，作为基于机制的通用性类的可重复基础，解释系统何时、为何以及如何扩展。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Heiko Hamann"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39837v1",
+          "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+          "titleZh": "MateriAl：短纤维增强复合材料的虚拟表征工程师",
+          "link": "https://arxiv.org/abs/2612.39837",
+          "summary": "arXiv:2612.39837v1 Announce Type: new\nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates, a staged physics-constrained inverse solver, and a Fisher Information Matrix-based identifiability analysis. The language model only selects tools and reports results, while all scientific inference is carried out by the physics layer. MateriAl takes in limited experimental data, estimates the missing microstructural and material properties, recommends the next best experiment, and stores every value with provenance metadata in a traceable material card, with no external API calls. Across forward and inverse benchmarks, MateriAl achieved 100 percent tool routing accuracy, with mean absolute percentage errors of 0.18 percent for forward predictions and below 0.42 percent for well-posed inverse problems, and it correctly flagged ambiguous and under-determined inputs. Transferring a material card between two printing systems predicted independently measured thermal expansion coefficients with errors of 12.8 to 22.4 percent. These results show that when the scientific capability of an engineering agent resides in its physics layer, a small, locally deployable language model is sufficient to operate it. We call this automation intelligence: the intelligence is offloaded to decades of physics-based research rather than to the size of frontier models.",
+          "summaryZh": "arXiv:2612.39837v1 公告类型：新\n摘要：复合材料社区越来越多地探索大型语言模型辅助的知识检索和代理模拟，但其许多数据受 ITAR/EAR 约束，限制了基于云的模型的使用。我们假设社区可以从物理而不是模型规模中获得大部分代理价值，并且我们通过展示 MateriAl（短纤维增强复合材料的虚拟表征工程师）来测试这一点。 MateriAl 将本地部署的专家混合语言模型与可微分的微机械代理、分阶段物理约束逆求解器以及基于 Fisher 信息矩阵的可识别性分析配对。语言模型仅选择工具并报告结果，而所有科学推理均由物理层进行。 MateriAl 接收有限的实验数据，估计缺失的微观结构和材料特性，推荐下一个最佳实验，并将每个值及其来源元数据存储在可追溯的材料卡中，无需外部 API 调用。在正向和逆向基准测试中，MateriAl 实现了 100% 的工具布线精度，正向预测的平均绝对百分比误差为 0.18%，适定逆向问题的平均绝对百分比误差低于 0.42%，并且它正确标记了模糊和不确定的输入。在两个打印系统之间传输材料卡预测独立测量的热膨胀系数，误差为 12.8% 至 22.4%。这些结果表明，当工程代理的科学能力驻留在其物理层时，一个小型的、可本地部署的语言模型足以对其进行操作。我们称之为自动化智能：智能被转移到数十年基于物理的研究，而不是前沿模型的大小。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Akshay J. Thomas, Eduardo Barocio"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39856v1",
+          "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+          "titleZh": "BV-SALA Savings Layer：大型语言模型应用程序中成本节省的可验证测量（开放核心版）",
+          "link": "https://arxiv.org/abs/2612.39856",
+          "summary": "arXiv:2612.39856v1 Announce Type: new\nAbstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billable categories, distinguish observed costs from reference-valued and estimated counterfactuals, and separate mechanism diagnostics from experimental attribution. Recomputing public September 2026 artifacts yields a pooled list-price cost reduction of 31.50% (percentile family bootstrap interval 25.74-36.75%) on gpt-4o-mini, and 75.08% (69.31-79.60%) on claude-sonnet-5. The corresponding equal-family means are 22.88% and 70.71%; these answer different questions. Approximately 41.08 percentage points of the Anthropic pooled result correspond to a descriptive net cache-pricing contrast, not an independently identified causal effect. Additional public November summaries report cost reductions from prefix reordering, response reuse and a model cascade; these are exploratory and do not establish quality non-inferiority. We identify explicit limits of line-based prefix reordering, replay equivalence and permissive answer matching. The contribution is a measurement and reproducibility framework, with results bounded to the published workloads and prices. No invoice reconciliation, general semantic-preservation guarantee or independent live replication is claimed.",
+          "summaryZh": "arXiv:2612.39856v1 公告类型：新\n摘要：大型语言模型（LLM）应用程序的成本索赔需要明确的工作量、成本基础和反事实。 BV-SALA 是一个开放核心 SDK 和网关，集成了已建立的优化机制和使用情况统计。我们将提供商的使用情况指定为不相交的计费类别，将观察到的成本与参考值和估计的反事实区分开来，并将机制诊断与实验归因分开。重新计算 2026 年 9 月公开的工件后，gpt-4o-mini 的汇总标价成本降低了 31.50%（百分位数家族引导区间 25.74-36.75%），claude-sonnet-5 降低了 75.08%（69.31-79.60%）。相应的平等家庭均值分别为 22.88% 和 70.71%；这些回答了不同的问题。人择汇总结果中大约 41.08 个百分点对应于描述性净缓存定价对比，而不是独立识别的因果效应。 11 月份的其他公开摘要报告了前缀重新排序、响应重用和模型级联带来的成本降低；这些都是探索性的，并不能确定质量的非劣效性。我们确定了基于行的前缀重新排序、重播等效性和许可答案匹配的明确限制。其贡献是一个测量和可重复性框架，其结果与已发布的工作负载和价格相关。不要求发票核对、一般语义保留保证或独立实时复制。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Joan-Marc Fisa"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39857v1",
+          "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+          "titleZh": "GRAM：用于知识图增强生成的图感知关系条件多模态检索",
+          "link": "https://arxiv.org/abs/2612.39857",
+          "summary": "arXiv:2612.39857v1 Announce Type: new\nAbstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates generic candidates. We present Graph-Aware Relation-Conditioned Multimodal Retrieval (GRAM), a training-free, parameter-free framework that injects these signals purely through score composition over frozen CLIP encoders. GRAM defines a modular design space in which retrieval can be enriched via Structural Context Verbalization (jointly encoding one-hop neighborhoods), arbitrated via Relation-Conditioned Cross-Modal Alignment (a query-relation affinity gate), and refined via Graph-Constrained Reranking (neighborhood consistency). A validation-selection protocol identifies the operative subset of these mechanisms for each graph. The design provably recovers static late fusion as a special case and degrades gracefully under missing modalities. On two benchmarks, the selected configuration improves NDCG@5 over the strongest baseline by up to 9.3% relative on MKG-RAG-Bench-G and 3.2% on a 310k-triplet FB15k-237-IMG evaluation, while exactly preserving text-only performance. Per-query analysis shows that GRAM uniquely recovers up to 3.2 times as many queries as it loses. With a frozen multimodal generator and identical prompts, Exact Match improves by up to 15.6% relative to fusion. On queries uniquely retrieved by GRAM, the generator achieves up to 87.9% Exact Match versus 1.7% for fusion, indicating that answer quality is driven by retrieval correctness, not generator variance.",
+          "summaryZh": "arXiv:2612.39857v1 公告类型：新\n摘要：流行的多模态知识图密集检索器将固定加性融合应用于孤立的三元组，忽略两个特定于图的信号：候选者的关系（决定证据模态）及其局部拓扑（消除通用候选者的歧义）。我们提出了图感知关系条件多模态检索（GRAM），这是一种免训练、无参数的框架，纯粹通过冻结 CLIP 编码器的分数组合来注入这些信号。 GRAM 定义了一个模块化设计空间，其中可以通过结构上下文语言化（联合编码一跳邻域）来丰富检索，通过关系条件跨模态对齐（查询关系亲和门）进行仲裁，并通过图约束重排序（邻域一致性）进行细化。验证选择协议为每个图识别这些机制的操作子集。该设计已证明可以恢复静态后期融合作为一种特殊情况，并在缺失模式下优雅地降解。在两个基准测试中，所选配置使 NDCG@5 相对于最强基线在 MKG-RAG-Bench-G 上提高了 9.3%，在 310k 三元组 FB15k-237-IMG 评估中提高了 3.2%，同时完全保留了纯文本性能。每个查询的分析表明，GRAM 恢复的查询数量是其丢失的查询数量的 3.2 倍。借助冻结的多模式生成器和相同的提示，精确匹配相对于融合提高了高达 15.6%。在由 GRAM 唯一检索的查询上，生成器实现了高达 87.9% 的精确匹配，而融合则为 1.7%，这表明答案质量是由检索正确性驱动的，而不是生成器方差。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Haji Gul, Debayan Banerjee, Ricardo Usbeck"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39907v1",
+          "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+          "titleZh": "GeoTENET：当计划满足地理空间代理推理中的证据时",
+          "link": "https://arxiv.org/abs/2612.39907",
+          "summary": "arXiv:2612.39907v1 Announce Type: new\nAbstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
+          "summaryZh": "arXiv:2612.39907v1 公告类型：新\n摘要：地理空间代理可以执行有效的工具调用，但会回答错误的问题。纠正这些故障需要区分预期工作流程中的错误与其执行中的错误。我们引入了 GeoTENET，一个计划-执行-审查框架，使这种区别变得明确。规划器指定操作及其依赖关系，而执行器则在观察结果可用时将工具参数作为基础。冻结的审阅者将计划、选定的工具结果和最终答案与问题和视觉证据进行比较，指导重新执行操作级别的错误或重新规划工作流程级别的故障。我们在从 OpenEarthAgent 轨迹重建的 14,538 个配对示例上训练这两个角色，使用步骤引用来保持计划独立于执行派生值。我们还升级了OpenEarthAgent的感知工具，以加强视觉证据。受控消融显示，通过更新的工具，审查将答案准确性提高了 7.10 分，而升级工具则在所有三个角色固定的情况下增加了 10.85 分。在 OpenEarthAgent、DORA 和 Earth-Bench 上的比较代理中，GeoTENET 实现了最高的答案准确性，无需进一步培训即可将相同的规划器和执行器适配器转移到两个外部基准。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Mohamed Atef Abouelhadid, Muhammad Akhtar Munir, Fahad Shahbaz Khan, Salman Khan"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39937v1",
+          "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+          "titleZh": "用于大型语言模型的策略驱动的自动化红队框架",
+          "link": "https://arxiv.org/abs/2612.39937",
+          "summary": "arXiv:2612.39937v1 Announce Type: new\nAbstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged.",
+          "summaryZh": "arXiv:2612.39937v1 公告类型：新\n摘要：自动化红队对于 LLM 安全至关重要，但大多数现有方法仅涵盖从安全策略到攻击及其评估的部分路径，这使得方法难以比较。我们引入了策略驱动的自动化红队框架（PARF），该框架将自动化红队定义为四个阶段：目标生成、提示生成、攻击构建和响应评估。每个方法都被分配到它实现的阶段并进行比较，而其他阶段保持不变。据我们所知，PARF 是第一个将现有方法分配到各个阶段并从策略到判断进行端到端测试的框架。我们在五种安全策略和三个目标模型上比较了七代配置和四种交互策略（一种单轮和三种多轮）。我们测量攻击成功率（ASR）、提示多样性和攻击方代币成本，并分别报告目标方代币。从目标而不是政策出发，可以提供更加多样化的提示池。单回合策略 TAP 在每个目标上达到 85-88% ASR，并超过每个目标上的三个多回合策略，而 Petri 的 ASR 在不同目标上变化 18 倍，因此在一个目标上测量的方法排名不会转移。这四种策略在重叠的提示集上取得了成功：在 Claude Sonnet 4.6 上，仅 TAP 在 86.5% 的提示-目标对上取得了成功，四种策略一起取得了 91.1% 的成功。对 600 个响应的手动审查显示，人类与对所有攻击进行评分的交叉评估器之间的一致性为 84.5%，而多回合策略的一致性较低。纠正 ASR 的交叉评估者错误会使排名保持不变。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Goran Piskachev, Christophe Dupuy, Yao Ma"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39938v1",
+          "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+          "titleZh": "OOCO：离散符号流形上面向目标的内容优化",
+          "link": "https://arxiv.org/abs/2612.39938",
+          "summary": "arXiv:2612.39938v1 Announce Type: new\nAbstract: We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader behavioral utility subject to semantic fidelity and perplexity constraints. To bypass non-differentiable token spaces, we compute directional derivatives of a surrogate objective function in continuous embedding space, decoupling gradient evaluation from sequence generation. We propose two gradient-guided search frameworks to map continuous ascent directions onto discrete transformation operators: Gradient-to-Strategy Mapping, which projects continuous derivatives via cosine alignment or a trained classifier, and Gradient-Guided Empirical Search, which scouts latent continuous trajectories to prune the operator space prior to local search. Evaluations on news virality and email engagement benchmarks demonstrate that gradient projection yields up to a 98.1 percent mean reward increase with competitive transfer to independent evaluators. Furthermore, hybrid trajectory scouting achieves competitive convergence while reducing empirical sample complexity by over thirtyfold compared to prompt-space optimization baselines.",
+          "summaryZh": "arXiv:2612.39938v1 公告类型：新\n摘要：我们将可控文本修订重新定义为面向目标的内容优化，这是离散序列空间上的约束随机优化问题。给定源文本和上下文，我们在语义保真度和困惑度约束下最大化预期的读者行为效用。为了绕过不可微分的标记空间，我们计算连续嵌入空间中代理目标函数的方向导数，将梯度评估与序列生成解耦。我们提出了两种梯度引导搜索框架，将连续上升方向映射到离散变换算子上：梯度到策略映射，它通过余弦对齐或经过训练的分类器来投影连续导数；梯度引导经验搜索，它在局部搜索之前侦察潜在的连续轨迹以修剪算子空间。对新闻病毒式传播和电子邮件参与度基准的评估表明，通过竞争性转移给独立评估者，梯度投影可使平均奖励增加高达 98.1%。此外，与即时空间优化基线相比，混合轨迹搜索实现了竞争性收敛，同时将经验样本复杂性降低了三十倍以上。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Amirfarrokh Iranitalab, Emily Chen, Yao Zhang, Neil Kumar, Swapnil Shinde, Pranab Mohanty"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39943v1",
+          "title": "Inference-Time Attention Manipulation",
+          "titleZh": "推理时间注意力操纵",
+          "link": "https://arxiv.org/abs/2612.39943",
+          "summary": "arXiv:2612.39943v1 Announce Type: new\nAbstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of a conversation. Under this threat model, each manipulation modifies inference-time attention while holding model parameters fixed, requiring neither training nor adversarial prompt optimization. Attention cutting from the decision region to the harmful request can bypass refusal in several models without modifying the prompt or forcing a prefill, while some models resist this manipulation. For models that resist, attention manipulation during continuation can still bypass refusal, suggesting that attention dynamically maintains refusal beyond the response opening. We further show that attention steering toward a supplied harmful prefill increases attack success across most evaluated model families, although stronger interventions do not consistently produce larger effects. Together, these results show that refusal depends not only on what appears in the context but also on where and when the model allocates attention during generation. Safety evaluations of open-weight models should therefore test attention-level interventions both at the decision region and during continuation. Project repository: https://github.com/Salehzz/inference-time-attention-manipulation",
+          "summaryZh": "arXiv:2612.39943v1 公告类型：新\n摘要：开放权重语言模型在推理时公开其内部计算，创建了一个安全表面，该安全表面不能仅通过对抗性提示的鲁棒性来捕获。我们引入了一种基于区域级注意力操纵的新型白盒威胁模型，该模型通过在对话的语义区域之间引导或切断注意力来测试拒绝行为。在这种威胁模型下，每次操作都会修改推理时间注意力，同时保持模型参数固定，既不需要训练也不需要对抗性提示优化。将注意力从决策区域切换到有害请求可以绕过多个模型中的拒绝，而无需修改提示或强制预填充，而某些模型则抵制这种操作。对于抵抗的模型，在延续过程中的注意力操纵仍然可以绕过拒绝，这表明注意力动态地维持了响应开放之外的拒绝。我们进一步表明，尽管更强的干预措施并不总是能产生更大的效果，但在大多数评估的模型家族中，注意力转向所提供的有害预填充会增加攻击的成功率。总之，这些结果表明，拒绝不仅取决于上下文中出现的内容，还取决于模型在生成过程中何时何地分配注意力。因此，开放权重模型的安全性评估应该测试决策区域和持续过程中的注意力水平干预。项目存储库：https://github.com/Salehzz/inference-time-attention-manipulation",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Saleh Zare Zade, Xiangyu Zhou, Hui Zhu, Mohammad Amin Roshani, Prashant Khanduri, Dongxiao Zhu"
+        },
+        {
+          "id": "oai:arXiv.org:2612.40053v1",
+          "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+          "titleZh": "虹膜安全评估：针对内容危害的拒绝行为进行基准测试",
+          "link": "https://arxiv.org/abs/2612.40053",
+          "summary": "arXiv:2612.40053v1 Announce Type: new\nAbstract: We're open-sourcing the first version of Iris Safety Evaluations (ISE): 1,500 human-written English conversations that test whether models refuse harmful requests while still answering harmless ones, spanning 15 content harm categories. ISE demonstrates how models balance safety and helpfulness. Models behave similarly on clearly harmless and clearly harmful prompts, but their refusal behavior diverges on ambiguous and adversarial gray area prompts. We've released the evaluation dataset on Hugging Face (https://huggingface.co/datasets/reflection/iris-safety-evals) and the code to run it on GitHub (https://github.com/reflection-oss/iris-safety-evals).",
+          "summaryZh": "arXiv:2612.40053v1 公告类型：新\n摘要：我们正在开源 Iris 安全评估 (ISE) 的第一个版本：1,500 个人工编写的英语对话，测试模型是否拒绝有害请求，同时仍然回答无害请求，涵盖 15 个内容危害类别。 ISE 演示了模型如何平衡安全性和有用性。模型在明显无害和明显有害的提示上表现相似，但他们的拒绝行为在模棱两可和对抗性灰色区域提示上有所不同。我们已经在 Hugging Face 上发布了评估数据集 (https://huggingface.co/datasets/reflection/iris-safety-evals) 以及在 GitHub (https://github.com/reflection-oss/iris-safety-evals) 上运行它的代码。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Shomik Jain, M\\\"art Bakler, Ryan Douglas, Anaelia Ovalle, Adam Stein, Nick Fram"
+        },
+        {
+          "id": "oai:arXiv.org:2612.40074v1",
+          "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+          "titleZh": "爱大象，写更大的数字：潜意识的痕迹承载着特征的含义",
+          "link": "https://arxiv.org/abs/2612.40074",
+          "summary": "arXiv:2612.40074v1 Announce Type: new\nAbstract: Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers ($r = 0.69$ and $0.63$ with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that the models already hold. In their vocabulary, animal names lie by weight between the words for small and for big things. The sentence about the animal moves the model's state along this axis, and in the last layers the state turns toward large numbers. In Qwen this step passes through a few late attention heads, whereas in Llama the signal arrives by mid-network and the last MLP writes most of it. The same traits showed other sides in other symbols, the order from small to large in clothing sizes and the first letter of the name in DNA-like strings. Output that looks unrelated to a trait can thus say what the trait is about, in the terms that its symbols allow.",
+          "summaryZh": "arXiv:2612.40074v1 公告类型：新\n摘要：语言模型在从未提及过的数据中留下了其特征的隐藏痕迹。这些痕迹通常被描述为与特征没有语义关系的统计模式。在这里，我们展示了它们携带了该特征的含义，并且可以从数据中读取其含义。我们告诉 Qwen3-4B 和 Llama-3.2-3B，他们喜欢 28 种动物中的一种，并要求他们只继续列出三位数的数字。动物越重，数字就越大（$r = 0.69$ 和 $0.63$，对数体重）。由于没有动物的名字，大的东西会增加数字，微小的东西会降低数字，而情绪、颜色和天气则根据它们的温暖和强度来排序。对重量的偏好训练给每只动物留下了明显的痕迹，但没有按重量排序。该顺序来自模型已经拥有的知识。在他们的词汇中，动物名称的重量介于表示小事物和大事物的单词之间。关于动物的句子沿着这个轴移动模型的状态，并且在最后几层中，状态转向大数。在 Qwen 中，这一步会经过一些后期注意力头，而在 Llama 中，信号通过中间网络到达，最后一个 MLP 写入大部分信号。同样的特征在其他符号中也表现出了另一面，比如衣服尺寸从小到大的顺序，以及类似 DNA 的字符串中名字的第一个字母。因此，看起来与特征无关的输出可以用其符号允许的术语来说明该特征的含义。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Keuntae Kim, Beomseok Lee, Yong Suk Choi"
+        },
+        {
+          "id": "oai:arXiv.org:2612.40075v1",
+          "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+          "titleZh": "QuickGameBench：实时观察、思考和行动的人工智能系统基准测试",
+          "link": "https://arxiv.org/abs/2612.40075",
+          "summary": "arXiv:2612.40075v1 Announce Type: new\nAbstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. Across 18 AI systems (3 trials per game each) and a five-person human panel, a clear gap remains. Humans average 0.793 (clearing 72% of runs), while the strongest AI system, OpenAI's live-video desktop agent Skydive (GPT-6.1 Terra), reaches 0.605 (31/60 trials cleared), nearly 34x higher than the same model inside a turn-based Codex harness (0.018). Every API and local-GPU harness scores at most 0.126, with fast local open models without reasoning (Qwen4-35B-A3B at 0.126) beating slower frontier APIs (GPT-6.3 Astra at 0.105). Inspecting gameplay replays shows that even live-video agents struggle with hand-eye coordination, recovering from mistakes, timed action holds, and anticipating moving targets. Online GRPO post-training improves open models on the games they train on, but a clean held-out split shows no transfer to unseen games.",
+          "summaryZh": "arXiv:2612.40075v1 公告类型：新\n摘要：大多数人工智能基准测试都会在模型思考时暂停环境，但机器人和实时软件等现实世界的任务是在时钟上运行的。我们推出了 QuickGameBench，这是 20 款短浏览器游戏（每款最多一分钟）的基准测试，人类和人工智能通过同一屏幕和控件不间断地玩游戏。在 18 个人工智能系统（每个游戏 3 次试验）和一个五人小组中，仍然存在明显的差距。人类平均得分为 0.793（清除了 72% 的运行），而最强的 AI 系统 OpenAI 的实时视频桌面代理 Skydive (GPT-6.1 Terra) 达到了 0.605（清除了 31/60 次试验），比回合制 Codex 安全带内的同一模型（0.018）高出近 34 倍。每个 API 和本地 GPU 工具的得分最高为 0.126，无需推理的快速本地开放模型（Qwen4-35B-A3B，0.126）击败了较慢的前沿 API（GPT-6.3 Astra，0.105）。检查游戏回放表明，即使是实时视频代理，也很难在手眼协调、从错误中恢复、定时动作保持和预测移动目标方面遇到困难。在线 GRPO 后训练改进了他们训练的游戏的开放模型，但干净的保留分割表明没有转移到未见过的游戏。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Hui Kang Tong (Huy), Thinh Nguyen (Huy), Nguyen Anh Nhat (Huy), Vincent (Huy), Nguyen, Sahil Dua"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "title": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "home": "https://arxiv.org/list/cs.LG/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-26T04:13:39.415Z",
+      "count": 15,
+      "items": [
+        {
+          "id": "oai:arXiv.org:2612.39772v1",
+          "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+          "titleZh": "线性注意力变压器是图灵完备的：精益 4 中的机器检查证明",
+          "link": "https://arxiv.org/abs/2612.39772",
+          "summary": "arXiv:2612.39772v1 Announce Type: new\nAbstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear attention and the delta rule, and halting is undecidable for all three. The proof simulates counter machines one token per step: the last token carries the machine's label, and the attention state holds its counters. A Lean proof of Minsky's theorem links counter machines to the partial recursive functions, and all proofs use only Lean's standard axioms. With fixed precision the same models accept only regular languages, so precision is the resource that must grow. Our constructions need O(log t) bits after t tokens for vanilla and normalized attention, and O(t) bits for the delta rule. We compare the model part by part with deployed linear-attention models and with earlier proofs, and we read unbounded precision as an idealization of competence rather than a defect of the result.",
+          "summaryZh": "arXiv:2612.39772v1 公告类型：新\n摘要：线性注意力用点积取代了转换器的 softmax，因此整个过去都适合固定大小的状态矩阵。最近的生产模型在大多数层中都使用它。我们询问这样的模型是否可以执行任何计算，并在精益 4 中证明它可以。对于每个部分递归函数 f，都有一个具有单层的固定变换器，给定提示 bos a^n 和对精确有理数的贪婪思想链解码，在定义 f(n) 时准确停止，然后以一元形式输出 f(n)。这适用于普通线性注意力、标准化线性注意力和 delta 规则，并且对于这三者而言，停止都是不可判定的。该证明模拟计数器机器每一步一个令牌：最后一个令牌带有机器的标签，注意力状态保存其计数器。明斯基定理的精益证明将计数器机器与部分递归函数联系起来，并且所有证明仅使用精益的标准公理。在固定精度下，相同的模型仅接受常规语言，因此精度是必须增长的资源。我们的构造在 t 个标记之后需要 O(log t) 位用于普通注意力和标准化注意力，以及 O(t) 位用于 delta 规则。我们将模型与已部署的线性注意力模型以及早期的证明进行了逐个比较，我们将无限精度视为能力的理想化，而不是结果的缺陷。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Shaotong Sun"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39812v1",
+          "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+          "titleZh": "神经纤维算子：学习对映对称球面纤维函数",
+          "link": "https://arxiv.org/abs/2612.39812",
+          "summary": "arXiv:2612.39812v1 Announce Type: new\nAbstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super resolution task but ignore the spherical-native geometry of FOD. To address this, we first reformulate FOD angular super resolution as a spherical operator learning problem, rather than conventional FOD regression. Based on this, we propose Neural Fiber Operator (NFO), a novel antipodal-symmetry-based neural operator, which efficiently learns the solution operator from FOD while preserving the antipodal symmetry of FOD. To exploit NFO, we design NFONet, a patch-based neural operator model for whole-brain or partial-brain FOD modeling. Extensive experiments are conducted on three complementary diffusion MRI datasets covering in-domain reconstruction, zero-shot generalization to independent cohorts and acquisition protocols, and ex-vivo biological validation. NFO consistently achieves state-of-the-art performance and {a favorable accuracy-efficiency trade-off}. More importantly, NFO demonstrates robust generalization across progressively increasing distribution shifts, suggesting that the learned operator captures intrinsic properties of FOD angular super resolution. These results establish NFO as a principled framework for dMRI reconstruction and FOD modeling, and suggest that learning physically consistent solution operators provides a natural formulation for brain structure. The code is publicly available at: https://github.com/haot2025/NFO.",
+          "summaryZh": "arXiv:2612.39812v1 公告类型：新\n摘要：扩散磁共振成像（dMRI）是表征白质完整性的关键非侵入性技术。预测高角分辨率纤维取向分布 (FOD) 在临床实践中至关重要。现有的基于学习的方法可以实现此类 FOD 角度超分辨率任务，但忽略了 FOD 的球形原生几何形状。为了解决这个问题，我们首先将 FOD 角度超分辨率重新表述为球形算子学习问题，而不是传统的 FOD 回归。基于此，我们提出了神经纤维算子（NFO），一种新颖的基于对映对称性的神经算子，它可以有效地从 FOD 中学习解算子，同时保留 FOD 的对映对称性。为了利用 NFO，我们设计了 NFONet，这是一种基于补丁的神经算子模型，用于全脑或部分脑 FOD 建模。在三个互补的扩散 MRI 数据集上进行了广泛的实验，涵盖域内重建、独立队列和采集协议的零样本泛化以及体外生物验证。 NFO 始终如一地实现最先进的性能和{有利的准确性-效率权衡}。更重要的是，NFO 在逐渐增加的分布变化中表现出强大的泛化能力，这表明学习算子捕获了 FOD 角度超分辨率的内在属性。这些结果将 NFO 确立为 dMRI 重建和 FOD 建模的原则框架，并表明学习物理一致的解决方案算子为大脑结构提供了自然的公式。该代码可公开获取：https://github.com/haot2025/NFO。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Hao Tang, Haochang Zhu, Jianwei Chen, Chao Li"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39832v1",
+          "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+          "titleZh": "用于从流数据中弱式偏微分方程识别的随机草图框架",
+          "link": "https://arxiv.org/abs/2612.39832",
+          "summary": "arXiv:2612.39832v1 Announce Type: new\nAbstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$ rows, one per spatial query point. The block contains a target vector for the selected state component and a library matrix with one column per candidate PDE term. We use randomized sketching to reduce storage. A single fixed Gaussian sketch, shared by all snapshots, reduces each block from $K_x$ to $k$ rows. It combines only rows from the same sampling time. We integrate the retained blocks over the full observation interval. Sparse regression estimates PDE coefficients without reconstructing the original snapshots. For fixed $k$, storage per sketched block is independent of spatial resolution. The empirically selected $k$ is the only additional tuning parameter. We derive a sufficient condition on $k$ under which the relative difference between the solutions to the sketched and unsketched full-library least squares sub-problems associated with the sparse regression is bounded with high probability. Empirical tests on four benchmark PDEs show accuracy comparable to offline WSINDy with reduced memory requirements. The method provides more reliable recovery of the correct terms than an online variant of WSINDy under comparable, limited memory budgets.",
+          "summaryZh": "arXiv:2612.39832v1 公告类型：新\n摘要：非线性动力学的离线弱形式稀疏识别（WSINDy）批量处理完整数据集。我们开发了一种流式 WSINDy 公式，用于在内存限制下从高分辨率数据中识别偏微分方程 (PDE)。可分离的时空测试功能通过将传入快照的空间积分与延迟的时间积分分开来实现超定线性系统的流式组装。快照记录一个采样时间空间网格上的场。每个快照都会生成一个包含 $K_x$ 行的块，每个空间查询点一个。该块包含所选状态分量的目标向量和每个候选 PDE 项一列的库矩阵。我们使用随机草图来减少存储。由所有快照共享的单个固定高斯草图将每个块从 $K_x$ 减少到 $k$ 行。它仅组合来自同一采样时间的行。我们在整个观察间隔内整合保留的块。稀疏回归无需重建原始快照即可估计 PDE 系数。对于固定的 $k$，每个草图块的存储与空间分辨率无关。根据经验选择的 $k$ 是唯一的附加调整参数。我们在 $k$ 上推导出一个充分条件，在该条件下，与稀疏回归相关的草图和未草图全库最小二乘子问题的解之间的相对差异以高概率为界。对四个基准偏微分方程的实证测试表明，其精度与离线 WSINDy 相当，但内存要求较低。在可比较的有限内存预算下，该方法比 WSINDy 的在线变体更可靠地恢复正确项。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Kyuwon Lee, Alireza Doostan"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39875v1",
+          "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+          "titleZh": "用于 3D 扩展磁流体动力学仿真的量化张量训练压缩神经算子",
+          "link": "https://arxiv.org/abs/2612.39875",
+          "summary": "arXiv:2612.39875v1 Announce Type: new\nAbstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one small Fourier neural operator (FNO) block per governing equation. For 3D data, the spectral weights of each block nevertheless dominate the model size, because they grow with the cube of the number of Fourier modes and the square of the channel width. We propose two models that compress the operator of each block with a quantized tensor-train (QTT) decomposition: STFNO-QTT, which applies the QTT to the spectral weights, and ST-NO-QTT, which replaces the Fourier-space operator by a real-space kernel represented as a QTT. We compare them with STFNO-TT, which applies the tensor-train (TT) decomposition used in existing tensorized FNOs to the spectral weights of each STFNO block. For one-step prediction on a 3D NIMROD simulation, averaged over several random seeds and train/test splits, STFNO-TT is the most accurate model: its test error is 35% lower than that of the best uncompressed STFNO with 41x fewer parameters. STFNO-QTT and ST-NO-QTT are up to 85 and about 400 times smaller than the uncompressed STFNO, respectively, and remain more accurate than the trivial forecast of unchanged fields, at the cost of a lower accuracy than STFNO-TT and a higher sensitivity to the random seed.",
+          "summaryZh": "arXiv:2612.39875v1 公告类型：新\n摘要：稀疏瞬态傅里叶神经算子（STFNO）学习偏微分方程耦合多场系统的时间演化，例如通过融合代码 NIMROD 求解的扩展磁流体动力学方程，每个控制方程有一个小的傅里叶神经算子（FNO）块。对于 3D 数据，每个块的光谱权重仍然主导模型大小，因为它们随着傅立叶模式数量的立方和通道宽度的平方而增长。我们提出了两种使用量化张量序列（QTT）分解来压缩每个块的算子的模型：STFNO-QTT（将 QTT 应用于谱权重）和 ST-NO-QTT（用表示为 QTT 的实空间核代替傅立叶空间算子）。我们将它们与 STFNO-TT 进行比较，STFNO-TT 将现有张量化 FNO 中使用的张量序列（TT）分解应用于每个 STFNO 块的谱权重。对于 3D NIMROD 模拟的一步预测，对多个随机种子和训练/测试分割进行平均，STFNO-TT 是最准确的模型：其测试误差比最佳未压缩 STFNO 低 35%，参数减少 41 倍。 STFNO-QTT 和 ST-NO-QTT 分别比未压缩的 STFNO 小 85 倍和约 400 倍，并且比未改变字段的普通预测更准确，但代价是比 STFNO-TT 的准确度较低，并且对随机种子的灵敏度较高。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Kevin Acosta, Yingheng Tang, Zhe Bai, Yang Liu"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39885v1",
+          "title": "Learning with Erasures",
+          "titleZh": "擦除学习",
+          "link": "https://arxiv.org/abs/2612.39885",
+          "summary": "arXiv:2612.39885v1 Announce Type: new\nAbstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be learned from polynomially many such samples, and which admit polynomial-time algorithms? We answer these questions for halfspaces with margin $\\gamma$ on the unit ball in $\\mathbb{R}^d$. For fixed $q\\in(0,1)$ and constant accuracy and confidence, we show that the distribution-free sample complexity is $\\exp(\\Theta_q(\\min\\{d,1/\\sqrt{\\gamma}\\}))$. We give a proper learner with running time polynomial in the dimension and sample size, and prove a matching statistical lower bound against computationally unrestricted, possibly improper learners. The algorithm uses a low-degree convex polynomial loss with unbiased gradient estimates from erased samples. The lower bound combines moment matching with contraction of Hermite components under coordinate erasure. In contrast, we show that access to independent, fully observed unlabeled samples from the same input distribution removes this exponential cost. Our algorithm uses $O_q(1/\\gamma^2)$ erased labeled samples and the same number of clean unlabeled samples.",
+          "summaryZh": "arXiv:2612.39885v1 公告类型：新\n摘要：我们研究擦除学习，其中每个训练样本都会显示其标签及其输入坐标的随机子集。每个坐标以 $q$ 概率独立保留，目标是根据完全观察到的输入进行预测。哪些概念类可以从多项式多个此类样本中学习，哪些概念类允许多项式时间算法？我们针对 $\\mathbb{R}^d$ 中单位球上具有边际 $\\gamma$ 的半空间回答这些问题。对于固定的 $q\\in(0,1)$ 以及恒定的精度和置信度，我们表明无分布样本复杂度为 $\\exp(\\Theta_q(\\min\\{d,1/\\sqrt{\\gamma}\\}))$。我们为适当的学习器提供了维度和样本大小的运行时间多项式，并针对计算上不受限制的、可能不正确的学习器证明了匹配的统计下界。该算法使用低次凸多项式损失和来自擦除样本的无偏梯度估计。下界将矩匹配与坐标擦除下 Hermite 分量的收缩相结合。相比之下，我们表明，从相同的输入分布中获取独立的、完全观察到的未标记样本可以消除这种指数成本。我们的算法使用 $O_q(1/\\gamma^2)$ 擦除的标记样本和相同数量的干净的未标记样本。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Yiwen Kou, Yimeng Wang, Raghu Meka"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39913v1",
+          "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+          "titleZh": "MCMC 引导的离散扩散重新掩蔽：偏差控制的并行推理",
+          "link": "https://arxiv.org/abs/2612.39913",
+          "summary": "arXiv:2612.39913v1 Announce Type: new\nAbstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based generation. In this work, we introduce BReSC (Balanced Remasking with Staleness Control), a training-free remasking sampler grounded in a principled Markov chain Monte Carlo (MCMC) viewpoint. We identify two fundamental biases in parallel remasking: drift bias caused by unbalanced transitions, and a staleness bias caused by simultaneously updating coupled tokens from stale contexts. BReSC addresses these biases through an entropy-balanced remasking policy satisfying coordinate-wise detailed balance, together with an online optimization routine that reduces a staleness proxy by suppressing high-interference parallel updates. We theoretically characterize both biases under idealized assumptions, guiding the design of our practical sampler. We benchmark BReSC on OpenWebText unconditional generation and downstream LLaDA tasks against existing baselines.",
+          "summaryZh": "arXiv:2612.39913v1 公告类型：新\n摘要：掩码扩散模型（MDM）通过支持并行令牌生成，为自回归语言模型提供了一种有前景的替代方案。最近的自我修正技术（例如重新屏蔽）可以提高生成质量，但它们在并行令牌更新下的行为仍然知之甚少。特别是，诱导的过渡内核可能会偏离所需的采样动态，从而破坏基于扩散的生成的动机。在这项工作中，我们介绍了 BReSC（具有陈旧性控制的平衡重掩码），这是一种基于马尔可夫链蒙特卡罗 (MCMC) 观点的免训练重掩码采样器。我们确定了并行重新屏蔽中的两个基本偏差：由不平衡转换引起的漂移偏差，以及由陈旧上下文同时更新耦合令牌引起的陈旧偏差。 BReSC 通过满足坐标详细平衡的熵平衡重新屏蔽策略以及通过抑制高干扰并行更新来减少过时代理的在线优化例程来解决这些偏差。我们从理论上描述了理想化假设下的两种偏差，指导我们实际采样器的设计。我们根据现有基线对 OpenWebText 无条件生成和下游 LLaDA 任务上的 BReSC 进行基准测试。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Yuchen Lou, Xiaotian Wang, Minshuo Chen, Chang-Han Rhee"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39915v1",
+          "title": "Scaling Laws of Machine Learning Conference Peer Review",
+          "titleZh": "机器学习会议同行评审的扩展规律",
+          "link": "https://arxiv.org/abs/2612.39915",
+          "summary": "arXiv:2612.39915v1 Announce Type: new\nAbstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with a model of the review process, grounded in the measurable outcome of how a submission fares if reviewed by two independent committees, and calibrated to real NeurIPS 2014 and 2021 experimental data. The answer depends primarily on how each tier -- Accepted, Spotlight, Oral, Best Papers -- scales with the number of submissions. We find that: (1) The number of submissions in each tier follows a power law in the number of submissions N; (2) Best Papers (N^0) are a lottery among good papers that become ever less meritocratic as submissions grow; (3) Acceptances (N^1.05) are invariant to conference size, but remain coin tosses; (4) Oral or Better (N^0.59) & Spotlight or Better (N^0.70) live in the middle; (5) Chairs give about half of the awards to papers the scores would not pick, usually without saying why; and (6) More reviewers cannot fix the award process, because the chair unilaterally decides. These conclusions are robust to modeling assumptions we tested, including rubric scores, noise distributions, and reviewer inattention. Overall, ML conference peer review is largely a lottery at every tier, and its awards become more of a lottery as conferences grow. Our recommendation is that machine learning conferences should (a) drop the meritocratic facade and allocate acceptances and awards by explicit lottery, or (b) work to reduce the number of submissions, or (c) commit to more independent chair reviewers and test by duplicating award decisions.",
+          "summaryZh": "arXiv:2612.39915v1 公告类型：新\n摘要：在过去的十年中，机器学习会议的提交量呈指数级增长。在这种日益增加的压力下，同行评审在确定接受的好论文和授予的优秀论文方面能否成功？我们用一个审核过程模型来回答这些问题，该模型基于提交的内容经过两个独立委员会审核后的可衡量结果，并根据真实的 NeurIPS 2014 和 2021 实验数据进行校准。答案主要取决于每个级别——已接受论文、聚焦论文、口头论文、最佳论文——如何随提交数量的变化而变化。我们发现：（1）每一层的提交数量遵循提交数量N的幂律； (2) 最佳论文 (N^0) 是在好论文中抽奖，随着提交量的增加，优秀论文的择优程度会越来越低； (3) 接受次数 (N^1.05) 与会议规模无关，但仍然是抛硬币； (4) Oral or Better (N^0.59) & Spotlight or Better (N^0.70) 居中； (5) 主席将大约一半的奖项授予分数未选择的论文，通常不会说明原因； （6）更多的评审员无法确定颁奖程序，因为主席单方面决定。这些结论对于我们测试的建模假设是稳健的，包括评分、噪音分布和审稿人注意力不集中。总体而言，机器学习会议的同行评审在很大程度上就像是一场彩票，随着会议的发展，其奖项也变得更像是一场彩票。我们的建议是，机器学习会议应该（a）放弃精英管理的外表，并通过明确的抽签方式分配接受和奖励，或（b）努力减少提交的数量，或（c）致力于更多独立的主席评审员并通过重复奖励决定进行测试。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Rylan Schaeffer"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39928v1",
+          "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+          "titleZh": "使用超网络学习特定于实例的神经决策树",
+          "link": "https://arxiv.org/abs/2612.39928",
+          "summary": "arXiv:2612.39928v1 Announce Type: new\nAbstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compared with modern black-box methods. Moreover, many decision-support applications primarily require explanations of individual predictions, rather than global model understanding. Motivated by this, we introduce Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework for learning instance-specific decision trees with hypernetworks. By combining the expressive power of deep neural networks with the interpretability of decision trees, HNDT derives its predictive capacity from a continuum of locally adapted trees rather than a single global tree. Each generated tree operates directly in the original feature space, providing human-readable if--then rules that explain its prediction. Unlike post-hoc explanation methods, HNDT produces intrinsic, rule-based explanations directly from its predictive mechanism, without relying on external approximations. Experiments on diverse tabular benchmarks show that HNDT outperforms linear models and conventional decision trees, while achieving predictive performance comparable to multilayer perceptrons, instance-specific linear predictors, and explainable boosting machines. These results demonstrate the potential of HNDT for accurate and intrinsically interpretable tabular learning.",
+          "summaryZh": "arXiv:2612.39928v1 公告类型：新\n摘要：决策树因其概念简单性和本质上可解释的基于规则的结构而被广泛使用。然而，它们的可解释性通常是通过单个全局模型实现的，与现代黑盒方法相比，这可能会限制复杂表格任务的预测性能。此外，许多决策支持应用程序主要需要对个体预测的解释，而不是全局模型的理解。受此启发，我们引入了基于超网络的神经决策树（HNDT），这是一种使用超网络学习特定于实例的决策树的端到端框架。通过将深度神经网络的表达能力与决策树的可解释性相结合，HNDT 从局部适应树的连续体而不是单个全局树中获得其预测能力。每个生成的树都直接在原始特征空间中运行，提供人类可读的 if-then 规则来解释其预测。与事后解释方法不同，HNDT 直接从其预测机制产生内在的、基于规则的解释，而不依赖于外部近似。对各种表格基准的实验表明，HNDT 的性能优于线性模型和传统决策树，同时实现了与多层感知器、特定于实例的线性预测器和可解释的增强机相当的预测性能。这些结果证明了 HNDT 在准确且本质上可解释的表格学习方面的潜力。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Simone Piaggesi, Francesco Spinnato, Martina Cinquini, Riccardo Guidotti"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39951v1",
+          "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
+          "titleZh": "梯度下降什么时候找到最快的算法？能量、动力学和催化",
+          "link": "https://arxiv.org/abs/2612.39951",
+          "summary": "arXiv:2612.39951v1 Announce Type: new\nAbstract: When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product, making any zero-error network an explicit algorithm such as 8-product schoolbook or 7-product Strassen matrix multiplication. Inspired by physical chemistry, we study matrix, algebra, group, and $SO(3)$ operators, showing how weight decay and dynamics jointly select an algorithm via thermodynamics, kinetics, and catalysis. Thermodynamically, saving multiplications often requires larger cancelling weights, so standard $L_2$ decay favors schoolbook matrix multiplication, whereas deeper per-unit factorization favors fewer products beyond an exact crossover proved across all 7-product $2\\times 2$ schemes. Kinetically, continuous training overrides this preference in both directions. We prove for all $n\\times n$ matrices that schoolbook rules remain local minima at every width, trapping nearby gradient flow and empirically locking in Adam even when fast schemes cost less. Conversely, small-initialization gradient descent grows units sequentially and escapes via a saddle-plateau timing race even when $L_2$ decay prefers schoolbook, yet curvature walls and multi-step plateaus stall it on targets like $3\\times 3$ matrices. Drawing on crystal vacancies, deleting one unit, refitting on the unchanged loss, and keeping the step only if the objective drops crosses this barrier when fewer products cost less, recovering Strassen and 23-product $3\\times 3$ schemes without presetting rank. Extended to $SO(3)$-equivariant layers up to $l\\le 4$, this matches proved lower bounds on five paths, cuts layer products by 37% to 47%, and speeds up matched compiled PyTorch layers by $1.6\\times$ to $3.2\\times$ on GH200 GPUs.",
+          "summaryZh": "arXiv:2612.39951v1 公告类型：新\n摘要：当多种算法拟合数据时，权重衰减是否决定学习哪一种算法？在双线性网络中，每个隐藏单元计算一个乘积，使任何零误差网络成为显式算法，例如 8 乘积教科书或 7 乘积 Strassen 矩阵乘法。受物理化学的启发，我们研究矩阵、代数、群和 $SO(3)$ 运算符，展示重量衰减和动力学如何通过热力学、动力学和催化共同选择算法。从热力学角度来看，节省乘法通常需要更大的取消权重，因此标准 $L_2$ 衰减有利于教科书矩阵乘法，而更深层次的单位因式分解则有利于在所有 7 乘积 $2\\times 2$ 方案中证明的精确交叉之外减少乘积。从动力学上来说，持续训练在两个方向上都超越了这种偏好。我们证明，对于所有 $n\\times n$ 矩阵，教科书规则在每个宽度上都保持局部最小值，捕获附近的梯度流并凭经验锁定 Adam，即使快速方案成本较低。相反，即使 $L_2$ 衰减更喜欢教科书，小初始化梯度下降也会顺序增长单位并通过鞍平台计时竞赛逃脱，但曲率墙和多步平台使其在 $3\\times 3$ 矩阵等目标上停滞不前。利用水晶空位，删除一个单元，在未改变的损耗上进行重新安装，并且仅当目标下降越过此障碍且产品成本较低时才保留该步骤，恢复 Strassen 和 23 产品 $3\\times 3$ 方案，无需预设等级。扩展到 $SO(3)$ 等变层高达 $l\\le 4$，这匹配了五个路径上已证明的下限，将层乘积减少了 37% 到 47%，并将匹配编译的 PyTorch 层在 GH200 GPU 上加速了 $1.6\\times$ 到 $3.2\\times$。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Wenkai Han"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39959v1",
+          "title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+          "titleZh": "用雅可比透镜解释多设备大脑基础模型",
+          "link": "https://arxiv.org/abs/2612.39959",
+          "summary": "arXiv:2612.39959v1 Announce Type: new\nAbstract: Brain activity can be measured with a range of recording devices, e.g.~electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-infrared spectroscopy (fNIRS). Although these can provide complementary views of the same underlying neural processes, analysis methods have largely been developed for each device in isolation. Recent foundation models trained on recordings from several devices offer a unified alternative, yet it remains unclear whether they learn representations common to these devices or encode each one separately. Here, we examine this question in the Universal Brain Model (UBM), which was pretrained on all five devices, with each training example coming from a single device. We adapt the Jacobian lens, a method developed to interpret language models, so that each layer of the UBM can be read in terms of the recorded brain signal. The lens closely predicts the signal decoded from the model's output at every layer, with a correlation of 0.93--0.99, and identifies a small set of directions on which this signal depends. We find that these directions are partly shared between EEG and both MEG and iEEG, with no evidence of this for fNIRS, and that matched directions tend to represent activity in the same frequency band. This sharing largely disappears when the weights of the model are randomised, but extends to EEG from other datasets, indicating that it is learned during training and does not require the devices to be recorded together. These results show that a foundation model can learn structure common to different devices without being trained to match simultaneous recordings, and demonstrate how the Jacobian lens can be adapted to examine what such models learn.",
+          "summaryZh": "arXiv:2612.39959v1 公告类型：新\n摘要：大脑活动可以通过一系列记录设备进行测量，例如脑电图（EEG）、脑磁图（MEG）、颅内脑电图（iEEG）、功能性磁共振成像（fMRI）和功能性近红外光谱（fNIRS）。尽管这些可以提供相同底层神经过程的补充视图，但分析方法很大程度上是针对每个单独的设备开发的。最近对来自多个设备的录音进行训练的基础模型提供了一种统一的替代方案，但仍不清楚它们是学习这些设备通用的表示还是单独对每个设备进行编码。在这里，我们在通用大脑模型（UBM）中研究这个问题，该模型在所有五台设备上进行了预训练，每个训练示例都来自单个设备。我们采用了雅可比透镜，这是一种为解释语言模型而开发的方法，以便可以根据记录的大脑信号来读取 UBM 的每一层。镜头密切预测从每一层模型输出解码的信号，相关性为 0.93--0.99，并识别该信号所依赖的一小组方向。我们发现这些方向在 EEG 以及 MEG 和 iEEG 之间部分共享，但 fNIRS 没有证据表明这一点，并且匹配的方向往往代表同一频段的活动。当模型的权重随机化时，这种共享很大程度上消失，但会从其他数据集扩展到脑电图，这表明它是在训练期间学习的，不需要设备一起记录。这些结果表明，基础模型可以学习不同设备通用的结构，而无需进行匹配同步记录的训练，并演示了如何调整雅可比透镜来检查此类模型所学习的内容。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Sabrina Henry, Matthew J. Brookes, Jonathan Leach"
+        },
+        {
+          "id": "oai:arXiv.org:2612.39979v1",
+          "title": "Grid Optimization Foundational Models with Multi-Task Pre-Training",
+          "titleZh": "具有多任务预训练的网格优化基础模型",
+          "link": "https://arxiv.org/abs/2612.39979",
+          "summary": "arXiv:2612.39979v1 Announce Type: new\nAbstract: Recent research on neural grid optimization has received considerable attention due to the promise of producing solutions of reasonable accuracy at orders-of-magnitude speedup compared to classical methods. The vast majority of prior work in this field considers the classical Optimal Power Flow formulation, though Transmission System Operators (TSOs) have to solve many other optimization problems when planning and operating the grid. This paper explores using multi-task learning techniques to train a foundational grid optimization model. Unlike prior work that attempts to achieve topology generalization, we instead focus on solving multiple different problems while specializing to the topology, operational capabilities, and responsibilities of a particular TSO. We argue that this multi-task-single-operator setting is both more aligned with real-world deployment constraints and results in better performance: results on small and large test cases show that models simultaneously pre-trained on three distinct optimization tasks achieve positive transfer, outperforming equivalent single-task models.",
+          "summaryZh": "arXiv:2612.39979v1 公告类型：新\n摘要：最近关于神经网格优化的研究受到了相当多的关注，因为与经典方法相比，它有望以数量级的加速产生合理精度的解决方案。尽管输电系统运营商 (TSO) 在规划和运营电网时必须解决许多其他优化问题，但该领域的绝大多数先前工作都考虑了经典的最佳潮流公式。本文探索使用多任务学习技术来训练基础网格优化模型。与之前尝试实现拓扑泛化的工作不同，我们专注于解决多个不同的问题，同时专门研究特定 TSO 的拓扑、操作能力和职责。我们认为，这种多任务单操作员设置更符合现实世界的部署约束，并且会带来更好的性能：小型和大型测试用例的结果表明，在三个不同的优化任务上同时预训练的模型实现了正迁移，优于等效的单任务模型。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Michael Klamkin, Eric Perim, Christoffel Doorman, Kyri Baker, Miha Zgubi\\v{c}, Steven Bohez, Azzeddine Chenine, Yuan Chen, Sofia Liguori, \\c{C}a\\u{g}lar \\\"{U}nl\\\"{u}, Sophie Elster, Sims Witherspoon, Andreas Fidjeland, Anna Koivuniemi, Peter Battaglia, Marc Peter Deisenroth, Luis Piloto"
+        },
+        {
+          "id": "oai:arXiv.org:2612.40003v1",
+          "title": "Retain-Forget Limits and Tradeoffs in Machine Unlearning with Partial Information",
+          "titleZh": "机器不学习部分信息的保留-忘记限制和权衡",
+          "link": "https://arxiv.org/abs/2612.40003",
+          "summary": "arXiv:2612.40003v1 Announce Type: new\nAbstract: Machine unlearning is commonly framed as an approximation to retraining on the retained data. While prior literature typically characterizes unlearning as a tradeoff between computational efficiency and accuracy, this work reframes the task as an optimization problem constrained by partial information, i.e., the limited knowledge of the retained dataset available to the unlearning algorithm through the algorithm input, such as the original model, forgetting data, local Hessian of the training loss, and subset of retained data, but not the full retained data. We formalize the resulting ambiguity through the set of feasible datasets consistent with the same partial information, and define retain-set excess risk and forget-set unlearning risk, which measure the gap between an unlearned model and the retraining oracle on the retained and forgetting data respectively. For least-squares regression, we decompose both risks into algorithm-dependent fitting terms and algorithm-independent ambiguity floors. We then construct a two-layer ReLU example, showing that both ambiguity floors scale as $\\Omega(k)$, where $k$ is the forget-set size, even when the algorithm utilizes the original model, the forget set, and local Hessian. We further show that the retain and forget fitting objectives need not share a minimizer, yielding a Pareto tradeoff between the two goals. Finally, for representative first- and second-order unlearning methods, we derive matching $O(k)$ risk upper bounds under suitable regularity conditions and analyze their tradeoff between retain and forget.",
+          "summaryZh": "arXiv:2612.40003v1 公告类型：新\n摘要：机器遗忘通常被视为对保留数据进行再训练的近似。虽然先前文献通常将遗忘描述为计算效率和准确性之间的权衡，但这项工作将任务重新定义为受部分信息约束的优化问题，即通过算法输入可用于遗忘算法的保留数据集的有限知识，例如原始模型、遗忘数据、训练损失的局部 Hessian 矩阵和保留数据的子集，但不是完整保留的数据。我们通过与相同部分信息一致的可行数据集集来形式化由此产生的歧义，并定义保留集过度风险和遗忘集忘却风险，它们分别衡量未学习模型与再训练预言机在保留和遗忘数据上的差距。对于最小二乘回归，我们将两种风险分解为算法相关的拟合项和算法无关的模糊度下限。然后，我们构建了一个两层 ReLU 示例，显示两个模糊层都缩放为 $\\Omega(k)$，其中 $k$ 是忘记集大小，即使算​​法使用原始模型、忘记集和局部 Hessian 也是如此。我们进一步表明，保留和忘记拟合目标不需要共享最小化器，从而在两个目标之间产生帕累托权衡。最后，对于代表性的一阶和二阶遗忘方法，我们在适当的规律性条件下推导出匹配的 $O(k)$ 风险上限，并分析它们在保留和遗忘之间的权衡。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Xiwei Cheng, Ilan Shomorony, Han Zhao"
+        },
+        {
+          "id": "oai:arXiv.org:2612.40043v1",
+          "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+          "titleZh": "混合击败交叉拟合：用于多模态表格学习的多视图集成",
+          "link": "https://arxiv.org/abs/2612.40043",
+          "summary": "arXiv:2612.40043v1 Announce Type: new\nAbstract: In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on embeddings that are more predictive than the ones it sees at test time. Out-of-fold cross-fitting, which is the standard remedy for such leakage, does not carry over to embeddings, because separately tuned encoders embed rows into different spaces. We propose MMView for ensemble-based tabular heads such as tabular foundation models. Each member of the ensemble receives its embeddings either from a layer of the frozen encoder or from one of several LoRA adapters fine-tuned jointly in a single run. On the recent MulTaBench benchmark of image-text-table datasets, our method sets a new state-of-the-art and expands the cost-accuracy frontier.",
+          "summaryZh": "arXiv:2612.40043v1 公告类型：新\n摘要：在多模态表格学习中，图像和文本列使用预训练的编码器进行编码，然后将嵌入传递到表格头。最近的工作表明，对目标上的编码器进行微调通常可以提高性能。然而，在与下游表格头部相同的集合上微调编码器会引入分布变化：编码器过度拟合训练标签，因此头部适合的嵌入比测试时看到的更具预测性。折叠外交叉拟合是此类泄漏的标准补救措施，但不会延续到嵌入中，因为单独调整的编码器将行嵌入到不同的空间中。我们建议将 MMView 用于基于集成的表格头部，例如表格基础模型。集成体的每个成员从冻结编码器的一层或在单次运行中联合微调的多个 LoRA 适配器之一接收其嵌入。在最近的图像-文本-表数据集的 MulTaBench 基准测试中，我们的方法设定了新的最先进技术并扩展了成本准确性前沿。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Renat Sergazinov, Georgii Bulgakov, Artem Babenko"
+        },
+        {
+          "id": "oai:arXiv.org:2612.40052v1",
+          "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
+          "titleZh": "非保守 Sinkhorn：带耗散的最优输运",
+          "link": "https://arxiv.org/abs/2612.40052",
+          "summary": "arXiv:2612.40052v1 Announce Type: new\nAbstract: Optimal transport (OT) assumes mass is conserved, yet in many settings, including portfolio rebalancing with transaction costs, Mixture-of-Experts routing, and logistics with spoilage, mass dissipates in transit. We develop NC-Sinkhorn, the first scalable Sinkhorn-type solver for discrete non-conservative OT (NC-OT), where an edge-dependent preservation map $m_{ij} \\le 1$ encodes edge-dependent mass loss while hard marginal constraints are maintained. Edge-dependent mass loss breaks the rank-one factorization that makes classical Sinkhorn efficient; we identify a dual consistency condition unique to NC-OT and enforce it via a coupled Newton step that preserves $O(NM)$ per-iteration cost. We establish convergence for exact column projections and a safeguarded finite-Newton variant, and give a separate $O(\\delta^{-2})$ feasibility bound for a sequential variant. Structured preservation maps admit progressively cheaper updates, including an $O(N+M)$ closed form in the separable cost-aligned case $c = 1 - m$. On benchmarks up to $N = 5000$, NC-Sinkhorn achieves over 600x speedup versus LP solvers. We demonstrate two applications: portfolio rebalancing with transaction costs and taxes, where the separable bid-ask structure yields real-time solves for large portfolios; and Mixture-of-Experts routing, where the converged NC-OT transport plan is exactly quality-weighted balanced, without auxiliary losses or token dropping, while matching or exceeding standard baselines.",
+          "summaryZh": "arXiv:2612.40052v1 公告类型：新\n摘要：最优运输（OT）假设质量守恒，但在许多情况下，包括交易成本的投资组合再平衡、专家混合路线以及腐败物流，质量在运输过程中消散。我们开发了 NC-Sinkhorn，这是第一个用于离散非保守 OT (NC-OT) 的可扩展 Sinkhorn 型求解器，其中依赖于边缘的保存图 $m_{ij} \\le 1$ 编码依赖于边缘的质量损失，同时保持硬边缘约束。边缘相关的质量损失打破了经典 Sinkhorn 高效的一级分解；我们确定了 NC-OT 独有的双重一致性条件，并通过耦合牛顿步骤强制执行它，从而保留 $O(NM)$ 每次迭代成本。我们建立了精确列投影和受保护的有限牛顿变体的收敛性，并为顺序变体给出了单独的 $O(\\delta^{-2})$ 可行性界限。结构化保存映射允许逐渐便宜的更新，包括可分离成本对齐情况 $c = 1 - m$ 中的 $O(N+M)$ 封闭形式。在高达 $N = 5000$ 的基准测试中，NC-Sinkhorn 与 LP 求解器相比实现了超过 600 倍的加速。我们演示了两种应用：通过交易成本和税收进行投资组合再平衡，其中可分离的买卖结构为大型投资组合提供实时解决方案；专家混合路由，其中​​融合的 NC-OT 传输计划完全是质量加权平衡的，没有辅助损失或令牌丢弃，同时匹配或超过标准基线。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Atithi Acharya, Yue Sun, Rudy Raymond, Javier Lopez-Piqueres, Brandon Augustino, Shouvanik Chakrabarti, Junhyung Lyle Kim, Charlie Che"
+        },
+        {
+          "id": "oai:arXiv.org:2612.40054v1",
+          "title": "Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance",
+          "titleZh": "代码迁移基准：评估AI模型的自主代码迁移性能",
+          "link": "https://arxiv.org/abs/2612.40054",
+          "summary": "arXiv:2612.40054v1 Announce Type: new\nAbstract: Code migration, porting a working program from one language to another, is a high-value but slow and risky engineering task, spanning the modernization of legacy COBOL systems and translation between modern languages. We introduce Code Migration, a benchmark that evaluates whether AI models can autonomously reproduce an existing program's behavior in a new language. It comprises two splits: a modern-to-modern CLI split of 30 open-source command-line applications, each migrated into four target languages among Python, Java, Kotlin, Rust, and C++, and a legacy-to-modern COBOL split of 10 COBOL-to-Java migrations. Crucially, migrations are judged by behavior rather than code similarity: a submission scores by the fraction of a hidden behavior-test suite that the rebuilt program passes when driven through its interface, and a separate anti-cheat checker zeroes submissions that wrap the original, copy reference artifacts, hard-code outputs, or use the wrong language. Across 23 frontier and open-weight models run in a long-horizon agentic sandbox, we find autonomous migration far from solved: the strongest model reaches 55.1% overall accuracy on hidden test cases, the two splits reward distinct skills, and accuracy and cost diverge by orders of magnitude.",
+          "summaryZh": "arXiv:2612.40054v1 公告类型：新\n摘要：代码迁移（将工作程序从一种语言移植到另一种语言）是一项高价值但缓慢且危险的工程任务，涉及遗留 COBOL 系统的现代化和现代语言之间的翻译。我们引入了代码迁移，这是一个评估人工智能模型是否可以用新语言自主重现现有程序行为的基准。它包含两个部分：一个由 30 个开源命令行应用程序组成的现代到现代 CLI 部分，每个应用程序都迁移到 Python、Java、Kotlin、Rust 和 C++ 中的四种目标语言；另一个是由 10 个 COBOL 到 Java 迁移组成的传统到现代 COBOL 部分。至关重要的是，迁移是根据行为而不是代码相似性来判断的：提交的分数取决于重建程序在通过其界面驱动时通过的隐藏行为测试套件的分数，并且单独的反作弊检查器会将包装原始、复制参考工件、硬编码输出或使用错误语言的提交清零。在长视野代理沙箱中运行的 23 个前沿和开放权重模型中，我们发现自主迁移远未得到解决：最强的模型在隐藏测试用例上达到了 55.1% 的总体准确率，两个分类奖励不同的技能，准确度和成本相差几个数量级。",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "comments": null,
+          "author": "Dilhan Salgado, Hung Tran, Langston Nashold, Rayan Krishnan"
+        }
+      ]
+    }
+  ]
+}
