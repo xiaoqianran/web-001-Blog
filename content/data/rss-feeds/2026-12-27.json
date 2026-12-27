@@ -1,0 +1,266 @@
+{
+  "source": "content/feeds.json",
+  "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-27T03:54:19.041Z",
+  "date": "2026-12-27",
+  "feedCount": 3,
+  "itemCount": 20,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "errors": [],
+  "feeds": [
+    {
+      "id": "hacker-news",
+      "title": "Hacker News",
+      "url": "https://hnrss.org/frontpage",
+      "home": "https://news.ycombinator.com/",
+      "group": "community",
+      "fetchedAt": "2026-12-27T03:54:03.157Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=51069669",
+          "title": "Ask HN: How Would AI Smell?",
+          "titleZh": "问 HN：人工智能闻起来怎么样？",
+          "link": "https://news.ycombinator.com/item?id=51069669",
+          "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?\n\n Comments URL: https://news.ycombinator.com/item?id=51069669\n\n Points: 16\n\n # Comments: 26",
+          "summaryZh": "如果我们试图实现全模式 ASI，它如何知道房间里有什么气味？未来的车型会配备“电子鼻”设备吗？有没有人正在研究此类技术？\n\n 评论网址：https://news.ycombinator.com/item?id=51069669\n\n 积分：16\n\n # 评论: 26",
+          "publishedAt": "2026-12-27T02:48:26.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51069669",
+          "author": "alexgyurov"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51069573",
+          "title": "Show HN: An ESP32 Car Gauge",
+          "titleZh": "Show HN：ESP32 汽车仪表",
+          "link": "https://github.com/zhengnanli/round-gauge",
+          "summary": "Article URL: https://github.com/zhengnanli/round-gauge\n\n Comments URL: https://news.ycombinator.com/item?id=51069573\n\n Points: 17\n\n # Comments: 4",
+          "summaryZh": "文章网址：https://github.com/zhengnanli/round-gauge\n\n 评论网址：https://news.ycombinator.com/item?id=51069573\n\n 积分：17\n\n # 评论: 4",
+          "publishedAt": "2026-12-27T02:35:48.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51069573",
+          "author": "subtlemuffins"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51069516",
+          "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
+          "titleZh": "离线 2026 年 IRS Schedule C 银行 CSV 分类器（MIT Python，零 deps）",
+          "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+          "summary": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer\n\n Comments URL: https://news.ycombinator.com/item?id=51069516\n\n Points: 5\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer\n\n 评论网址：https://news.ycombinator.com/item?id=51069516\n\n 积分：5\n\n # 评论: 0",
+          "publishedAt": "2026-12-27T02:28:47.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51069516",
+          "author": "fivebuckshop"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51069464",
+          "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+          "titleZh": "按需计算 – P2P GPU 计算市场和基于 MCP 服务器",
+          "link": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+          "summary": "Article URL: https://github.com/Pinchloaf/compute-on-demand-mainnet\n\n Comments URL: https://news.ycombinator.com/item?id=51069464\n\n Points: 5\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://github.com/Pinchloaf/compute-on-demand-mainnet\n\n 评论网址：https://news.ycombinator.com/item?id=51069464\n\n 积分：5\n\n # 评论: 0",
+          "publishedAt": "2026-12-27T02:19:58.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51069464",
+          "author": "computeondemand"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51068653",
+          "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+          "titleZh": "丰田表示其全固态电动汽车电池将于 2027 年或 2028 年推出",
+          "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+          "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/\n\n Comments URL: https://news.ycombinator.com/item?id=51068653\n\n Points: 60\n\n # Comments: 24",
+          "summaryZh": "文章网址：https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/\n\n 评论网址：https://news.ycombinator.com/item?id=51068653\n\n 积分：60\n\n # 评论: 24",
+          "publishedAt": "2026-12-27T00:26:40.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51068653",
+          "author": "XCSme"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51068052",
+          "title": "The Art of the Holzhausen",
+          "titleZh": "霍尔茨豪森的艺术",
+          "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+          "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\n\n Comments URL: https://news.ycombinator.com/item?id=51068052\n\n Points: 40\n\n # Comments: 8",
+          "summaryZh": "文章网址：https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\n\n 评论网址：https://news.ycombinator.com/item?id=51068052\n\n 积分：40\n\n # 评论: 8",
+          "publishedAt": "2026-12-26T23:19:56.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51068052",
+          "author": "flannery"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51067022",
+          "title": "Reflections on Gandhi (1949)",
+          "titleZh": "对甘地的反思 (1949)",
+          "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+          "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/\n\n Comments URL: https://news.ycombinator.com/item?id=51067022\n\n Points: 43\n\n # Comments: 24",
+          "summaryZh": "文章网址：https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/\n\n 评论网址：https://news.ycombinator.com/item?id=51067022\n\n 积分：43\n\n # 评论: 24",
+          "publishedAt": "2026-12-26T21:38:21.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51067022",
+          "author": "georgex7"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51066798",
+          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+          "titleZh": "Qwen3-32B 中的缓冲区溢出检测是否已经干净？",
+          "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+          "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b\n\n Comments URL: https://news.ycombinator.com/item?id=51066798\n\n Points: 136\n\n # Comments: 28",
+          "summaryZh": "文章网址：https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b\n\n 评论网址：https://news.ycombinator.com/item?id=51066798\n\n 积分：136\n\n # 评论: 28",
+          "publishedAt": "2026-12-26T21:18:28.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51066798",
+          "author": "dguard"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51066416",
+          "title": "UK Pirate Radio – Archive of British pirate radio stations",
+          "titleZh": "英国海盗广播电台 - 英国海盗广播电台档案",
+          "link": "https://ukpirateradio.co.uk/",
+          "summary": "Article URL: https://ukpirateradio.co.uk/\n\n Comments URL: https://news.ycombinator.com/item?id=51066416\n\n Points: 142\n\n # Comments: 41",
+          "summaryZh": "文章网址：https://ukpirateradio.co.uk/\n\n 评论网址：https://news.ycombinator.com/item?id=51066416\n\n 积分：142\n\n # 评论: 41",
+          "publishedAt": "2026-12-26T20:44:20.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51066416",
+          "author": "rdmuser"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51065904",
+          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+          "titleZh": "用不重叠的程序花卉图案填充任意形状",
+          "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+          "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/\n\n Comments URL: https://news.ycombinator.com/item?id=51065904\n\n Points: 31\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/\n\n 评论网址：https://news.ycombinator.com/item?id=51065904\n\n 积分：31\n\n # 评论: 0",
+          "publishedAt": "2026-12-26T20:01:22.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51065904",
+          "author": "ndr"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51063954",
+          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+          "titleZh": "Proxmox VE 缺陷允许容器控制台用户在主机上以 root 身份运行命令",
+          "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\n\n Comments URL: https://news.ycombinator.com/item?id=51063954\n\n Points: 158\n\n # Comments: 75",
+          "summaryZh": "文章网址：https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\n\n 评论网址：https://news.ycombinator.com/item?id=51063954\n\n 积分：158\n\n # 评论: 75",
+          "publishedAt": "2026-12-26T17:35:31.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51063954",
+          "author": "acossta"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51062875",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "titleZh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+          "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap\n\n Comments URL: https://news.ycombinator.com/item?id=51062875\n\n Points: 844\n\n # Comments: 357",
+          "summaryZh": "文章网址：https://epoch.ai/data-insights/laptop-open-models-eci-gap\n\n 评论网址：https://news.ycombinator.com/item?id=51062875\n\n 积分：844\n\n # 评论: 357",
+          "publishedAt": "2026-12-26T16:19:19.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51062875",
+          "author": "ksec"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51062572",
+          "title": "How BART Works",
+          "titleZh": "BART 的运作方式",
+          "link": "https://gaissmai.github.io/bart/",
+          "summary": "Article URL: https://gaissmai.github.io/bart/\n\n Comments URL: https://news.ycombinator.com/item?id=51062572\n\n Points: 17\n\n # Comments: 9",
+          "summaryZh": "文章网址：https://gaissmai.github.io/bart/\n\n 评论网址：https://news.ycombinator.com/item?id=51062572\n\n 积分：17\n\n # 评论: 9",
+          "publishedAt": "2026-12-26T16:00:24.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51062572",
+          "author": "todsacerdoti"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51061881",
+          "title": "Tell HN: Everyone is building something and no one is using anything",
+          "titleZh": "告诉 HN：每个人都在建造一些东西，但没有人在使用任何东西",
+          "link": "https://news.ycombinator.com/item?id=51061881",
+          "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.\n\n Comments URL: https://news.ycombinator.com/item?id=51061881\n\n Points: 1426\n\n # Comments: 1022",
+          "summaryZh": "我们现在在软件方面存在严重的供需问题。每天都有数千个令人惊叹的非“一劳永逸”项目发布，但没有人真正安装和使用其中任何一个。作为利基社区的一部分或曾经是受众的每个人现在都在花费所有时间为他们的用户社区构建自己的东西，而不是尝试，因为他们都在构建自己的东西。所有这些代码都需要方向，我们淹没在其中，没有人充当任何类型的头目，这些代理中的许多人最好为人们提供他们想要代币去往的事物的多项选择列表，并让更大规模的组织定义任务，这样我们至少可以从另一方获得一些有价值的东西。\n\n 评论网址：https://news.ycombinator.com/item?id=51061881\n\n 积分：1426\n\n # 评论：1022",
+          "publishedAt": "2026-12-26T15:10:46.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51061881",
+          "author": "thelamer"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51061657",
+          "title": "The bitter lesson of biology: Compute doesn’t always win",
+          "titleZh": "生物学的惨痛教训：计算并不总是获胜",
+          "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+          "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology\n\n Comments URL: https://news.ycombinator.com/item?id=51061657\n\n Points: 305\n\n # Comments: 338",
+          "summaryZh": "文章网址：https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology\n\n 评论网址：https://news.ycombinator.com/item?id=51061657\n\n 积分：305\n\n # 评论: 338",
+          "publishedAt": "2026-12-26T14:51:39.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51061657",
+          "author": "JohnHammersley"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51060641",
+          "title": "Simpler, Faster, Alternative to Nix",
+          "titleZh": "更简单、更快、Nix 的替代方案",
+          "link": "https://namios.dev/#",
+          "summary": "Article URL: https://namios.dev/#\n\n Comments URL: https://news.ycombinator.com/item?id=51060641\n\n Points: 339\n\n # Comments: 173",
+          "summaryZh": "文章网址：https://namios.dev/#\n\n 评论网址：https://news.ycombinator.com/item?id=51060641\n\n 积分：339\n\n # 评论: 173",
+          "publishedAt": "2026-12-26T13:08:10.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51060641",
+          "author": "kunnbb"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51059804",
+          "title": "London's facial recognition cameras blur the lines between security and privacy",
+          "titleZh": "伦敦的面部识别摄像头模糊了安全和隐私之间的界限",
+          "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+          "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr\n\n Comments URL: https://news.ycombinator.com/item?id=51059804\n\n Points: 144\n\n # Comments: 160",
+          "summaryZh": "文章网址：https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr\n\n 评论网址：https://news.ycombinator.com/item?id=51059804\n\n 积分：144\n\n # 评论: 160",
+          "publishedAt": "2026-12-26T11:10:31.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51059804",
+          "author": "cisc"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51059526",
+          "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+          "titleZh": "显示 HN：家庭助理触摸屏 – esphome / lvgl",
+          "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+          "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?\n\n Comments URL: https://news.ycombinator.com/item?id=51059526\n\n Points: 232\n\n # Comments: 64",
+          "summaryZh": "迄今为止为家庭助理配置触摸屏的最佳解决方案 - 简单而美观！有人会推荐另一种解决方案吗？\n\n 评论网址：https://news.ycombinator.com/item?id=51059526\n\n 积分：232\n\n # 评论: 64",
+          "publishedAt": "2026-12-26T10:26:18.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51059526",
+          "author": "tuct"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51058779",
+          "title": "Moonotype: A font that runs Lua",
+          "titleZh": "Moonotype：运行Lua的字体",
+          "link": "https://moonotype.jross.dev/",
+          "summary": "Article URL: https://moonotype.jross.dev/\n\n Comments URL: https://news.ycombinator.com/item?id=51058779\n\n Points: 89\n\n # Comments: 17",
+          "summaryZh": "文章网址：https://moonotype.jross.dev/\n\n 评论网址：https://news.ycombinator.com/item?id=51058779\n\n 积分：89\n\n # 评论: 17",
+          "publishedAt": "2026-12-26T08:22:22.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51058779",
+          "author": "namjh"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51057952",
+          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+          "titleZh": "在亚里士多德教亚历山大大帝的学校发现的卵石马赛克",
+          "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+          "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/\n\n Comments URL: https://news.ycombinator.com/item?id=51057952\n\n Points: 188\n\n # Comments: 49",
+          "summaryZh": "文章网址：https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/\n\n 评论网址：https://news.ycombinator.com/item?id=51057952\n\n 积分：188\n\n # 评论: 49",
+          "publishedAt": "2026-12-26T06:07:48.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51057952",
+          "author": "geox"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "title": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "home": "https://arxiv.org/list/cs.AI/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-27T03:54:03.606Z",
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "title": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "home": "https://arxiv.org/list/cs.LG/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-27T03:54:04.017Z",
+      "count": 0,
+      "items": []
+    }
+  ]
+}
