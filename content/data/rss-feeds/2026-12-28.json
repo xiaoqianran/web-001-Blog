@@ -1,0 +1,266 @@
+{
+  "source": "content/feeds.json",
+  "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-28T04:20:35.384Z",
+  "date": "2026-12-28",
+  "feedCount": 3,
+  "itemCount": 20,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "errors": [],
+  "feeds": [
+    {
+      "id": "hacker-news",
+      "title": "Hacker News",
+      "url": "https://hnrss.org/frontpage",
+      "home": "https://news.ycombinator.com/",
+      "group": "community",
+      "fetchedAt": "2026-12-28T04:20:23.375Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=51081274",
+          "title": "Show HN: Multiplayer ADE for Teams Alignment",
+          "titleZh": "Show HN：用于团队调整的多人 ADE",
+          "link": "https://chord.xerus.ai",
+          "summary": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc. Founders coming from tech background how you handled sales and marketing without getting a co-founder. Or I also don't mind a co-founder but I wasn't able to find a suitable match in my circle. I want tips on how to get my first customer and possible feedback on the app.\n\n Comments URL: https://news.ycombinator.com/item?id=51081274\n\n Points: 6\n\n # Comments: 1",
+          "summaryZh": "我最近构建了 Chord [ https://chord.xerus.ai/ ]，它是一个多人 ADE，供团队在代理构建之前首先对齐。我将其作为一个业余爱好项目构建，以帮助我的团队在代理会话中进行协作并并行工作。我已经完成了 MVP，我想我可以开始向客户进行试点。但来自工程背景的我很难从事销售、营销、GTM 等工作。来自技术背景的创始人如何在没有联合创始人的情况下处理销售和营销。或者我也不介意联合创始人，但我无法在我的圈子中找到合适的匹配者。我想要有关如何获得第一个客户的提示以及有关该应用程序的可能反馈。\n\n 评论网址：https://news.ycombinator.com/item?id=51081274\n\n 积分：6\n\n # 评论: 1",
+          "publishedAt": "2026-12-28T03:23:34.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51081274",
+          "author": "raghav0610"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51081228",
+          "title": "Ask HN: Why don't tech workers have a strong union?",
+          "titleZh": "问 HN：为什么技术工人没有一个强大的工会？",
+          "link": "https://news.ycombinator.com/item?id=51081228",
+          "summary": "It's always something I've been super curious about. How has the industry been so successful at preventing one?\n\n Comments URL: https://news.ycombinator.com/item?id=51081228\n\n Points: 15\n\n # Comments: 22",
+          "summaryZh": "这一直是我非常好奇的事情。该行业如何如此成功地预防这一问题？\n\n 评论网址：https://news.ycombinator.com/item?id=51081228\n\n 积分：15\n\n # 评论: 22",
+          "publishedAt": "2026-12-28T03:17:33.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51081228",
+          "author": "0x0000F8"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51081082",
+          "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+          "titleZh": "Claude Desktop for Windows 设备检查：Umber Finch 的分析",
+          "link": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+          "summary": "Article URL: https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md\n\n Comments URL: https://news.ycombinator.com/item?id=51081082\n\n Points: 14\n\n # Comments: 3",
+          "summaryZh": "文章网址：https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md\n\n 评论网址：https://news.ycombinator.com/item?id=51081082\n\n 积分：14\n\n # 评论: 3",
+          "publishedAt": "2026-12-28T03:00:08.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51081082",
+          "author": "mikekaeding"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51081074",
+          "title": "Writing Leads to Thinking (and Not the Other Way Around)",
+          "titleZh": "写作引发思考（而不是相反）",
+          "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+          "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/\n\n Comments URL: https://news.ycombinator.com/item?id=51081074\n\n Points: 18\n\n # Comments: 2",
+          "summaryZh": "文章网址：https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/\n\n 评论网址：https://news.ycombinator.com/item?id=51081074\n\n 积分：18\n\n # 评论: 2",
+          "publishedAt": "2026-12-28T02:59:06.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51081074",
+          "author": "pavel_lishin"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51080911",
+          "title": "My Little Software Factory",
+          "titleZh": "我的小软件工厂",
+          "link": "https://obryant.dev/p/little-software-factory/",
+          "summary": "Article URL: https://obryant.dev/p/little-software-factory/\n\n Comments URL: https://news.ycombinator.com/item?id=51080911\n\n Points: 10\n\n # Comments: 1",
+          "summaryZh": "文章网址：https://obryant.dev/p/little-software-factory/\n\n 评论网址：https://news.ycombinator.com/item?id=51080911\n\n 积分：10\n\n # 评论: 1",
+          "publishedAt": "2026-12-28T02:42:00.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51080911",
+          "author": "jacobobryant"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51080837",
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "titleZh": "人类工程师确认在 Claude Desktop 中放置了木马",
+          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657\n\n Comments URL: https://news.ycombinator.com/item?id=51080837\n\n Points: 345\n\n # Comments: 102",
+          "summaryZh": "文章网址：https://twitter.com/addyosmani/status/2137276318526148657\n\n 评论网址：https://news.ycombinator.com/item?id=51080837\n\n 积分：345\n\n # 评论: 102",
+          "publishedAt": "2026-12-28T02:32:15.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51080837",
+          "author": "stefan_"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51080492",
+          "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+          "titleZh": "研究人员使用 RH 精益形式化来超越 Qwens 的数学能力",
+          "link": "https://arxiv.org/abs/2612.32252",
+          "summary": "Article URL: https://arxiv.org/abs/2612.32252\n\n Comments URL: https://news.ycombinator.com/item?id=51080492\n\n Points: 33\n\n # Comments: 20",
+          "summaryZh": "文章网址：https://arxiv.org/abs/2612.32252\n\n 评论网址：https://news.ycombinator.com/item?id=51080492\n\n 积分：33\n\n # 评论: 20",
+          "publishedAt": "2026-12-28T01:49:16.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51080492",
+          "author": "kakedadaba"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51080118",
+          "title": "Why people don't use RSS readers",
+          "titleZh": "为什么人们不使用 RSS 阅读器",
+          "link": "https://dynomight.net/feed-readers/",
+          "summary": "Article URL: https://dynomight.net/feed-readers/\n\n Comments URL: https://news.ycombinator.com/item?id=51080118\n\n Points: 41\n\n # Comments: 26",
+          "summaryZh": "文章网址：https://dynomight.net/feed-readers/\n\n 评论网址：https://news.ycombinator.com/item?id=51080118\n\n 积分：41\n\n # 评论: 26",
+          "publishedAt": "2026-12-28T01:08:01.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51080118",
+          "author": "Curiositry"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51080048",
+          "title": "M4 Max on Linux: up to 2.8× the battery life",
+          "titleZh": "Linux 上的 M4 Max：电池寿命延长至 2.8 倍",
+          "link": "https://axxzywastaken.github.io/aurora-feed/",
+          "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/\n\n Comments URL: https://news.ycombinator.com/item?id=51080048\n\n Points: 249\n\n # Comments: 112",
+          "summaryZh": "文章网址：https://axxzywataken.github.io/aurora-feed/\n\n 评论网址：https://news.ycombinator.com/item?id=51080048\n\n 积分：249\n\n # 评论: 112",
+          "publishedAt": "2026-12-28T00:56:44.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51080048",
+          "author": "cwaffles"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51079983",
+          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "titleZh": "Ansible Galaxy 宕机超过 24 小时，预计无法恢复",
+          "link": "https://status.ansible.community",
+          "summary": "Article URL: https://status.ansible.community\n\n Comments URL: https://news.ycombinator.com/item?id=51079983\n\n Points: 93\n\n # Comments: 36",
+          "summaryZh": "文章网址：https://status.ansible.community\n\n 评论网址：https://news.ycombinator.com/item?id=51079983\n\n 积分：93\n\n # 评论: 36",
+          "publishedAt": "2026-12-28T00:46:43.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51079983",
+          "author": "geerlingguy"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51079811",
+          "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+          "titleZh": "通过任意代码执行在《超级马里奥兄弟》中运行神经网络",
+          "link": "https://echo.ls/smb1-ace/",
+          "summary": "Article URL: https://echo.ls/smb1-ace/\n\n Comments URL: https://news.ycombinator.com/item?id=51079811\n\n Points: 51\n\n # Comments: 13",
+          "summaryZh": "文章网址：https://echo.ls/smb1-ace/\n\n 评论网址：https://news.ycombinator.com/item?id=51079811\n\n 积分：51\n\n # 评论: 13",
+          "publishedAt": "2026-12-28T00:21:13.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51079811",
+          "author": "maplet"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51079804",
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "titleZh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/\n\n Comments URL: https://news.ycombinator.com/item?id=51079804\n\n Points: 62\n\n # Comments: 32",
+          "summaryZh": "文章网址：https://royalsociety.org/opinions/2026/12/ai-in-2050- Three-obsessions-and-a-utopia/\n\n 评论网址：https://news.ycombinator.com/item?id=51079804\n\n 积分：62\n\n # 评论: 32",
+          "publishedAt": "2026-12-28T00:19:36.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51079804",
+          "author": "andsoitis"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51079145",
+          "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "titleZh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+          "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+          "summary": "Article URL: https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/\n\n Comments URL: https://news.ycombinator.com/item?id=51079145\n\n Points: 33\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/\n\n 评论网址：https://news.ycombinator.com/item?id=51079145\n\n 积分：33\n\n # 评论: 0",
+          "publishedAt": "2026-12-27T22:55:25.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51079145",
+          "author": "runtimenotes"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51076992",
+          "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+          "titleZh": "多媒体专利：MPEG-1、MPEG-2 和 MPEG-4 Visual",
+          "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+          "summary": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/\n\n Comments URL: https://news.ycombinator.com/item?id=51076992\n\n Points: 67\n\n # Comments: 15",
+          "summaryZh": "文章网址：https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/\n\n 评论网址：https://news.ycombinator.com/item?id=51076992\n\n 积分：67\n\n # 评论: 15",
+          "publishedAt": "2026-12-27T19:02:55.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51076992",
+          "author": "todsacerdoti"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51076855",
+          "title": "New stool test detects 90% of colorectal cancer cases",
+          "titleZh": "新粪便检测可检测出 90% 的结直肠癌病例",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+          "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm\n\n Comments URL: https://news.ycombinator.com/item?id=51076855\n\n Points: 329\n\n # Comments: 129",
+          "summaryZh": "文章网址：https://www.sciencedaily.com/releases/2026/12/261220230524.htm\n\n 评论网址：https://news.ycombinator.com/item?id=51076855\n\n 积分：329\n\n # 评论：129",
+          "publishedAt": "2026-12-27T18:46:34.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51076855",
+          "author": "brandonb"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51075712",
+          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "titleZh": "JSON Huang：一种在 GPU 上解析 JSON 的算法",
+          "link": "http://chunkofcoal.com/posts/gpu-json/",
+          "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/\n\n Comments URL: https://news.ycombinator.com/item?id=51075712\n\n Points: 506\n\n # Comments: 92",
+          "summaryZh": "文章网址：http://chunkofcoal.com/posts/gpu-json/\n\n 评论网址：https://news.ycombinator.com/item?id=51075712\n\n 积分：506\n\n #评论：92",
+          "publishedAt": "2026-12-27T16:51:00.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51075712",
+          "author": "matthewmatthew"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51075346",
+          "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+          "titleZh": "Jucheware：朝鲜 IT 工人的日常软件 [视频]",
+          "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+          "summary": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers\n\n Comments URL: https://news.ycombinator.com/item?id=51075346\n\n Points: 84\n\n # Comments: 14",
+          "summaryZh": "文章网址：https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers\n\n 评论网址：https://news.ycombinator.com/item?id=51075346\n\n 积分：84\n\n # 评论: 14",
+          "publishedAt": "2026-12-27T16:16:26.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51075346",
+          "author": "freelaptops"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51074580",
+          "title": "Model_Citizens: 40th Chaos Communication Congress",
+          "titleZh": "Model_Citizens：第 40 届混沌通信大会",
+          "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+          "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html\n\n Comments URL: https://news.ycombinator.com/item?id=51074580\n\n Points: 237\n\n # Comments: 111",
+          "summaryZh": "文章网址：https://events.ccc.de/congress/2026/infos/startpage.html\n\n 评论网址：https://news.ycombinator.com/item?id=51074580\n\n 积分：237\n\n # 评论: 111",
+          "publishedAt": "2026-12-27T15:05:27.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51074580",
+          "author": "sebastian_z"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51074546",
+          "title": "Pulling up the ladder, locking down the future",
+          "titleZh": "拉起梯子，锁定未来",
+          "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+          "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/\n\n Comments URL: https://news.ycombinator.com/item?id=51074546\n\n Points: 1210\n\n # Comments: 546",
+          "summaryZh": "文章网址：https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/\n\n 评论网址：https://news.ycombinator.com/item?id=51074546\n\n 积分：1210\n\n # 评论: 546",
+          "publishedAt": "2026-12-27T15:02:38.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51074546",
+          "author": "joshstrange"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51073734",
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+          "titleZh": "Tinyapps.org：适用于 Windows 和 Mac 的 <1.44MB 软件目录",
+          "link": "https://tinyapps.org/",
+          "summary": "Article URL: https://tinyapps.org/\n\n Comments URL: https://news.ycombinator.com/item?id=51073734\n\n Points: 351\n\n # Comments: 74",
+          "summaryZh": "文章网址：https://tinyapps.org/\n\n 评论网址：https://news.ycombinator.com/item?id=51073734\n\n 积分：351\n\n # 评论: 74",
+          "publishedAt": "2026-12-27T13:45:12.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51073734",
+          "author": "_mpn_"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "title": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "home": "https://arxiv.org/list/cs.AI/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-28T04:20:23.850Z",
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "title": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "home": "https://arxiv.org/list/cs.LG/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-28T04:20:24.268Z",
+      "count": 0,
+      "items": []
+    }
+  ]
+}
