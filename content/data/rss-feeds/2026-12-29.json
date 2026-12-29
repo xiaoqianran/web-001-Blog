@@ -1,0 +1,266 @@
+{
+  "source": "content/feeds.json",
+  "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-29T01:25:48.699Z",
+  "date": "2026-12-29",
+  "feedCount": 3,
+  "itemCount": 20,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "errors": [],
+  "feeds": [
+    {
+      "id": "hacker-news",
+      "title": "Hacker News",
+      "url": "https://hnrss.org/frontpage",
+      "home": "https://news.ycombinator.com/",
+      "group": "community",
+      "fetchedAt": "2026-12-29T01:25:34.767Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=51097345",
+          "title": "Springer Nature websites offline for days after cyberattack",
+          "titleZh": "施普林格自然网站在网络攻击后离线数天",
+          "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+          "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack\n\n Comments URL: https://news.ycombinator.com/item?id=51097345\n\n Points: 8\n\n # Comments: 1",
+          "summaryZh": "文章网址：https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack\n\n 评论网址：https://news.ycombinator.com/item?id=51097345\n\n 积分：8\n\n # 评论: 1",
+          "publishedAt": "2026-12-29T01:05:50.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51097345",
+          "author": "1659447091"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51096845",
+          "title": "Inference Cooperative",
+          "titleZh": "推理合作社",
+          "link": "https://inference.coop/",
+          "summary": "Article URL: https://inference.coop/\n\n Comments URL: https://news.ycombinator.com/item?id=51096845\n\n Points: 15\n\n # Comments: 2",
+          "summaryZh": "文章网址：https://inference.coop/\n\n 评论网址：https://news.ycombinator.com/item?id=51096845\n\n 积分：15\n\n # 评论: 2",
+          "publishedAt": "2026-12-29T00:18:46.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51096845",
+          "author": "jruohonen"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51096046",
+          "title": "Progress in the slow removal of high memory",
+          "titleZh": "慢速清除高内存的进展",
+          "link": "https://lwn.net/Articles/1111617/",
+          "summary": "Article URL: https://lwn.net/Articles/1111617/\n\n Comments URL: https://news.ycombinator.com/item?id=51096046\n\n Points: 14\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://lwn.net/Articles/1111617/\n\n 评论网址：https://news.ycombinator.com/item?id=51096046\n\n 积分：14\n\n # 评论: 0",
+          "publishedAt": "2026-12-28T23:09:32.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51096046",
+          "author": "Jimmc414"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51095595",
+          "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+          "titleZh": "古巴罢工前 YES 买家的新 Polymarket 账户增加了两倍，达到 32.5%",
+          "link": "https://www.petervijeh.com/projects/cuba-strike",
+          "summary": "Article URL: https://www.petervijeh.com/projects/cuba-strike\n\n Comments URL: https://news.ycombinator.com/item?id=51095595\n\n Points: 142\n\n # Comments: 57",
+          "summaryZh": "文章网址：https://www.petervijeh.com/projects/cuba-strike\n\n 评论网址：https://news.ycombinator.com/item?id=51095595\n\n 积分：142\n\n # 评论: 57",
+          "publishedAt": "2026-12-28T22:35:04.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51095595",
+          "author": "p-s-v"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51095482",
+          "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
+          "titleZh": "中央情报局在古巴的秘密剧本：“Amtrunk”先例",
+          "link": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+          "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent\n\n Comments URL: https://news.ycombinator.com/item?id=51095482\n\n Points: 56\n\n # Comments: 44",
+          "summaryZh": "文章网址：https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent\n\n 评论网址：https://news.ycombinator.com/item?id=51095482\n\n 积分：56\n\n # 评论: 44",
+          "publishedAt": "2026-12-28T22:25:55.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51095482",
+          "author": "Jimmc414"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51095312",
+          "title": "The recovery of the Morris Worm's original source code, after 38 years",
+          "titleZh": "38 年后恢复莫里斯蠕虫原始源代码",
+          "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+          "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm\n\n Comments URL: https://news.ycombinator.com/item?id=51095312\n\n Points: 63\n\n # Comments: 14",
+          "summaryZh": "文章网址：https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm\n\n 评论网址：https://news.ycombinator.com/item?id=51095312\n\n 积分：63\n\n # 评论: 14",
+          "publishedAt": "2026-12-28T22:13:22.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51095312",
+          "author": "WaluigiBSOD"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51095170",
+          "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+          "titleZh": "以烤肉串的价格突破 AES：DIY 侧通道功耗分析 [视频]",
+          "link": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+          "summary": "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer\n\n Comments URL: https://news.ycombinator.com/item?id=51095170\n\n Points: 19\n\n # Comments: 0",
+          "summaryZh": "文章网址：https://media.ccc.de/v/40c3-2800-writing-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer\n\n 评论网址：https://news.ycombinator.com/item?id=51095170\n\n 积分：19\n\n # 评论: 0",
+          "publishedAt": "2026-12-28T22:04:21.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51095170",
+          "author": "dverlaeckt80"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51094636",
+          "title": "Show HN: Stem Fission, a new music source separation model",
+          "titleZh": "Show HN：Stem Fission，一种新的音乐源分离模型",
+          "link": "https://github.com/facebookresearch/stem-fission",
+          "summary": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now. Stem Fission achieves a new state-of-the-art result on the MUSDB18-HQ benchmark. But the result I'm personally most excited about is from our blind listening test. We collected hundreds of ratings from human listeners on the quality of vocal stems, and people rated the outputs of our model just as highly as the ground truth stems (and much higher than prior models). We recently published a research paper on this, and now we’re extremely happy to be open sourcing the weights + inference code under the MIT license! I'd love to hear what you think, what you end up using it for, and if it falls short of other models for anything. Happy to answer questions! Paper: https://arxiv.org/abs/2612.27694\nGitHub: https://github.com/facebookresearch/stem-fission\nHugging Face: https://huggingface.co/facebook/stem-fission\n\n Comments URL: https://news.ycombinator.com/item?id=51094636\n\n Points: 52\n\n # Comments: 12",
+          "summaryZh": "大家好！我是 Reuben，我领导的团队开发了 Stem Fission，一种新的音乐源分离模型。它需要一首歌曲并分离出其中的人声/鼓/贝斯/其他乐器。你们中的一些人可能还记得 Demucs，这是 Meta 之前发布的分离模型（尽管是由不同的团队制作的）。自该文章发布以来，该领域已经取得了很大进步，我们努力看看现在可以将质量边界推到什么程度。 Stem Fission 在 MUSDB18-HQ 基准测试中取得了新的最先进结果。但我个人最兴奋的结果来自我们的盲听测试。我们收集了数百个人类听众对声乐质量的评分，人们对我们模型的输出的评价与地面实况声干一样高（并且比之前的模型高得多）。我们最近发表了一篇关于此的研究论文，现在我们非常高兴能够在 MIT 许可下开源权重 + 推理代码！我很想听听您的想法，您最终使用它的用途，以及它是否在某些方面与其他型号有差距。很高兴回答问题！论文：https://arxiv.org/abs/2612.27694\nGitHub：https://github.com/facebookresearch/stem-fission\n拥抱脸：https://huggingface.co/facebook/stem-fission\n\n 评论网址：https://news.ycombinator.com/item?id=51094636\n\n 积分：52\n\n # 评论: 12",
+          "publishedAt": "2026-12-28T21:28:47.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51094636",
+          "author": "Reubend"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093899",
+          "title": "Fraude – Anthropic Wall of Shame",
+          "titleZh": "欺诈——人为耻辱之墙",
+          "link": "https://edison-land.github.io/fraude/?lang=en",
+          "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en\n\n Comments URL: https://news.ycombinator.com/item?id=51093899\n\n Points: 383\n\n # Comments: 78",
+          "summaryZh": "文章网址：https://edison-land.github.io/fraude/?lang=en\n\n 评论网址：https://news.ycombinator.com/item?id=51093899\n\n 积分：383\n\n # 评论: 78",
+          "publishedAt": "2026-12-28T20:39:57.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093899",
+          "author": "hdjY28"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093891",
+          "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+          "titleZh": "监管机构将六旗过山车造成的脑损伤归咎于乘客",
+          "link": "https://lamaterial.com/p/x2-six-flags-investigation",
+          "summary": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation\n\n Comments URL: https://news.ycombinator.com/item?id=51093891\n\n Points: 111\n\n # Comments: 32",
+          "summaryZh": "文章网址：https://lamaterial.com/p/x2-six-flags-investigation\n\n 评论网址：https://news.ycombinator.com/item?id=51093891\n\n 积分：111\n\n # 评论: 32",
+          "publishedAt": "2026-12-28T20:39:24.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093891",
+          "author": "Jimmc414"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093851",
+          "title": "Check if Claude's trojan ran on your device",
+          "titleZh": "检查您的设备上是否运行了克劳德木马",
+          "link": "https://github.com/LayoutXML/Umber-Finch-check",
+          "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check\n\n Comments URL: https://news.ycombinator.com/item?id=51093851\n\n Points: 655\n\n # Comments: 217",
+          "summaryZh": "文章网址：https://github.com/LayoutXML/Umber-Finch-check\n\n 评论网址：https://news.ycombinator.com/item?id=51093851\n\n 积分：655\n\n # 评论: 217",
+          "publishedAt": "2026-12-28T20:36:56.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093851",
+          "author": "prototo3"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093845",
+          "title": "Beyond the Git bottleneck: scaling Git on any server",
+          "titleZh": "超越 Git 瓶颈：在任何服务器上扩展 Git",
+          "link": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+          "summary": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck\n\n Comments URL: https://news.ycombinator.com/item?id=51093845\n\n Points: 46\n\n # Comments: 9",
+          "summaryZh": "文章网址：https://www.source.dev/journal/beyond-the-git-bottleneck\n\n 评论网址：https://news.ycombinator.com/item?id=51093845\n\n 积分：46\n\n # 评论: 9",
+          "publishedAt": "2026-12-28T20:36:38.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093845",
+          "author": "javierhonduco"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093837",
+          "title": "Time to DeClaude",
+          "titleZh": "德克洛德时间",
+          "link": "https://de-claude.net/",
+          "summary": "Article URL: https://de-claude.net/\n\n Comments URL: https://news.ycombinator.com/item?id=51093837\n\n Points: 1146\n\n # Comments: 234",
+          "summaryZh": "文章网址：https://de-claude.net/\n\n 评论网址：https://news.ycombinator.com/item?id=51093837\n\n 积分：1146\n\n # 评论：234",
+          "publishedAt": "2026-12-28T20:36:07.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093837",
+          "author": "hdjY28"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093827",
+          "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+          "titleZh": "Show HN：学习游艇船员和船长 - 理论和 3D 模拟练习",
+          "link": "https://yacht-simulator.up.railway.app",
+          "summary": "Article URL: https://yacht-simulator.up.railway.app\n\n Comments URL: https://news.ycombinator.com/item?id=51093827\n\n Points: 59\n\n # Comments: 10",
+          "summaryZh": "文章网址：https://yacht-simulator.up.railway.app\n\n 评论网址：https://news.ycombinator.com/item?id=51093827\n\n 积分：59\n\n # 评论: 10",
+          "publishedAt": "2026-12-28T20:35:37.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093827",
+          "author": "Tomasmillar"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093501",
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "titleZh": "由于缺乏资金，Linux 手册页不再维护",
+          "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+          "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/\n\n Comments URL: https://news.ycombinator.com/item?id=51093501\n\n Points: 584\n\n # Comments: 288",
+          "summaryZh": "文章网址：https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/\n\n 评论网址：https://news.ycombinator.com/item?id=51093501\n\n 积分：584\n\n # 评论：288",
+          "publishedAt": "2026-12-28T20:16:25.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093501",
+          "author": "LawnGnome"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093486",
+          "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+          "titleZh": "OWASP LLM v2.0 和 NIST AI 600-1 供应商采购套件和 CLI",
+          "link": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+          "summary": "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist\n\n Comments URL: https://news.ycombinator.com/item?id=51093486\n\n Points: 29\n\n # Comments: 1",
+          "summaryZh": "文章网址：https://github.com/Aligned-Institute/owasp-llm-procurement-checklist\n\n 评论网址：https://news.ycombinator.com/item?id=51093486\n\n 积分：29\n\n # 评论: 1",
+          "publishedAt": "2026-12-28T20:15:36.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093486",
+          "author": "alignedinstitut"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093131",
+          "title": "The Mind of a DeepSeek Engineer",
+          "titleZh": "DeepSeek 工程师的思维",
+          "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer\n\n Comments URL: https://news.ycombinator.com/item?id=51093131\n\n Points: 270\n\n # Comments: 148",
+          "summaryZh": "文章网址：https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer\n\n 评论网址：https://news.ycombinator.com/item?id=51093131\n\n 积分：270\n\n # 评论: 148",
+          "publishedAt": "2026-12-28T19:51:59.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093131",
+          "author": "airhangerf15"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093092",
+          "title": "Old cRPGs on a Cheap Plastic Handheld",
+          "titleZh": "廉价塑料手持设备上的旧 cRPG",
+          "link": "https://max.engineer/miyoo-flip-crpgs",
+          "summary": "Article URL: https://max.engineer/miyoo-flip-crpgs\n\n Comments URL: https://news.ycombinator.com/item?id=51093092\n\n Points: 84\n\n # Comments: 27",
+          "summaryZh": "文章网址：https://max.engineer/miyoo-flip-crpgs\n\n 评论网址：https://news.ycombinator.com/item?id=51093092\n\n 积分：84\n\n # 评论: 27",
+          "publishedAt": "2026-12-28T19:48:43.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51093092",
+          "author": "hakunin"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51092981",
+          "title": "What will enter the public domain in 2027?",
+          "titleZh": "2027 年什么将进入公共领域？",
+          "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+          "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/\n\n Comments URL: https://news.ycombinator.com/item?id=51092981\n\n Points: 275\n\n # Comments: 81",
+          "summaryZh": "文章网址：https://publicdomainreview.org/features/entering-the-public-domain/2027/\n\n 评论网址：https://news.ycombinator.com/item?id=51092981\n\n 积分：275\n\n # 评论: 81",
+          "publishedAt": "2026-12-28T19:39:32.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51092981",
+          "author": "ChrisArchitect"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51092939",
+          "title": "Mosquito biting preferences at a large music festival",
+          "titleZh": "大型音乐节上的蚊虫叮咬偏好",
+          "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+          "summary": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875\n\n Comments URL: https://news.ycombinator.com/item?id=51092939\n\n Points: 113\n\n # Comments: 65",
+          "summaryZh": "文章网址：https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875\n\n 评论网址：https://news.ycombinator.com/item?id=51092939\n\n 积分：113\n\n # 评论: 65",
+          "publishedAt": "2026-12-28T19:36:56.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51092939",
+          "author": "bookofjoe"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "title": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "home": "https://arxiv.org/list/cs.AI/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-29T01:25:35.195Z",
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "title": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "home": "https://arxiv.org/list/cs.LG/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-29T01:25:35.599Z",
+      "count": 0,
+      "items": []
+    }
+  ]
+}
