@@ -1,0 +1,598 @@
+{
+  "source": "content/feeds.json",
+  "attribution": "Aggregated headlines/summaries from third-party RSS/Atom feeds for navigation only. All rights belong to original publishers and authors. Chinese text is machine-translated.",
+  "fetchedAt": "2026-12-30T04:38:40.339Z",
+  "date": "2026-12-30",
+  "feedCount": 3,
+  "itemCount": 50,
+  "locale": {
+    "summaryDefault": "zh",
+    "translated": true
+  },
+  "errors": [],
+  "feeds": [
+    {
+      "id": "hacker-news",
+      "title": "Hacker News",
+      "url": "https://hnrss.org/frontpage",
+      "home": "https://news.ycombinator.com/",
+      "group": "community",
+      "fetchedAt": "2026-12-30T04:38:11.018Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "https://news.ycombinator.com/item?id=51113632",
+          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "titleZh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
+          "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\n\n Comments URL: https://news.ycombinator.com/item?id=51113632\n\n Points: 41\n\n # Comments: 40",
+          "summaryZh": "文章网址：https://soullessmusic.com/articles/biggest-ai-artists-december-2026\n\n 评论网址：https://news.ycombinator.com/item?id=51113632\n\n 积分：41\n\n # 评论: 40",
+          "publishedAt": "2026-12-30T02:47:06.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51113632",
+          "author": "graylien"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51113247",
+          "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+          "titleZh": "Show HN：VG – 用于 CPU 和 GPU 的异构并行语言",
+          "link": "https://github.com/Kaiyao-Ge/vg-api",
+          "summary": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don't need. VG is tring to make programmer just focus on algorithms, other questions like where needs sync and which datas should keep in VRAM, are more naturally to be answered by the complier. So VG attempt to clearly define parallel semantics to make complier knows what is the best way to organize data storage and execution process. Changing how a matrix is accessed, the compiler can re-evaluate its physical layout; breaking a single function into multiple functions, the compiler can re-combine the underlying computations; using computation results for rendering, the compiler can manage resource binding and sync; repeatedly calling the same function each loop, the compiler can determine which results can be reused. Writing CPU/GPU codes in one language is more like a \"Free gift\" now. Of course VG is still a long way from fully achieving this goal, sometimes it just perform closly to CUDA or Taichi, sometimes it's even slower. But I am still tring to balance the good habbit of coding an high performance computing, HPC shouldn't be such hard in codes.\n\n Comments URL: https://news.ycombinator.com/item?id=51113247\n\n Points: 9\n\n # Comments: 0",
+          "summaryZh": "你好，HN，我正在开发一种名为 VG 的新编程语言，我希望它能让用户轻松地编写 CPU 和 GPU 代码。一开始我只是被CG作业折磨着，因为我真的不喜欢GL在CPU和GPU之间传递数据的方式。我想要一种可以通过参数传递数据的语言，并且足够容易使用，至少比 vulkan 更容易。我确实认为现有的 GPU 编程模型总是要求用户确定他们不需要的东西。 VG试图让程序员只关注算法，其他问题，例如哪里需要同步以及哪些数据应该保留在VRAM中，更自然地由编译器来回答。因此VG试图清晰地定义并行语义，使编译器知道什么是组织数据存储和执行过程的最佳方式。改变矩阵的访问方式，编译器可以重新评估其物理布局；将单个函数分解为多个函数，编译器可以重新组合底层计算；使用计算结果进行渲染，编译器可以管理资源绑定和同步；每次循环重复调用相同的函数，编译器可以确定哪些结果可以重用。现在，用一种语言编写 CPU/GPU 代码更像是一种“免费礼物”。当然VG距离完全实现这个目标还有很长的路要走，有时它只是表现接近CUDA或Taichi，有时甚至更慢。但我仍然试图平衡编写高性能计算代码的好习惯，HPC 不应该这么难编写代码。\n\n 评论网址：https://news.ycombinator.com/item?id=51113247\n\n 积分：9\n\n # 评论: 0",
+          "publishedAt": "2026-12-30T02:00:08.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51113247",
+          "author": "virtualkyrie"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51112813",
+          "title": "ChatGPT is not your friend",
+          "titleZh": "ChatGPT 不是你的朋友",
+          "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+          "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\n\n Comments URL: https://news.ycombinator.com/item?id=51112813\n\n Points: 128\n\n # Comments: 138",
+          "summaryZh": "文章网址：http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\n\n 评论网址：https://news.ycombinator.com/item?id=51112813\n\n 积分：128\n\n # 评论: 138",
+          "publishedAt": "2026-12-30T01:09:28.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51112813",
+          "author": "ykgoon"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51111927",
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "titleZh": "祝 Krebsonsecurity.com 17 岁生日快乐",
+          "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/\n\n Comments URL: https://news.ycombinator.com/item?id=51111927\n\n Points: 190\n\n # Comments: 14",
+          "summaryZh": "文章网址：https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/\n\n 评论网址：https://news.ycombinator.com/item?id=51111927\n\n 积分：190\n\n # 评论: 14",
+          "publishedAt": "2026-12-29T23:33:38.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51111927",
+          "author": "notfried"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51110905",
+          "title": "Why is everyone making the same game?",
+          "titleZh": "为什么每个人都制作同样的游戏？",
+          "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+          "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/\n\n Comments URL: https://news.ycombinator.com/item?id=51110905\n\n Points: 396\n\n # Comments: 264",
+          "summaryZh": "文章网址：https://hkattelu.com/blog/why-is-everyone-making-the-same-game/\n\n 评论网址：https://news.ycombinator.com/item?id=51110905\n\n 积分：396\n\n # 评论: 264",
+          "publishedAt": "2026-12-29T22:09:08.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51110905",
+          "author": "chungusman"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51110347",
+          "title": "String operations are evil",
+          "titleZh": "字符串操作是邪恶的",
+          "link": "https://boppreh.com/strings",
+          "summary": "Article URL: https://boppreh.com/strings\n\n Comments URL: https://news.ycombinator.com/item?id=51110347\n\n Points: 114\n\n # Comments: 58",
+          "summaryZh": "文章网址：https://boppreh.com/strings\n\n 评论网址：https://news.ycombinator.com/item?id=51110347\n\n 积分：114\n\n # 评论: 58",
+          "publishedAt": "2026-12-29T21:29:12.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51110347",
+          "author": "BoppreH"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51109767",
+          "title": "Ask HN: Best short but information dense books?",
+          "titleZh": "问 HN：最好的简短但信息密集的书籍？",
+          "link": "https://news.ycombinator.com/item?id=51109767",
+          "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second”\n\n Comments URL: https://news.ycombinator.com/item?id=51109767\n\n Points: 399\n\n # Comments: 300",
+          "summaryZh": "例如，我发现一本非常棒的书叫做《生命的机械》，它基本上解释了蛋白质是如何制造的，以及许多不同的细胞机械/过程，大约 150 页，带有大量可视化效果。还有其他类似的书，信息密集但简短，而不仅仅是一本教科书吗？就像 karpathy 一样，“每秒尤里卡斯”很高\n\n 评论网址：https://news.ycombinator.com/item?id=51109767\n\n 积分：399\n\n # 评论：300",
+          "publishedAt": "2026-12-29T20:50:58.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51109767",
+          "author": "ex-aws-dude"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51109304",
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "titleZh": "ConfusedTCP：默认配置下的 Linux 远程内核内存损坏",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+          "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9\n\n Comments URL: https://news.ycombinator.com/item?id=51109304\n\n Points: 183\n\n # Comments: 31",
+          "summaryZh": "文章网址：https://www.openwall.com/lists/oss-security/2026/12/29/9\n\n 评论网址：https://news.ycombinator.com/item?id=51109304\n\n 积分：183\n\n # 评论: 31",
+          "publishedAt": "2026-12-29T20:17:47.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51109304",
+          "author": "agusnicco"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51109261",
+          "title": "5.4M Solar Panels",
+          "titleZh": "540万块太阳能电池板",
+          "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+          "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html\n\n Comments URL: https://news.ycombinator.com/item?id=51109261\n\n Points: 93\n\n # Comments: 39",
+          "summaryZh": "文章网址：https://tech.marksblogging.com/american-solar-farms-v3.html\n\n 评论网址：https://news.ycombinator.com/item?id=51109261\n\n 积分：93\n\n # 评论: 39",
+          "publishedAt": "2026-12-29T20:13:52.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51109261",
+          "author": "marklit"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51109070",
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "titleZh": "一个 26 年的 glibc bug 让你无需密码即可获得 root 权限",
+          "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation\n\n Comments URL: https://news.ycombinator.com/item?id=51109070\n\n Points: 871\n\n # Comments: 355",
+          "summaryZh": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation\n\n Comments URL: https://news.ycombinator.com/item?id=51109070\n\n Points: 871\n\n # Comments: 355",
+          "publishedAt": "2026-12-29T20:01:30.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51109070",
+          "author": "MrFinch"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51108394",
+          "title": "We have forgotten that privacy is a means, not a goal [video]",
+          "titleZh": "我们忘记了隐私是一种手段，而不是目标[视频]",
+          "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+          "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal\n\n Comments URL: https://news.ycombinator.com/item?id=51108394\n\n Points: 176\n\n # Comments: 90",
+          "summaryZh": "文章网址：https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal\n\n 评论网址：https://news.ycombinator.com/item?id=51108394\n\n 积分：176\n\n # 评论: 90",
+          "publishedAt": "2026-12-29T19:14:09.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51108394",
+          "author": "layer8"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51108351",
+          "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+          "titleZh": "Troomi：为孩子们提供“军事级安全”，实践中的零级安全",
+          "link": "https://pentester.ca/blog/troomi",
+          "summary": "Article URL: https://pentester.ca/blog/troomi\n\n Comments URL: https://news.ycombinator.com/item?id=51108351\n\n Points: 138\n\n # Comments: 49",
+          "summaryZh": "文章网址：https://pentester.ca/blog/troomi\n\n 评论网址：https://news.ycombinator.com/item?id=51108351\n\n 积分：138\n\n # 评论: 49",
+          "publishedAt": "2026-12-29T19:11:52.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51108351",
+          "author": "usdogu"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51106701",
+          "title": "TexFont: A font that typesets LaTeX",
+          "titleZh": "TexFont：一种排版 LaTeX 的字体",
+          "link": "https://theblazehen.github.io/texfont/",
+          "summary": "Article URL: https://theblazehen.github.io/texfont/\n\n Comments URL: https://news.ycombinator.com/item?id=51106701\n\n Points: 74\n\n # Comments: 12",
+          "summaryZh": "文章网址：https://theblazehen.github.io/texfont/\n\n 评论网址：https://news.ycombinator.com/item?id=51106701\n\n 积分：74\n\n # 评论: 12",
+          "publishedAt": "2026-12-29T17:13:12.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51106701",
+          "author": "behnamoh"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51106581",
+          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "titleZh": "二维码背后的日本工程师从与父亲的围棋棋盘游戏中汲取灵感",
+          "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+          "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c\n\n Comments URL: https://news.ycombinator.com/item?id=51106581\n\n Points: 225\n\n # Comments: 27",
+          "summaryZh": "文章网址：https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c\n\n 评论网址：https://news.ycombinator.com/item?id=51106581\n\n 积分：225\n\n # 评论: 27",
+          "publishedAt": "2026-12-29T17:06:32.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51106581",
+          "author": "giuliomagnifico"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51106419",
+          "title": "Europe's Electricity, Live",
+          "titleZh": "欧洲的电力，实时",
+          "link": "https://380kv.eu/",
+          "summary": "Article URL: https://380kv.eu/\n\n Comments URL: https://news.ycombinator.com/item?id=51106419\n\n Points: 627\n\n # Comments: 255",
+          "summaryZh": "文章网址：https://380kv.eu/\n\n 评论网址：https://news.ycombinator.com/item?id=51106419\n\n 积分：627\n\n # 评论：255",
+          "publishedAt": "2026-12-29T16:56:17.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51106419",
+          "author": "plurby"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51106023",
+          "title": "Small, quirky, needy: building language models from scratch [video]",
+          "titleZh": "小、古怪、需要：从头开始构建语言模型 [视频]",
+          "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch\n\n Comments URL: https://news.ycombinator.com/item?id=51106023\n\n Points: 248\n\n # Comments: 27",
+          "summaryZh": "文章网址：https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch\n\n 评论网址：https://news.ycombinator.com/item?id=51106023\n\n 积分：248\n\n # 评论: 27",
+          "publishedAt": "2026-12-29T16:30:26.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51106023",
+          "author": "freelaptops"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51105330",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "titleZh": "Marlin-4B、2.6 GB 模型以 115T/s 击败 Mistral 24B 和 Gemma 12B",
+          "link": "https://github.com/simeronAI/marlin",
+          "summary": "Article URL: https://github.com/simeronAI/marlin\n\n Comments URL: https://news.ycombinator.com/item?id=51105330\n\n Points: 477\n\n # Comments: 123",
+          "summaryZh": "文章网址：https://github.com/simeronAI/marlin\n\n 评论网址：https://news.ycombinator.com/item?id=51105330\n\n 积分：477\n\n # 评论: 123",
+          "publishedAt": "2026-12-29T15:45:09.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51105330",
+          "author": "CostasSarantino"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51105149",
+          "title": "The next wave of software innovation will come from removing layers",
+          "titleZh": "下一波软件创新将来自于层层剥离",
+          "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+          "summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers\n\n Comments URL: https://news.ycombinator.com/item?id=51105149\n\n Points: 162\n\n # Comments: 78",
+          "summaryZh": "文章网址：https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers\n\n 评论网址：https://news.ycombinator.com/item?id=51105149\n\n 积分：162\n\n # 评论: 78",
+          "publishedAt": "2026-12-29T15:33:56.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51105149",
+          "author": "theanonymousone"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51104864",
+          "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+          "titleZh": "Show HN：Windows 3.1 移植到 WebAssembly，无需模拟器或 VM",
+          "link": "https://john-leitch.github.io/win31.html",
+          "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire.\n\n Comments URL: https://news.ycombinator.com/item?id=51104864\n\n Points: 111\n\n # Comments: 59",
+          "summaryZh": "这是 Windows 3.1 到 WebAssembly 的端口。没有仿真或虚拟机。好吧，除了 WASM VM，但你明白我的意思了。这是一个相当完整的移植，由 Opus 5.6 完成。应用程序、声音、打印、串行通信等大部分都可以工作。它的边缘仍然很粗糙，所以不要在生产中使用它，但它对于纸牌游戏很有用。\n\n 评论网址：https://news.ycombinator.com/item?id=51104864\n\n 积分：111\n\n # 评论: 59",
+          "publishedAt": "2026-12-29T15:16:26.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51104864",
+          "author": "JohnLeitch"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51104263",
+          "title": "1700 rave tapes uploaded to the Internet Archive",
+          "titleZh": "1700 盘狂欢磁带已上传至互联网档案馆",
+          "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+          "summary": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html\n\n Comments URL: https://news.ycombinator.com/item?id=51104263\n\n Points: 408\n\n # Comments: 131",
+          "summaryZh": "文章网址：https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html\n\n 评论网址：https://news.ycombinator.com/item?id=51104263\n\n 积分：408\n\n # 评论: 131",
+          "publishedAt": "2026-12-29T14:34:50.000Z",
+          "comments": "https://news.ycombinator.com/item?id=51104263",
+          "author": "cainxinth"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "title": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "home": "https://arxiv.org/list/cs.AI/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-30T04:38:11.571Z",
+      "count": 15,
+      "items": [
+        {
+          "id": "oai:arXiv.org:2612.41482v1",
+          "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+          "titleZh": "ReBound：读出感知边界修剪，实现高效 Mamba 预填充",
+          "link": "https://arxiv.org/abs/2612.41482",
+          "summary": "arXiv:2612.41482v1 Announce Type: new\nAbstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\\Delta$, selective-update energy, and proximity to the final autoregressive readout, while a calibration-only KL sweep selects the earliest behaviorally safe pruning layer. At 10% FLOP reduction on Mamba-1 2.8B, ReBound reaches 68.0% average lm-evaluation-harness accuracy, only 0.62 points below baseline, and raises WikiText-103 continuation perplexity by only 0.61%. A complete seven-way score ablation shows that the full $\\Delta+E+P$ score is best, and calibration generalizes across architectures, with sharp safe-layer transitions at L44 for Mamba-1 2.8B and L52 for Mamba-2 2.7B. On five LongBench tasks, ReBound preserves long-context quality substantially better than $\\Delta$-only DTP on both architectures. Measured hardware performance at a separate, approximately 14.8% prefill-FLOP-reduction operating point gives $1.15\\times$ latency speedup and $1.157\\times$ throughput improvement; measured benefits depend on the batch size, sequence length, and pruning budget. These results show that Mamba token compression should preserve the final readout rather than rely on local token importance alone.",
+          "summaryZh": "arXiv:2612.41482v1 公告类型：新\n摘要：Mamba 语言模型使自回归解码变得高效，但预填充仍然通过每一层处理每个提示标记。我们提出了 ReBound，一种免训练的读出感知边界修剪方法，该方法以全长运行选定的 Mamba 层，然后在下游层之前删除影响较小的边界表示。其得分结合了通道均值 $\\Delta$、选择性更新能量以及接近最终自回归读数，而仅校准 KL 扫描则选择最早的行为安全修剪层。在 Mamba-1 2.8B 上 FLOP 减少 10% 时，ReBound 的平均 lm-evaluation-harness 准确度达到 68.0%，仅比基线低 0.62 个点，并且仅将 WikiText-103 延续困惑度提高 0.61%。完整的七向分数消融表明，完整的 $\\Delta+E+P$ 分数是最好的，并且校准可推广到各个架构，Mamba-1 2.8B 的 L44 和 Mamba-2 2.7B 的 L52 具有尖锐的安全层过渡。在五个 LongBench 任务中，ReBound 在两种架构上都比仅 $\\Delta$ 的 DTP 更好地保留了长上下文质量。在单独的、大约 14.8% 预填充 FLOP 减少操作点测量的硬件性能可带来 1.15 美元的延迟加速和 1.157 美元的吞吐量改进；测量的收益取决于批量大小、序列长度和修剪预算。这些结果表明，Mamba 令牌压缩应该保留最终的读数，而不是仅仅依赖于本地令牌的重要性。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Apurba Prasad Padhy, Jinhyeok Park, Han Cho, Fernando Camacho, Saibal Mukhopadhyay"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41516v1",
+          "title": "Penelope Chess: Two Paths to Victory",
+          "titleZh": "佩内洛普国际象棋：通往胜利的两条道路",
+          "link": "https://arxiv.org/abs/2612.41516",
+          "summary": "arXiv:2612.41516v1 Announce Type: new\nAbstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmate, a player wins by legally reuniting their own king and queen on adjacent squares, an outcome called Kissmate. This paper specifies the original rules and a relaxed alternative for entry into captivity, and reports a preliminary computational study of 4,300 games (2,150 matched pairs) using a fixed-depth alpha-beta engine. Under the original rules, 80.33% of games ended in Kissmate, 6.47% in checkmate, and 13.21% in draws; White scored 48.93%, counting a draw as half a point. The relaxed rule produced 79.58% Kissmates, 6.05% checkmates, and 14.37% draws. We position the game relative to Chivalry, Kiss the Queen, and other related variants, and discuss its strategic mechanisms in light of published game-balance research. An additional 16-game higher-budget pilot confirms that reunion victories remain possible with deeper search. Exhaustive enumeration establishes a minimum decisive game length of five plies, achieved by a three-move knight checkmate (Achilles Mate). The self-play results do not establish game-theoretic balance or superiority over classical chess.",
+          "summaryZh": "arXiv:2612.41516v1 公告类型：新\n摘要：佩内洛普国际象棋最初于 2013 年 2 月 14 日推出，名为 Kiss Chess，是一种国际象棋变体，其中皇后的初始位置交换，皇后是非吃子且无敌的，皇后的移动能力取决于其与对方国王的距离。除了普通的将死之外，玩家还可以通过在相邻方格上合法地重新团聚自己的国王和王后来获胜，这种结果称为 Kissmate。本文详细说明了进入圈养的原始规则和宽松的替代方案，并报告了使用固定深度 alpha-beta 引擎对 4,300 个游戏（2,150 个匹配对）进行的初步计算研究。在原规则下，80.33%的比赛以亲吻结束，6.47%以将死，13.21%以平局结束；白棋得分率为48.93%，平局算半分。宽松的规则产生了 79.58% 的亲吻、6.05% 的将死和 14.37% 的平局。我们将游戏相对于《骑士精神》、《吻女王》和其他相关变体进行定位，并根据已发表的游戏平衡研究讨论其战略机制。另一项 16 场高预算试播节目证实，通过更深入的搜索，重聚的胜利仍然是可能的。详尽的枚举确定了五层的最小决定性游戏长度，通过三步马将死（Achilles Mate）实现。自对弈结果并未建立博弈论平衡或优于经典国际象棋的优势。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Kostas Chalkias, Georgios Kryptos Chalkias, Philippos Chalkias"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41536v1",
+          "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+          "titleZh": "循环不等式的精确实证证明、等式表征和 Lean 4 形式证明：DMVK 验证内核能力驱动升级的案例研究",
+          "link": "https://arxiv.org/abs/2612.41536",
+          "summary": "arXiv:2612.41536v1 Announce Type: new\nAbstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram matrices and multiplier polynomials whose denominators divide 20000, and prove that equality holds if and only if x=y=z=2 through the exact positive definiteness of the reduced quadratic form of the free SOS block. We also describe targeted upgrades to the DMVK verification kernel, including a multi-block exact rational Positivstellensatz verifier and a Lean 4 source exporter, and fix a Windows Mathlib import fallback issue. The same certificate is cross-checked by complementary exact checking paths: DMVK exact rational Schur-complement verification, Lean 4 kernel proofs of both the cleared polynomial form and the original fractional statement (using only propext, Classical.choice, and Quot.sound, with no sorryAx), and a standard-library Python verifier. All certificates, sources, supplementary material, and pinned links are provided, with limitations and provenance boundaries discussed.",
+          "summaryZh": "arXiv:2612.41536v1 公告类型：新\n摘要：对于满足 x^2+y^2+z^2=12 的非负实数 x、y、z，我们提出了循环不等式 (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 的严格证明。该证明在归一化到球体的第一个八分圆后使用受约束的 Positivstellensatz 证书。我们得到了分母除以20000的精确有理Gram矩阵和乘多项式，并通过自由SOS块的约简二次型的精确正定性证明当且仅当x=y=z=2时等式成立。我们还描述了对 DMVK 验证内核的有针对性的升级，包括多块精确理性 Positivstellensatz 验证器和 Lean 4 源导出器，并修复了 Windows Mathlib 导入回退问题。相同的证书通过互补的精确检查路径进行交叉检查：DMVK 精确有理 Schur 补码验证、已清除多项式形式和原始分数语句的 Lean 4 内核证明（仅使用 propext、Classical.choice 和 Quot.sound，不使用抱歉Ax）以及标准库 Python 验证器。提供所有证书、来源、补充材料和固定链接，并讨论限制和出处边界。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Yue Zhang"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41541v1",
+          "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+          "titleZh": "人工智能辅助个性化瑜伽——改善个人和公共健康的挑战和机遇",
+          "link": "https://arxiv.org/abs/2612.41541",
+          "summary": "arXiv:2612.41541v1 Announce Type: new\nAbstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing it to one's own needs remains challenging because practitioners must select, adapt, and substitute suitable items as their goals, abilities, and health conditions evolve. We frame personalized Yoga as an AI decision-support problem involving multimodal sensing, temporal activity modeling, safety-aware and privacy-preserving recommendation, and human-centered feedback. Using Surya Namaskar (SN) as a case study, we identify key challenges in knowledge representation, personalization and evaluation. We outline a multidisciplinary approach that integrates ontology, wearable and vision-based sensing, recommender systems, knowledge- and data- guided personalization, and HCI to support scalable individualized guidance, and provide resources (ontology, sensor data) that researchers can use and contribute to. By treating Yoga personalization as a culturally grounded and safety-critical AI application, this work highlights opportunities for responsible systems that complement human instruction.",
+          "summaryZh": "arXiv:2612.41541v1 公告类型：新\n摘要：在这篇蓝天论文中，我们确定了人工智能研究人员通过瑜伽对医疗保健产生重大影响的挑战和机遇，瑜伽是一种全球公认的练习，结合了姿势、呼吸和冥想以实现整体健康。然而，发现瑜伽信息并根据自己的需求进行个性化仍然具有挑战性，因为练习者必须根据自己的目标、能力和健康状况的变化选择、适应和替代合适的项目。我们将个性化瑜伽定义为人工智能决策支持问题，涉及多模态感知、时间活动建模、安全意识和隐私保护推荐以及以人为本的反馈。以 Surya Namaskar (SN) 作为案例研究，我们确定了知识表示、个性化和评估方面的关键挑战。我们概述了一种多学科方法，集成了本体、可穿戴和基于视觉的传感、推荐系统、知识和数据引导的个性化以及人机交互，以支持可扩展的个性化指导，并提供研究人员可以使用和贡献的资源（本体、传感器数据）。通过将瑜伽个性化视为一种基于文化且安全关键的人工智能应用程序，这项工作凸显了补充人类指令的负责任系统的机会。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Biplav Srivastava, Hari Prabhat Gupta, Himanshu Sahu, Mansi Dodiya, Raghava Mutharaju, Bharath Muppasani, Kishan Kumar"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41563v1",
+          "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+          "titleZh": "用于非酒精性脂肪肝疾病系统文献筛选的大型语言模型的多级集成学习：装袋和元学习框架",
+          "link": "https://arxiv.org/abs/2612.41563",
+          "summary": "arXiv:2612.41563v1 Announce Type: new\nAbstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored.\n Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD) as a case study.\n Materials and Methods: A benchmark of 999 records was constructed from a systematic review of serum ferritin and NAFLD, with 20 few-shot examples and 979 evaluation records. Four local LLMs were evaluated using self-verification and multi-prompt bagging. The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation.\n Results: Multi-prompt bagging improved precision, specificity, F1-score, and F2-score across all LLMs, reducing workload by 68.9-77.5%. Multi-LLM aggregation achieved a recall of 0.950 versus 0.800-0.900 for single-LLM bagging, reducing workload by 58.6%. Meta-learning improved precision (0.129-0.164), specificity (0.910-0.936), and F2-score (0.333-0.422), but reduced recall (0.550-0.700). AdaBoost achieved the highest F1-score (0.264) and F2-score (0.422), reducing workload by 91.2%. XGBoost achieved the highest ROC-AUC (0.911).\n Conclusions: Bagging and multi-LLM aggregation enhance screening without additional labeled data. Meta-learning improves precision and specificity without additional LLM inference but requires labeled training data and reduces recall. These findings highlight trade-offs among screening sensitivity, workload reduction, and annotation effort.",
+          "summaryZh": "arXiv:2612.41563v1 公告类型：新\n摘要：背景：系统文献筛选是一项劳动密集型工作。尽管大型语言模型 (LLM) 显示出自动筛选的潜力，但跨多个提示和 LLM 的集成策略仍未得到充分探索。\n 目的：以非酒精性脂肪性肝病（NAFLD）作为案例研究，开发和评估元学习和装袋增强的法学硕士集成（MLBE-LLM）框架，用于文献筛选。\n 材料和方法：通过对血清铁蛋白和 NAFLD 的系统评价构建了 999 条记录的基准，其中包括 20 个少量样本和 979 条评估记录。使用自我验证和多提示装袋对四名当地法学硕士进行了评估。该框架结合了分层多 LLM 聚合和 8 个元学习分类器，这些分类器经过 32 个袋级预测的训练，并使用嵌套交叉验证进行评估。\n 结果：多提示装袋提高了所有法学硕士的精度、特异性、F1 分数和 F2 分数，将工作量减少了 68.9-77.5%。多 LLM 聚合实现了 0.950 的召回率，而单 LLM bagging 的召回率为 0.800-0.900，工作量减少了 58.6%。元学习提高了精确度 (0.129-0.164)、特异性 (0.910-0.936) 和 F2 分数 (0.333-0.422)，但降低了召回率 (0.550-0.700)。 AdaBoost 取得了最高的 F1 分数（0.264）和 F2 分数（0.422），工作负载减少了 91.2%。 XGBoost 实现了最高的 ROC-AUC (0.911)。\n 结论：Bagging 和多 LLM 聚合增强了筛选，无需额外的标记数据。元学习可以提高精度和特异性，无需额外的 LLM 推理，但需要标记的训练数据并减少召回率。这些发现强调了筛查敏感性、工作量减少和注释工作之间的权衡。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Elmira Ahmadinedamani, Zhuqi Miao, Abdulaziz Ahmed, Ahmed Qasem, Jason T. Cheng, Jivan Lamichhane, Matt Vassar, Zheng Han, Dursun Delen, William Paiva"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41599v1",
+          "title": "A Tractable Circuit Zoo",
+          "titleZh": "易于驾驭的巡回动物园",
+          "link": "https://arxiv.org/abs/2612.41599",
+          "summary": "arXiv:2612.41599v1 Announce Type: new\nAbstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis, but results in the area remain scattered with no unified picture of the state of things. We present an online Tractable Circuit Zoo, a website cataloging known representations and giving a systematic view of their relations in terms of succinctness and tractability. The Zoo is complete with thorough references to the literature, performs simple automated reasoning (e.g., using the transitivity of succinctness), and has an interface for open-source contributions. While building the Zoo, we found that a number of open problems may be solved using known techniques. Specifically, we prove unconditionally that (i) numerous languages do not support polynomial-time bounded conjunction, bounded disjunction, or existential quantification, (ii) fixing a vtree can lead to an exponential increase in the size of structured decomposable circuits, (iii) free binary decision diagrams (FBDDs) are not more succinct than compressed sentential decision diagrams (cSDDs), and (iv) the quasipolynomial simulation of structured circuits by ordered binary decision diagrams can be modified to guarantee that circuits respecting the same vtree are mapped to decision diagrams respecting the same variable order. In this paper, we describe the website and its features, give the central definitions underlying the Zoo, and prove the new results that are included in it.",
+          "summaryZh": "arXiv:2612.41599v1 公告类型：新\n摘要：布尔函数的表示需要在查询和转换的简洁性和易处理性之间进行权衡。近年来，随着新的表示语言和强大的分析技术的引入，我们的理解取得了很大进展，但该领域的结果仍然分散，没有统一的事物状态图景。我们提出了一个在线 Tractable Circuit Zoo，该网站对已知的表示进行分类，并在简洁性和易处理性方面给出了它们之间关系的系统视图。 Zoo 完整地引用了文献，执行简单的自动推理（例如，使用简洁性的传递性），并具有用于开源贡献的界面。在建造动物园时，我们发现许多悬而未决的问题可以使用已知技术来解决。具体来说，我们无条件证明（i）许多语言不支持多项式时间有界合取、有界析取或存在量化，（ii）修复 vtree 可能导致结构化可分解电路的大小呈指数级增长，（iii）自由二元决策图（FBDD）并不比压缩句子决策图（cSDD）更简洁，以及（iv）通过有序二元决策对结构化电路进行拟多项式模拟可以修改图以保证遵循相同 vtree 的电路映射到遵循相同变量顺序的决策图。在本文中，我们描述了该网站及其功能，给出了 Zoo 的核心定义，并证明了其中包含的新结果。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "David Kahdian, Oliver Broadrick, Guy Van den Broeck, Renato Geh"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41603v1",
+          "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+          "titleZh": "CPUTalks：在 CPU 上实现语音和语言管道 --- 无需 GPU 的设备上推理从业者指南",
+          "link": "https://arxiv.org/abs/2612.41603",
+          "summary": "arXiv:2612.41603v1 Announce Type: new\nAbstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech; conditional, mixed-strength audio cleaning rather than full denoising; model selection scored on CPU real-time factor and RAM, not accuracy alone; quantization and thread-count tuning for the actual chip a pipeline will run on; and routing identity decisions to a cheap, purpose-built classifier instead of an LLM. Each technique is explained from first principles and supported by two kinds of evidence: published research on speech enhancement, quantization, and small-model behavior, and real measurements from an end-to-end CPU-only pipeline (CPUTalks, built for a personal memory-capture application, Hemory), most of them measured on a mid-range Android phone and one (speaker verification) on x86 server hardware pending an on-device timing pass. Where the two disagree, or where a technique's benefit is still unverified on real (not simulated) conditions, this guide says so directly.",
+          "summaryZh": "arXiv:2612.41603v1 公告类型：新\n摘要：移动和嵌入式 CPU 现在足够快，可以实时运行语音活动检测、语音识别、说话人验证和小语言模型，无需 GPU 或 NPU 委托。本指南收集了实用技术，使仅 CPU 推理对于始终在线、保护隐私的语音管道可行：级联检测，因此昂贵的模型只能在真实语音上运行；有条件的、混合强度的音频清理而不是完全去噪；模型选择根据CPU实时因素和RAM进行评分，而不仅仅是准确性；针对管道将运行的实际芯片进行量化和线程计数调整；将身份决策路由到廉价的专用分类器而不是法学硕士。每种技术均从基本原理出发进行解释，并得到两种证据的支持：已发表的有关语音增强、量化和小模型行为的研究，以及来自端到端仅 CPU 管道（CPUTalks，为个人内存捕获应用程序 Hemory 构建）的实际测量结果，其中大多数在中档 Android 手机上进行测量，其中一项（扬声器验证）在 x86 服务器硬件上进行测量，等待设备上的定时传递。如果两者不一致，或者技术的好处在真实（非模拟）条件下仍未得到验证，本指南将直接说明这一点。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Ayush Vyas, Sagar Tamang"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41617v1",
+          "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+          "titleZh": "使用 K-spin Ising 模型进行图组合优化的课程学习",
+          "link": "https://arxiv.org/abs/2612.41617",
+          "summary": "arXiv:2612.41617v1 Announce Type: new\nAbstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages the k-spin Ising model to decompose a single, complex optimization problem into a sequence of simpler sub-problems. First, we propose a generalized K-spin Ising model and a method to minimize its Hamiltonian, thereby searching for the system's ground state. This framework is well-suited for NP-complete problems and effectively guides a policy network to converge towards superior local optima. Second, we develop general k-spin Ising formulations for this class of problems and present detailed implementations for two canonical examples: graph maxcut and tensor network contraction ordering (TNCO). The performance is further enhanced by integrating techniques such as curriculum learning, coordinate-wise optimization, and massively parallel sampling.\n We conducted extensive evaluations that demonstrate the efficacy and efficiency of our proposed method. For the graph max-cut problem on synthetic datasets, our approach achieves performance comparable to or exceeding the state-of-the-art (SOTA) commercial solver, Gurobi, on small-scale instances (100$\\sim$3,000 nodes) while delivering speedups of several hundredfold. On large-scale instances (5,000$\\sim$10,000 nodes), our method surpasses Gurobi's solution quality by approximately 10\\% with speedups in the order of tens. Critically, our method successfully scales to very-large-scale problems (20,000$\\sim$50,000 nodes), a task where Gurobi fails. On standard benchmark datasets, our method obtains results competitive with or superior to existing approaches.",
+          "summaryZh": "arXiv:2612.41617v1 公告类型：新\n摘要：图上的组合优化问题通常是 NP 难问题，大量局部最优的普遍存在对识别高质量解决方案构成了重大挑战。本文介绍了一种课程学习方法，该方法利用 k-自旋伊辛模型将单个复杂的优化问题分解为一系列更简单的子问题。首先，我们提出了一个广义的K-自旋伊辛模型和一种最小化其哈密顿量的方法，从而搜索系统的基态。该框架非常适合 NP 完全问题，并有效引导政策网络收敛到最优局部最优。其次，我们为此类问题开发了通用的 k-spin Ising 公式，并提出了两个典型示例的详细实现：图 maxcut 和张量网络收缩排序（TNCO）。通过集成课程学习、坐标优化和大规模并行采样等技术，性能得到进一步增强。\n 我们进行了广泛的评估，证明了我们提出的方法的有效性和效率。对于合成数据集上的图最大割问题，我们的方法在小规模实例（100$\\sim$3,000 个节点）上实现了与最先进 (SOTA) 商业求解器 Gurobi 相当或超过的性能，同时提供数百倍的加速。在大规模实例（5,000$\\sim$10,000 个节点）上，我们的方法比 Gurobi 的解决方案质量高出大约 10\\%，加速速度达到数十倍。至关重要的是，我们的方法成功地扩展到非常大规模的问题（20,000$\\sim$50,000 个节点），而 Gurobi 失败了。在标准基准数据集上，我们的方法获得了与现有方法竞争或优于现有方法的结果。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Ming Zhu"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41627v1",
+          "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+          "titleZh": "PhyloBandits：具有对证据自适应系统发育推断的动作依赖支持的上下文强盗",
+          "link": "https://arxiv.org/abs/2612.41627",
+          "summary": "arXiv:2612.41627v1 Announce Type: new\nAbstract: Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candidate actions through a common task-level reward, which is insufficient when an action changes what can be validly predicted. In evidence-adaptive phylogenetics, an inference route determines not only cost and accuracy, but also which evolutionary claims are scientifically supportable. We formalize this setting as contextual bandits with action-dependent support (CB-ADS) and introduce PhyloBandits, a cost-aware optimistic bandit method. PhyloBandits factorizes route value into the fraction of target claims a route can support and its accuracy on those claims. Two uncertainty-aware heads estimate these factors from observed case features and frozen language-model route priors, and an optimistic exponent-product rule selects a feasible route under cost constraints. Under explicit optimism assumptions, we prove a conditional regret bound for the same exponent-product acquisition rule used by the implementation. On a GTDB r226 benchmark, PhyloBandits achieves the best Tree F1 and triplet agreement among the compared methods in all three realized-cost strata. CB-ADS provides a general framework for adaptive evidence acquisition when decisions change what can be validly claimed.",
+          "summaryZh": "arXiv:2612.41627v1 公告类型：新\n摘要：许多科学系统在做出预测之前必须选择要获取哪些证据。大多数上下文强盗和工具路由方法通过共同的任务级别奖励来比较候选操作，当操作改变可以有效预测的内容时，这是不够的。在证据适应性系统发育学中，推理路径不仅决定成本和准确性，还决定哪些进化主张是有科学依据的。我们将这种设置形式化为具有动作依赖支持的上下文老虎机（CB-ADS），并引入了 PhyloBandits，一种具有成本意识的乐观老虎机方法。 PhyloBandits 将路线价值分解为路线可以支持的目标声明的比例及其对这些声明的准确性。两个具有不确定性意识的负责人根据观察到的案例特征和冻结的语言模型路线先验来估计这些因素，并且乐观的指数积规则在成本约束下选择可行的路线。在明确的乐观假设下，我们证明了实现所使用的相同指数积获取规则的有条件后悔约束。在 GTDB r226 基准测试中，PhyloBandits 在所有三个已实现成本层中的比较方法中实现了最佳的 Tree F1 和三元组一致性。当决策改变可有效声明的内容时，CB-ADS 提供了自适应证据获取的通用框架。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Yang Song (University of Copenhagen), Lingfa Meng (University of Copenhagen), Hao Wang (University of Illinois Urbana-Champaign), Samir Bhatt (University of Copenhagen, Imperial College London), Hengguan Huang (University of Copenhagen, Imperial College London)"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41642v1",
+          "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+          "titleZh": "使用强化学习的大规模组合优化：基于 GPU 的大规模并行环境和基准",
+          "link": "https://arxiv.org/abs/2612.41642",
+          "summary": "arXiv:2612.41642v1 Announce Type: new\nAbstract: Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on instance-wise approaches and small-scale CO problems, while our work focuses on distribution-wise approaches on large-scale CO problems. To achieve this goal, we use GPU-based massively parallel environments to improve the sampling speed and obtain high-quality samples. In this paper, we build GPU-based massively parallel environments for large-scale CO problems (e.g., graph maxcut), i.e., each problem has two environments; and use them to train RL agents. We reproduce benchmark RL algorithms, targeting on distribution-wise approaches especially in large-scale CO problems, on both synthetic datasets and real-world datasets. Take the graph maxcut problem as an example. The sampling speed is improved by at least two orders over conventional implementations, and the scale (i.e., number of nodes) of trained problems is up to thousands of nodes, i.e., improved by one order. The objective value obtained by inference (100 $\\sim$ 200 seconds) in the distribution-wise scenario is almost the same as the state-of-the-art (SOTA) solver Gurobi (running for 1 hour), and better than the SOTA RL-based approach. Although the used computing resource of our method (GPU) is more than Gurobi (CPU), we do not have to pay for the license every year; therefore, the total cost using our method may be lower than Gurobi.",
+          "summaryZh": "arXiv:2612.41642v1 公告类型：新\n摘要：大多数大规模组合优化（CO）问题在现实世界中很难找到高质量的解决方案。强化学习（RL）因其强大的搜索能力而成为一种很有前景的技术；然而，低采样速度是一个常见的瓶颈。当前的基准工作侧重于实例方法和小规模 CO 问题，而我们的工作侧重于大规模 CO 问题的分布方法。为了实现这一目标，我们使用基于GPU的大规模并行环境来提高采样速度并获得高质量的样本。在本文中，我们针对大规模 CO 问题（例如图 maxcut）构建了基于 GPU 的大规模并行环境，即每个问题都有两个环境；并用它们来训练 RL 智能体。我们在合成数据集和真实数据集上重现了基准 RL 算法，针对分布方式的方法，尤其是大规模 CO 问题。以图最大割问题为例。采样速度比传统实现提高了至少两个数量级，并且训练问题的规模（即节点数量）高达数千个节点，即提高了一个数量级。在分布式场景中通过推理（100 $\\sim$ 200 秒）获得的目标值几乎与最先进的（SOTA）求解器 Gurobi（运行 1 小时）相同，并且优于基于 SOTA RL 的方法。虽然我们的方法使用的计算资源（GPU）比Gurobi（CPU）多，但我们不必每年支付许可证费用；因此，使用我们的方法的总成本可能低于 Gurobi。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Ming Zhu"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41656v1",
+          "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+          "titleZh": "基于能量的模型：从 Hopfield 网络到联合嵌入预测架构的教程",
+          "link": "https://arxiv.org/abs/2612.41656",
+          "summary": "arXiv:2612.41656v1 Announce Type: new\nAbstract: An energy-based model assigns a scalar energy to every configuration, with low energy for plausible ones. Energies can rank configurations and guide a search, and exponentiating and normalizing an energy gives probabilities, although the normalizing constant is intractable for most neural energies. This tutorial is for readers who know calculus and probability but have not studied these models. We separate four model objects from the methods that train them and cover four training routes, with worked examples and common pitfalls. We grade each link to diffusion models and self-supervised learning as an identity, a special case, or an analogy, so that a reader can tell which results carry over, and we state InfoNCE as ranking noise-contrastive estimation under explicit conditions. An experiment in two dimensions, where densities can be computed on a grid, shows that a short sampling chain can match the data while the density of the same energy does not. The tutorial closes with starting points for practice and eight open problems.",
+          "summaryZh": "arXiv:2612.41656v1 公告类型：新\n摘要：基于能量的模型为每个配置分配标量能量，对于合理的配置分配低能量。能量可以对配置进行排序并指导搜索，对能量求幂和标准化可以给出概率，尽管标准化常数对于大多数神经能量来说是棘手的。本教程适合了解微积分和概率但尚未研究过这些模型的读者。我们将四个模型对象与训练它们的方法分开，并涵盖四种训练路线，以及工作示例和常见陷阱。我们将扩散模型和自监督学习的每个链接分级为同一性、特例或类比，以便读者可以分辨出哪些结果可以延续，并且我们将 InfoNCE 描述为在明确条件下对噪声对比估计进行排名。可以在网格上计算密度的二维实验表明，短采样链可以匹配数据，但相同能量的密度却不能匹配。本教程以练习的起点和八个未解决的问题结束。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Md Mehedi Hasan, Mehmet Engin Tozal"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41673v1",
+          "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+          "titleZh": "通过自我改进的 S2SHazardAgent 推进巴西的跨部门预警和气候适应能力",
+          "link": "https://arxiv.org/abs/2612.41673",
+          "summary": "arXiv:2612.41673v1 Announce Type: new\nAbstract: Subseasonal-to-seasonal forecasts provide vital lead time before hazards strike, yet translating them into sectoral preparedness remains slow and fragmented. Here we present S2SHazardAgent, uniting Stage-Gated Service Orchestration, a Hierarchical Skills Hub, HazardDB, Data-Driven Evidence Discovery and an Autonomous Self-Improving Agent. By decoupling quantitative verification from briefing, grounding forecasts in local impact records and advancing portable agent skills through Pareto-governed self-improvement, S2SHazardAgent compounds capability without code edits or model retraining. Across four Brazilian sectors---civil defence, river hydrology, solar--storage continuity and coffee agribusiness---self-improved S2SHazardAgent raised expert-curated decision-criterion coverage by 61.2% over a skill-free baseline (37.8% to 60.9%; 35.7--97.8% per sector), expanded fully satisfied criteria 4.1-fold (17 to 70), passed all 84 independent safety reviews via seven agent skill edits and generated parallel briefings in roughly ten minutes. Keeping final responsibility with humans, S2SHazardAgent enables faster, more rational and more comprehensive preparedness across hazard-exposed industries.",
+          "summaryZh": "arXiv:2612.41673v1 公告类型：新\n摘要：次季节到季节的预测在灾害发生之前提供了至关重要的准备时间，但将其转化为部门准备工作仍然缓慢且分散。在这里，我们介绍 S2SHazardAgent，它结合了阶段门控服务编排、分层技能中心、HazardDB、数据驱动的证据发现和自主自我改进代理。通过将定量验证与简报分离、将预测建立在本地影响记录中以及通过帕累托控制的自我改进来提高便携式代理技能，S2SHazardAgent 无需进行代码编辑或模型重新训练即可复合能力。在巴西的四个部门——民防、河流水文学、太阳能——存储连续性和咖啡农业综合企业——自我改进的 S2SHazardAgent 将专家制定的决策标准覆盖率比无技能基线提高了 61.2%（37.8% 到 60.9%；每个部门 35.7--97.8%），将完全满足的标准扩大了 4.1 倍（17 到 70），通过了所有通过七次特工技能编辑进行 84 次独立安全审查，并在大约十分钟内生成并行简报。 S2SHazardAgent 对人类承担最终责任，可以为暴露于危险的行业提供更快、更合理和更全面的准备。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Chenyue Li, Wen Deng, Binhang Yuan, Yike Guo, Mengqian Lu, Ping Liang, Carlos Henrique Ribeiro Lima, Celso Augusto Guimar\\~aes Santos, Zipeng Qiu"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41689v1",
+          "title": "AfterSWE: What Coding Agents Leave Behind",
+          "titleZh": "AfterSWE：编码代理留下了什么",
+          "link": "https://arxiv.org/abs/2612.41689",
+          "summary": "arXiv:2612.41689v1 Announce Type: new\nAbstract: A coding agent asked to make a list easier to search might add a filter, change the default sort order, or do both. While all three approaches could pass the tests, they may add options or change default behavior in ways the user never explicitly requested. We study this phenomenon with AfterSWE, a benchmark that measures how much a command-line interface changes when the user leaves the solution open. We count the options, subcommands, and arguments that agents add, and check whether existing commands still behave as before. Across 4,640 runs of eight systems on 116 open requests spanning 29 projects, we observe two or more detected interface changes in 26% of runs. For requests specifying a single change to the same commands (i.e., narrow requests), this rate drops to 0.5% across 1,840 runs. For a closer study, we select the 40 open requests that most frequently elicit multiple interface changes and have coding agents perform each task five times. Among patches that pass the project's tests, roughly 10% of patches from Claude Haiku 5.5, 25% from GPT-6.1 Sol, and 50% from Qwen3.8-Flash exhibit at least four detected interface changes.",
+          "summaryZh": "arXiv:2612.41689v1 公告类型：新\n摘要：要求使列表更易于搜索的编码代理可能会添加过滤器、更改默认排序顺序或同时执行这两项操作。虽然所有三种方法都可以通过测试，但它们可能会以用户从未明确请求的方式添加选项或更改默认行为。我们使用 AfterSWE 研究这种现象，这是一个基准测试，用于测量当用户让解决方案保持打开状态时命令行界面发生的变化。我们计算代理添加的选项、子命令和参数，并检查现有命令是否仍然像以前一样运行。在跨越 29 个项目的 116 个开放请求的 8 个系统的 4,640 次运行中，我们在 26% 的运行中观察到两个或多个检测到的接口更改。对于指定对相同命令进行一次更改的请求（即缩小请求），该比率在 1,840 次运行中降至 0.5%。为了进行更仔细的研究，我们选择了最常引发多个接口更改的 40 个开放请求，并让编码代理执行每个任务五次。在通过该项目测试的补丁中，大约 10% 来自 Claude Haiku 5.5 的补丁、来自 GPT-6.1 Sol 的 25% 以及来自 Qwen3.8-Flash 的 50% 的补丁至少表现出四个检测到的界面变化。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Xingdi Yuan, Zhengyan Shi"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41708v1",
+          "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+          "titleZh": "MoganOCR-TR 和 TurkeyOCR-Bench：视觉语言 OCR 模型和土耳其语文档解析的页面级基准",
+          "link": "https://arxiv.org/abs/2612.41708",
+          "summary": "arXiv:2612.41708v1 Announce Type: new\nAbstract: Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. In our data, about 41 percent of the errors on Turkish characters turn one valid word into another, which a spell checker does not catch. We present a model and a benchmark for Turkish document OCR. MoganOCR-TR is a 2B-parameter vision-language model that converts a page image into Markdown with HTML tables and LaTeX formulas. It was obtained by fine-tuning all weights of Qwen3.5-2B on 357,763 samples, 77 percent of them Turkish. TurkishOCR-Bench contains 488 difficult pages from 368 documents in 10 categories, with transcriptions checked word by word by three annotators. The benchmark score is the mean of a text, a table and a formula component. The text component combines the pass rate of automatic unit tests with an estimate of how much correction a page needs. We evaluate 18 models. GPT-6.1 Sol has the highest score (96.2). MoganOCR-TR scores 89.9, compared with 51.0 for its base model, and ranks fourth overall and second on text. Model weights, page images, unit tests and all model outputs are publicly available.",
+          "summaryZh": "arXiv:2612.41708v1 公告类型：新\n摘要：开放 OCR 模型主要针对英文和中文文档进行训练，小型模型在土耳其字母、手写和降级扫描上会出现很多错误。基于编辑距离的指标可以平均这些错误。在 2000 个字符的页面上，32 个错误字符仅使分数降低 1.6 分。在我们的数据中，大约 41% 的土耳其语字符错误会将一个有效单词变成另一个单词，而拼写检查程序无法发现这一点。我们提出了土耳其文档 OCR 的模型和基准。 MoganOCR-TR 是一种 2B 参数视觉语言模型，可将页面图像转换为带有 HTML 表格和 LaTeX 公式的 Markdown。它是通过对 357,763 个样本（其中 77% 是土耳其样本）的 Qwen3.5-2B 的所有权重进行微调而获得的。 TurkishOCR-Bench 包含来自 10 个类别的 368 个文档的 488 个困难页面，并由三名注释者逐字检查转录。基准分数是文本、表格和公式部分的平均值。文本组件将自动单元测试的通过率与页面需要多少修正的估计结合起来。我们评估了 18 个模型。 GPT-6.1 Sol 得分最高（96.2）。 MoganOCR-TR 得分为 89.9，而其基础模型的得分为 51.0，总体排名第四，文本排名第二。模型权重、页面图像、单元测试和所有模型输出都是公开的。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Furkan Yilmaz, Habibe Aleyna Tasdemir, Muhammed Faruk Gozay"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41736v1",
+          "title": "Narrow Neurons Mediate Broad Misalignments",
+          "titleZh": "狭窄的神经元介导广泛的错位",
+          "link": "https://arxiv.org/abs/2612.41736",
+          "summary": "arXiv:2612.41736v1 Announce Type: new\nAbstract: General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and finance. Yet fine-tuning on narrowly undesirable data can trigger emergent misalignment: fluent, broadly deceptive or harmful responses to unrelated benign prompts. We asked how pre-existing neurons mediate this narrow-to-broad shift. Here, we show that a sparse population of native feed-forward neurons (fewer than 0.05% of candidate units), localized directly from activation shifts and likelihood gradients, causally governs broad misalignment across dense and mixture-of-experts models. Across nine models from five families (4B-70B parameters) and three inducing domains, shifting 100 selected neurons toward their fine-tuned state induces coherent misalignment without weight updates, whereas reversing that shift or zeroing their output columns suppresses misalignment while preserving general subject comprehension. Steering these units alters moral and AI-risk decisions toward rule violations and deception across diverse harm dimensions, while vocabulary readouts shift from prosocial concepts (compassion, ethics) toward doubt-casting, dismissive language. Crucially, activity in this population tightly correlates with and precedes emerging misalignment during fine-tuning, and flags harmful responses from their opening generated tokens. Softly anchoring these neurons suppresses broad misalignment across domains while sparing narrow-task learning, revealing a compact, domain-general neuronal bottleneck through which narrow fine-tuning generalizes into broad misalignment.",
+          "summaryZh": "arXiv:2612.41736v1 公告类型：新\n摘要：通用语言模型通常针对科学、医学、法律和金融领域的专门任务进行微调。然而，对不受欢迎的数据进行微调可能会引发紧急的失调：对不相关的良性提示做出流畅的、广泛的欺骗性或有害的反应。我们询问预先存在的神经元如何介导这种由窄到宽的转变。在这里，我们展示了稀疏的原生前馈神经元群体（少于候选单元的 0.05%），直接从激活偏移和似然梯度定位，因果地控制着密集模型和专家混合模型中的广泛错位。在来自 5 个家族（4B-70B 参数）和 3 个诱导域的 9 个模型中，将 100 个选定的神经元向其微调状态移动会在没有权重更新的情况下引起连贯的错位，而反转该移动或将其输出列归零可以抑制错位，同时保留一般主题理解。引导这些单元改变道德和人工智能风险决策，使其在不同的危害维度上违反规则和欺骗，而词汇读出从亲社会概念（同情心、道德）转向质疑、轻蔑的语言。至关重要的是，该群体中的活动与微调过程中出现的失调紧密相关，并先于其出现，并标记出其开局生成的代币的有害反应。软锚定这些神经元可以抑制跨域的广泛错位，同时避免窄任务学习，揭示了一个紧凑的、域通用的神经元瓶颈，通过该瓶颈，狭窄的微调泛化为广泛的错位。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Yuejia Li, Hao Wu, Ke He, Xiyuan Yang, Chenhao Yang, Yan Lu, Jiachen Luo, Bj\\\"orn W. Schuller, Shuicheng Yan, Mang Ye, Fangzhao Wu"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "title": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "home": "https://arxiv.org/list/cs.LG/recent",
+      "group": "arxiv",
+      "fetchedAt": "2026-12-30T04:38:12.028Z",
+      "count": 15,
+      "items": [
+        {
+          "id": "oai:arXiv.org:2612.41475v1",
+          "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+          "titleZh": "将深度网络训练为强化学习代理团队",
+          "link": "https://arxiv.org/abs/2612.41475",
+          "summary": "arXiv:2612.41475v1 Announce Type: new\nAbstract: Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free alternative that treats each stochastic binary neuron as a reinforcement-learning (RL) agent rewarded for increasing its outgoing weights. However, it has been shown to work only with two hidden layers on toy RL tasks, and suffers from stability issues when scaling to deeper networks. We propose Adaptive Noise Control (ANC), a local mechanism that stabilizes WM for deep networks by regulating the output variance of each neuron, preventing variance from compounding across layers. Our experiments show that, applied to an eight-layer neural network, WM with ANC reaches 100.8% of backpropagation's return on MinAtar and 97.4% across five raw-pixel Atari games, significantly improving upon vanilla WM. We further evaluate WM with ANC on three supervised learning tasks, showing that it reaches 99.4% of the performance of backpropagation in deep networks. These results suggest that the general idea of neuron-as-agent can scale to train deep neural networks with proper local rewards and stabilizing mechanisms while remaining free of a backward phase.",
+          "summaryZh": "arXiv:2612.41475v1 公告类型：新\n摘要：反向传播为现代深度学习提供了动力，但它需要通过可微激活进行单独的反向传播，从而大规模地留下生物驱动的规则。之前的工作引入了权重最大化（WM），这是一种局部的、无后向阶段的替代方案，它将每个随机二元神经元视为强化学习（RL）代理，因增加其输出权重而获得奖励。然而，它已被证明只能在玩具强化学习任务中使用两个隐藏层，并且在扩展到更深的网络时会遇到稳定性问题。我们提出了自适应噪声控制（ANC），这是一种局部机制，通过调节每个神经元的输出方差来稳定深度网络的 WM，防止方差跨层复合。我们的实验表明，应用于八层神经网络时，带有 ANC 的 WM 在 MinAtar 上达到反向传播回报的 100.8%，在五款原始像素 Atari 游戏中达到 97.4%，显着优于普通 WM。我们在三个监督学习任务上进一步评估了带有 ANC 的 WM，表明它达到了深度网络中反向传播性能的 99.4%。这些结果表明，神经元作为代理的总体思想可以扩展，以训练具有适当局部奖励和稳定机制的深度神经网络，同时保持不受后向阶段的影响。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Stephen Chung, Wenyu Du"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41513v1",
+          "title": "JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis",
+          "titleZh": "JETO：异质治疗效果分析的治疗分配和结果联合估计",
+          "link": "https://arxiv.org/abs/2612.41513",
+          "summary": "arXiv:2612.41513v1 Announce Type: new\nAbstract: Heterogeneous treatment effect estimation seeks to characterize how the effect of a treatment varies across individuals with different covariates, despite only one potential outcome being observed for each unit. Classical methods primarily target the conditional average treatment effect, providing a point estimate of treatment benefit. Generative modeling of p(Y | X,W) extends this view to treatment- specific outcome distributions, but leaves the treatment assignment mechanism outside the generative target and does not explicitly capture structure shared between propensity and outcomes. We propose JETO, which learns the joint conditional distribution p(Y,W | X) with conditional Flow Matching, providing a treatment effect estimate, treatment-specific means, propensity scores, and conditional outcome densities from a single model. Across six synthetic and semi-synthetic benchmarks, JETO achieves the lowest mean relative PEHE on four datasets. Controlled experiments show that joint modeling exploits covariate-dependent structure shared by treatment assignment and outcomes, while density experiments demonstrate accurate multimodal outcome recovery and propensity estimation.",
+          "summaryZh": "arXiv:2612.41513v1 公告类型：新\n摘要：异质治疗效果估计旨在描述治疗效果在具有不同协变量的个体之间如何变化，尽管每个单位只观察到一个潜在结果。经典方法主要针对条件平均治疗效果，提供治疗效益的点估计。 p(Y | X,W) 的生成模型将此观点扩展到治疗特定的结果分布，但将治疗分配机制留在生成目标之外，并且没有明确捕获倾向和结果之间共享的结构。我们提出 JETO，它通过条件流匹配学习联合条件分布 p(Y,W | X)，从单个模型提供治疗效果估计、治疗特定手段、倾向评分和条件结果密度。在六个合成和半合成基准中，JETO 在四个数据集上实现了最低的平均相对 PEHE。对照实验表明，联合建模利用了治疗分配和结果共享的协变量依赖结构，而密度实验则证明了准确的多模式结果恢复和倾向估计。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Stanislav R. Kirpichenko, Andrei V. Konstantinov, Lev V. Utkin"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41519v1",
+          "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+          "titleZh": "GSAC：使用异构演示引导软演员评论家",
+          "link": "https://arxiv.org/abs/2612.41519",
+          "summary": "arXiv:2612.41519v1 Announce Type: new\nAbstract: Reinforcement learning (RL) has shown considerable success in a wide range of decision-making problems, yet it often suffers from slow learning and sample inefficiency. Learning from demonstrations can alleviate these limitations by incorporating knowledge from other agents into the learning process. However, most existing approaches assume that demonstrations are collected from agents performing the same task as the learning agent, even when their level of expertise varies. Obtaining such demonstrations can be costly, time-consuming, or even infeasible for complex tasks. In contrast, humans can learn from the experiences of others even when their goals differ. Inspired by this ability, we propose Guided Soft Actor-Critic (GSAC), a reinforcement learning method that leverages heterogeneous demonstrator policies without prior knowledge of their expertise or relevance to the target task. GSAC uses off-policy evaluation to identify a suitable guide policy among the available demonstrators and the learning agent itself. Drawing on the free energy framework, we incorporate a KL-divergence regularization term into the Soft Actor-Critic objective to guide learning while preserving the agent's ability to learn independently. We establish theoretical convergence results in the tabular setting and evaluate GSAC on robotic manipulation tasks. Our experimental results show that GSAC can accelerate learning and improve performance using demonstrators trained on different tasks, while remaining effective in the presence of poor demonstrations.",
+          "summaryZh": "arXiv:2612.41519v1 公告类型：新\n摘要：强化学习（RL）在广泛的决策问题上取得了相当大的成功，但它经常受到学习缓慢和样本效率低下的困扰。从演示中学习可以通过将其他代理的知识纳入学习过程来减轻这些限制。然而，大多数现有方法假设演示是从与学习代理执行相同任务的代理收集的，即使他们的专业水平不同。获得此类演示可能成本高昂、耗时，甚至对于复杂的任务来说是不可行的。相比之下，即使目标不同，人类也可以从他人的经验中学习。受这种能力的启发，我们提出了 Guided Soft Actor-Critic (GSAC)，这是一种强化学习方法，它利用异构演示策略，而无需事先了解其专业知识或与目标任务的相关性。 GSAC 使用离策略评估来在可用的演示者和学习代理本身中确定合适的指导策略。借鉴自由能框架，我们将 KL 散度正则化项纳入 Soft Actor-Critic 目标中，以指导学习，同时保留智能体独立学习的能力。我们在表格设置中建立了理论收敛结果，并评估了机器人操作任务上的 GSAC。我们的实验结果表明，GSAC 可以使用经过不同任务训练的演示者来加速学习并提高性能，同时在演示效果不佳的情况下保持有效。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Banafsheh Karimian"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41525v1",
+          "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+          "titleZh": "回到状态：用于连续控制的显式物理状态世界模型",
+          "link": "https://arxiv.org/abs/2612.41525",
+          "summary": "arXiv:2612.41525v1 Announce Type: new\nAbstract: Temporal difference learning for model predictive control (TD-MPC) and its recent variants achieve strong continuous control performance by learning task-oriented latent dynamics and performing short-horizon planning entirely in latent space. For state-based control, however, this removes the physical semantics from imagined trajectories and makes physical state predictions unavailable for deployment-time objectives. Prior work has attempted to recover explicit state predictions from latent world models, but reconstruction-based approaches can suffer substantial performance degradation on challenging high-dimensional continuous control tasks. In this work, we introduce State TD-MPC (S-TD-MPC), which directly propagates the normalized physical state while augmenting it with learned latent features recomputed at each imagined step, providing explicit physical state predictions while retaining strong representation capacity. We further align value learning with MPC through MPC-based Bellman targets and introduce reanalysis via Bellman target bounds to refresh stale planner targets selectively. Beyond the training objective, we study three capabilities enabled by explicit state predictions: zero-shot transfer across tasks with shared dynamics, deployment-time state constraints, and analytic reward evaluation during training. Experiments on challenging continuous control tasks show that S-TD-MPC matches the performance of state-of-the-art methods in the TD-MPC family, achieving an average return 2.2% higher than the strongest baseline, while enabling these constraint-aware and transferable control capabilities.",
+          "summaryZh": "arXiv:2612.41525v1 公告类型：新\n摘要：模型预测控制的时间差分学习（TD-MPC）及其最新变体通过学习面向任务的潜在动态并完全在潜在空间中执行短期规划，实现了强大的连续控制性能。然而，对于基于状态的控制，这从想象的轨迹中删除了物理语义，并使物理状态预测无法用于部署时目标。先前的工作试图从潜在世界模型中恢复显式状态预测，但基于重建的方法在具有挑战性的高维连续控制任务中可能会遭受显着的性能下降。在这项工作中，我们引入了状态 TD-MPC (S-TD-MPC)，它直接传播归一化的物理状态，同时使用在每个想象的步骤重新计算的学习潜在特征对其进行增强，提供明确的物理状态预测，同时保留强大的表示能力。我们通过基于 MPC 的 Bellman 目标进一步将价值学习与 MPC 结合起来，并通过 Bellman 目标边界引入重新分析，以选择性地刷新过时的规划器目标。除了训练目标之外，我们还研究了由显式状态预测实现的三种功能：具有共享动态的跨任务零样本传输、部署时间状态约束以及训练期间的分析奖励评估。对具有挑战性的连续控制任务的实验表明，S-TD-MPC 与 TD-MPC 系列中最先进的方法的性能相匹配，实现了比最强基线高 2.2% 的平均回报，同时实现了这些约束感知和可转移的控制功能。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Youyuan Long, G\\\"okhan Solak, Heng Zhang, Arash Ajoudani"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41547v1",
+          "title": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
+          "titleZh": "直通式 SGD 收敛到什么？舍入激活和量化权重",
+          "link": "https://arxiv.org/abs/2612.41547",
+          "summary": "arXiv:2612.41547v1 Announce Type: new\nAbstract: Networks with few-bit weights and activations are cheap to run but hard to train, because the derivative of rounding is zero almost everywhere. The standard remedy is the straight-through estimator (STE), a deliberate fiction in which the forward pass rounds and the backward pass ignores the rounding. Although the STE has trained one-bit language models, its steps do not follow the gradient of the loss, and standard theory does not say where training ends. We aim to answer this question for stochastic gradient descent, and the answer depends on whether the error can vanish. If activations and outputs are rounded and the targets lie on the output grid, wide deep networks reach exactly zero training loss from a random start at a geometric rate, whereas for targets off the grid, training with bounded features almost surely never settles at the best rounded prediction. If the weights have few bits and stop changing although the step sizes still allow motion, then the last layer is optimal: for every convex loss, no real-valued last layer within the range of the grid has a lower training loss. Weights that keep changing, however, prove nothing: in two runs of one network every weight changes at every step, yet one run stays at the lowest possible loss and the other at the highest. From a random start the motion is nevertheless cheap in wide deep networks with bounded activations. With full batches and a training time that grows with the width, the average loss exceeds the loss of the best real-valued last layer in the same range on the initial features by at most order $1/K^2$, where $K+1$ is the number of levels of a last-layer weight, up to terms that vanish as the width grows.",
+          "summaryZh": "arXiv:2612.41547v1 公告类型：新\n摘要：具有少量位权重和激活的网络运行起来很便宜，但很难训练，因为舍入的导数几乎在任何地方都为零。标准的补救措施是直通估计器（STE），这是一种故意虚构的方法，其中前向传递进行舍入，而后向传递则忽略舍入。尽管STE训练了一位语言模型，但它的步骤并不遵循损失的梯度，标准理论也没有说明训练在哪里结束。我们的目标是回答随机梯度下降的这个问题，答案取决于误差是否可以消失。如果激活和输出是舍入的，并且目标位于输出网格上，则宽深度网络从随机开始以几何速率精确地达到零训练损失，而对于网格外的目标，使用有界特征进行训练几乎肯定永远不会达到最佳舍入预测。如果权重只有很少的位并且停止变化，尽管步长仍然允许运动，那么最后一层是最佳的：对于每个凸损失，网格范围内没有实值的最后一层具有较低的训练损失。然而，不断变化的权重并不能证明什么：在一个网络的两次运行中，每个权重在每一步都发生变化，但一次运行保持在可能的最低损失，而另一次则保持最高。然而，从随机开始，在具有有限激活的宽深度网络中，运动的成本仍然很低。在全批次和随宽度增长的训练时间的情况下，平均损失超过初始特征上相同范围内最佳实值最后一层的损失最多 $1/K^2$ 量级，其中 $K+1$ 是最后一层权重的级别数，直到随着宽度增加而消失的项。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Arian Eamaz"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41557v1",
+          "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+          "titleZh": "以窄密网络的速度实现宽稀疏网络：用于离策略强化学习的 N:M 激活和权重稀疏性",
+          "link": "https://arxiv.org/abs/2612.41557",
+          "summary": "arXiv:2612.41557v1 Announce Type: new\nAbstract: Off-policy agents accumulate dormant units during training. In TD3 on six MuJoCo tasks, 57% of the units of a dense 1024-unit network and about half of the second-layer units of the standard 256-unit network end training active. With N:M weights from the start, more activations stay positive, a sign of preserved plasticity, but dormant units remain about as common. We remove them instead of reviving them. Batch-shared N:M neuron masks keep the N most active of every M units, and transposable N:M weight masks sparsify the resulting compact block. Measured in wall-clock time on one CPU core, a masked network trains at the cost of a dense network of its live width. With a fixed 4:8 level, a 512-unit network trains half the parameters of dense 256-unit TD3 in 1.1 times its time at equal batch size, with the return of the dense reference (batch 256) on three tasks, higher on one, lower on two. Sparsity grown from a dense start ends with 12-37% of the dense parameters, loses no return significantly on four tasks against dense TD3 at batch 64, and in two configurations runs on average 8 and 17% faster after 1M steps.",
+          "summaryZh": "arXiv:2612.41557v1 公告类型：新\n摘要：离策略智能体在训练期间积累休眠单元。在 TD3 的 6 个 MuJoCo 任务中，密集 1024 单元网络中的 57% 的单元和标准 256 单元网络中大约一半的第二层单元结束了训练活动。从一开始就使用 N:M 权重，更多的激活保持正值，这是保留可塑性的标志，但休眠单位仍然很常见。我们移除它们而不是复活它们。批量共享的 N:M 神经元掩码保持每 M 个单元中最活跃的 N 个，而可转置的 N:M 权重掩码会稀疏所得的紧凑块。以一个 CPU 核心上的挂钟时间来衡量，屏蔽网络的训练代价是其实时宽度的密集网络。在固定的 4:8 水平下，512 单元网络在相同批量大小的情况下，在 1.1 倍的时间内训练密集 256 单元 TD3 的一半参数，并在三个任务上返回密集参考（批量 256），其中一项任务较高，两项任务较低。从密集开始增长的稀疏性以密集参数的 12-37% 结束，在第 64 批的密集 TD3 的四个任务中没有显着损失回报，并且在两种配置中，在 1M 步骤后运行速度平均提高 8% 和 17%。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Isam Vrce (Deggendorf Institute of Technology), Andreas Kassler (Deggendorf Institute of Technology), G\\\"{o}k\\c{c}e Aydos (Technical University of Denmark)"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41559v1",
+          "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
+          "titleZh": "HeadPoseFormer：紧凑型运动令牌变压器，用于 XR 边缘设备上的低延迟头部姿势预测",
+          "link": "https://arxiv.org/abs/2612.41559",
+          "summary": "arXiv:2612.41559v1 Announce Type: new\nAbstract: Extended-reality (XR) headsets must predict head orientation to hide motion-to-photon latency. We present HeadPoseFormer, a compact transformer that predicts orientation 200 ms ahead for unseen users in the 9th Activity and Behavior Computing (ABC) Challenge. The challenge gives up to 400 past quaternions at 100 Hz, and HeadPoseFormer uses only the latest 100 (1 s). We propose motion features comprising head-frame angular velocity and tilt, which do not depend on the user's facing direction (yaw). In the 200-sample variant, these features reduce error by 11.1% compared with raw quaternions. A convolution block then groups the features into 19 tokens of 50 ms each, which a transformer encodes. Rather than predicting future poses directly, the decoder extrapolates the current angular velocity with learned per-step gains and predicts only a residual correction. With 121,892 parameters, HeadPoseFormer reaches $4.52^\\circ$ error at 200 ms on 1,330 BOXRR-23 test users, 19.1% below tuned damped velocity. On the organisers' hidden test data, it scored $4.65^\\circ$ at 1.2 ms per window on a Qualcomm neural processing unit (NPU), ranking second overall and joint first for innovation.",
+          "summaryZh": "arXiv:2612.41559v1 公告类型：新\n摘要：扩展现实 (XR) 耳机必须预测头部方向以隐藏运动到光子的延迟。我们推出了 HeadPoseFormer，这是一款紧凑型变压器，可以在第九届活动和行为计算 (ABC) 挑战赛中为看不见的用户提前 200 毫秒预测方向。该挑战给出了 100 Hz 下多达 400 个过去的四元数，而 HeadPoseFormer 仅使用最新的 100 个（1 秒）。我们提出了包括头架角速度和倾斜的运动特征，这些特征不依赖于用户的面向方向（偏航）。在 200 个样本的变体中，与原始四元数相比，这些特征将误差减少了 11.1%。然后，卷积块将这些特征分组为 19 个标记，每个标记的时长为 50 毫秒，并由转换器对其进行编码。解码器不是直接预测未来的姿势，而是通过学习的每步增益来推断当前角速度，并仅预测残差校正。凭借 121,892 个参数，HeadPoseFormer 在 1,330 名 BOXRR-23 测试用户上在 200 毫秒时达到 $4.52^\\circ$ 误差，比调谐阻尼速度低 19.1%。在组织者的隐藏测试数据上，它在高通神经处理单元 (NPU) 上每窗口 1.2 毫秒的得分为 4.65 美元^\\circ$，整体排名第二，创新排名并列第一。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Chaitanya Peshin, Upendra Yanamandra Seetharaman, Aakash Namboodiri, Devansh Jain"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41589v1",
+          "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+          "titleZh": "法学硕士对代码正确性的内部表示的可靠解读",
+          "link": "https://arxiv.org/abs/2612.41589",
+          "summary": "arXiv:2612.41589v1 Announce Type: new\nAbstract: Large language models (LLMs) encode information about the correctness of code in their hidden states, and this information can be read out along a linear direction. The existing reading method extracts such a direction at every layer and keeps the single layer that performs best on a small set of labeled validation tasks. Because labeled programs are costly, this choice is made from a few dozen tasks, so the selected layer and the resulting reading change with the tasks that happen to be labeled, and the reading gives no indication of this uncertainty. We propose Bayesian Linear Artificial Tomography (BayesLAT), which fits a Bayesian model to the scores of every layer and combines the layers by Bayesian model averaging, yielding a probability distribution over the candidate implementations of a task. We evaluate BayesLAT on HumanEval and BigCodeBench with Qwen2.5-Coder-7B-Instruct and Llama-3.2-3B-Instruct. BayesLAT identifies the correct implementation more often than existing methods in every setting and assigns a higher probability to it. It is also more stable across labeled sets, with the largest advantage when labeled tasks are scarce, and both the evidence-based choice of layers and the averaging over layers contribute to this gain. Ranking tasks by the confidence of BayesLAT leaves fewer errors among the most confident tasks. Accounting for the uncertainty in how the internal representation is read thus makes the correctness signal of an LLM more reliable to read from few labels, which is a prerequisite for using this signal in code assessment tools.",
+          "summaryZh": "arXiv:2612.41589v1 公告类型：新\n摘要：大型语言模型（LLM）在其隐藏状态中编码有关代码正确性的信息，并且该信息可以沿线性方向读出。现有的读取方法在每一层提取这样的方向，并保留在一小部分标记验证任务上表现最好的单层。由于标记程序成本高昂，因此该选择是从几十个任务中做出的，因此所选层和生成的读数会随着碰巧标记的任务而变化，并且读数不会表明这种不确定性。我们提出了贝叶斯线性人工断层扫描（BayesLAT），它将贝叶斯模型拟合到每一层的分数，并通过贝叶斯模型平均来组合各层，从而产生任务的候选实现的概率分布。我们使用 Qwen2.5-Coder-7B-Instruct 和 Llama-3.2-3B-Instruct 在 HumanEval 和 BigCodeBench 上评估 BayesLAT。在每种设置中，BayesLAT 比现有方法更频繁地识别正确的实现，并为其分配更高的概率。它在标记集上也更加稳定，当标记任务稀缺时具有最大的优势，并且基于证据的层选择和层平均都有助于这种增益。根据 BayesLAT 的置信度对任务进行排名，置信度最高的任务中的错误会更少。因此，考虑到如何读取内部表示的不确定性，使得从少数标签中读取 LLM 的正确性信号更加可靠，这是在代码评估工具中使用此信号的先决条件。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Xing Shen, Jing Hu, Yifan Qin, Verena Kantere, Changjian Shui"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41595v1",
+          "title": "The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners",
+          "titleZh": "比例机制中交叉验证的方差：精确定律和关键学习者",
+          "link": "https://arxiv.org/abs/2612.41595",
+          "summary": "arXiv:2612.41595v1 Announce Type: new\nAbstract: The usual standard error of K-fold cross-validation treats the n held-out losses as independent. They are not: losses in different folds are coupled through shared training points. When the effective number of parameters is proportional to n, this can change the variance at leading order. We compute the change. For smooth convex losses and isotropic Gaussian designs the excess variance is a squared sensitivity times an amplification factor, as in a subcritical branching process. For unpenalised absolute and quantile losses with Gaussian data the process is critical: under squared evaluation the excess has a limit as n -> infinity for each fixed K, and these limits grow like K^(1/3). Every learner obeys a sharp bound of order K. For ridge with a fixed penalty the excess variance is 4 R^2 delta (1-delta)^2 / (1-s delta)^3 up to O(n^(-1/2)), uniformly in K, also for non-Gaussian designs; R is the risk, s=(K-2)/(K-1), and delta is an index estimated without labels. For Gaussian data we prove a central limit theorem and asymptotic coverage of a corrected interval. In two pre-registered real-data studies the correction removed most of the variance error, except for squared loss under heavy tails, but both failed their coverage criterion.",
+          "summaryZh": "arXiv:2612.41595v1 公告类型：新\n摘要：K 折交叉验证的通常标准误将 n 个保留的损失视为独立的。它们不是：不同折叠中的损失通过共享训练点耦合在一起。当参数的有效数量与 n 成正比时，这可以改变前导阶的方差。我们计算变化。对于平滑凸损失和各向同性高斯设计，超额方差是灵敏度的平方乘以放大因子，如在亚临界分支过程中一样。对于高斯数据的无惩罚绝对和分位数损失，该过程至关重要：在平方评估下，对于每个固定 K，超出部分的限制为 n -> 无穷大，并且这些限制像 K^(1/3) 一样增长。每个学习器都遵循 K 阶的锐界。对于具有固定惩罚的岭，过量方差为 4 R^2 delta (1-delta)^2 / (1-s delta)^3 最多 O(n^(-1/2))，统一为 K，也适用于非高斯设计； R是风险，s=(K-2)/(K-1)，delta是没有标签估计的指数。对于高斯数据，我们证明了中心极限定理和校正区间的渐近覆盖。在两项预先注册的真实数据研究中，除重尾下的平方损失外，校正消除了大部分方差误差，但均未达到覆盖标准。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Emmanuel Pintelas"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41608v1",
+          "title": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
+          "titleZh": "SFT 应该选择熟悉的吗？通过模型合并的多样性崩溃和恢复",
+          "link": "https://arxiv.org/abs/2612.41608",
+          "summary": "arXiv:2612.41608v1 Announce Type: new\nAbstract: Supervised fine-tuning (SFT) is widely used for downstream adaptation and often serves as initialization for further reinforcement learning (RL). Recently, several methods have improved SFT by upweighting tokens that are already familiar to the current policy. Some approaches such as DFT prioritize high-probability tokens within external data, while some approaches train on self-generated trajectories, which naturally contain tokens that are familiar to the current model. Although these methods have good post-SFT performance, we empirically find that preferring familiar tokens in SFT can substantially reduce policy diversity and lead to worse subsequent RL performance. We further show theoretically that such methods create a self-reinforcing dynamic that progressively contracts the model's effective support, causing the model to become overly concentrated and reduce diversity. To mitigate this effect, we propose a simple recovery approach: merging the fine-tuned model with its pretrained base model before RL. This approach can restore diversity lost during fine-tuning while preserving the gains in post-SFT performance. Across multiple mathematical reasoning and code generation benchmarks, base-model merging consistently outperforms recent SFT variants and standard regularization approaches such as KL-divergence regularization, yielding improvements in both post-SFT accuracy and subsequent RL performance.",
+          "summaryZh": "arXiv:2612.41608v1 公告类型：新\n摘要：监督微调（SFT）广泛用于下游适应，并且通常用作进一步强化学习（RL）的初始化。最近，有几种方法通过增加当前政策已经熟悉的代币权重来改进 SFT。一些方法（例如 DFT）优先考虑外部数据中的高概率标记，而另一些方法则在自我生成的轨迹上进行训练，这些轨迹自然包含当前模型熟悉的标记。尽管这些方法在 SFT 后具有良好的性能，但我们凭经验发现，在 SFT 中偏爱熟悉的 token 会大大降低策略多样性，并导致随后的 RL 性能更差。我们进一步从理论上证明，此类方法会产生一种自我强化的动态，逐渐收缩模型的有效支持，导致模型变得过度集中并减少多样性。为了减轻这种影响，我们提出了一种简单的恢复方法：在强化学习之前将微调模型与其预训练的基本模型合并。这种方法可以恢复微调过程中丢失的多样性，同时保留 SFT 后性能的增益。在多个数学推理和代码生成基准中，基础模型合并的性能始终优于最新的 SFT 变体和标准正则化方法（例如 KL 散度正则化），从而提高了 SFT 后的准确性和后续的 RL 性能。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Nuoya Xiong, Aarti Singh"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41614v1",
+          "title": "Transformation Paths in Residual Networks and Neural Flows",
+          "titleZh": "残差网络和神经流中的转换路径",
+          "link": "https://arxiv.org/abs/2612.41614",
+          "summary": "arXiv:2612.41614v1 Announce Type: new\nAbstract: A residual layer and an Euler step in a neural flow both add a displacement to the current state. An extra step can introduce a new transformation or follow the same dynamics more closely. We study these two uses of depth by asking a single network, called repeatedly, to reproduce the maps from inputs to states at every depth of a residual network. For $L$ layers generated by bounded, compactly supported fields in dimension $d$ that are Lipschitz in time with spatial regularity $s\\in\\{1,2\\}$, the optimal worst-case description length for uniform path error $\\varepsilon$ on sufficiently fine dyadic grids scales as $\\varepsilon^{-\\beta}$ up to logarithmic factors, where $\\beta=\\max\\{d/s,(1+d/s)/2\\}$. Our shared ReLU network advances from the current state and time in $O(\\varepsilon^{-\\beta}\\operatorname{polylog}(L/\\varepsilon))$ scalar operations per call. With one call per linear segment on the grid, the optimal worst-case call count is $\\Theta(\\varepsilon^{-1/2})$. We also give a condition for stable propagation through many residual layers and show how paired states can reveal a simpler rule for a whole sequence.",
+          "summaryZh": "arXiv:2612.41614v1 公告类型：新\n摘要：神经流中的残差层和欧拉步骤都会向当前状态添加位移。额外的步骤可以引入新的转变或更紧密地遵循相同的动态。我们通过要求重复调用的单个网络来重现残差网络每个深度处从输入到状态的映射来研究深度的这两种用途。对于 $L$ 层，由维度 $d$ 中的有界紧支撑场生成，这些场在时间上具有空间规律性 $s\\in\\{1,2\\}$，均匀路径误差 $\\varepsilon$ 的最佳最坏情况描述长度在足够细的二元网格上缩放为 $\\varepsilon^{-\\beta}$ 直至对数因子，其中$\\beta=\\max\\{d/s,(1+d/s)/2\\}$。我们的共享 ReLU 网络在每次调用的 $O(\\varepsilon^{-\\beta}\\operatorname{polylog}(L/\\varepsilon))$ 标量操作中从当前状态和时间前进。对于网格上每个线性段一次调用，最坏情况下的最佳调用计数为 $\\Theta(\\varepsilon^{-1/2})$。我们还给出了通过许多残差层稳定传播的条件，并展示了配对状态如何揭示整个序列的更简单规则。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Bingjun Guo"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41630v1",
+          "title": "Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches",
+          "titleZh": "一个合约可以教一个转换吗？合同条件偏好训练以及评估如何制造转变",
+          "link": "https://arxiv.org/abs/2612.41630",
+          "summary": "arXiv:2612.41630v1 Announce Type: new\nAbstract: A deployer who rewrites a safety contract in the system message expects a contract-conditioned model to change its behavior. We show when preference training can deliver that switch. When each contract has its own parameters, a contract-conditioned preference loss splits into one term per contract. Training on one contract then leaves the switch between two unseen contracts unsupervised: it can move only through parameters the contracts share. On Llama-3.1-8B, two contracts per request open a large switch on the trained contract pair (judge gap +0.51), while one contract at matched steps opens almost none. We then show that our own earlier evaluation itself made most of the switches it reported for one-contract models. Loading each model without the adapters it was trained on and scoring refusal by phrases both inflate the refusal shift, and the errors interact. Our checks find that a prompted instruction-tuned model switches the right way on all five contract pairs it never saw, while the trained switch carries to one to three of them, by seed. Contract switching must be trained as a contrast, and measured on the checkpoint that ships.",
+          "summaryZh": "arXiv:2612.41630v1 公告类型：新\n摘要：在系统消息中重写安全契约的部署者期望契约条件模型改变其行为。我们展示了偏好培训何时可以实现这种转变。当每个合约都有自己的参数时，合约条件偏好损失会分解为每个合约的一个条款。然后，对一个合约进行训练，使两个看不见的合约之间的切换不受监督：它只能通过合约共享的参数进行移动。在 Llama-3.1-8B 上，每个请求有两个合约会在经过训练的合约对上打开一个大开关（判断差距 +0.51），而匹配步骤的一个合约几乎不会打开。然后我们表明，我们自己的早期评估本身就做出了它报告的单合约模型的大部分转换。在没有训练适配器的情况下加载每个模型并通过短语对拒绝进行评分都会夸大拒绝转变，并且错误会相互作用。我们的检查发现，经过提示的指令调整模型会在它从未见过的所有五个合约对上以正确的方式进行切换，而经过训练的切换则通过种子对其中的一到三个进行切换。合约切换必须作为对比进行训练，并在发布的检查点上进行测量。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Kapil Wanaskar, Gaytri Jena, Vinija Jain, Aman Chadha, Amitava Das"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41639v1",
+          "title": "Tarot: Optimizing RL Post-Training with Predictive Filter and Group-Utility-Aware Scheduler",
+          "titleZh": "Tarot：使用预测过滤器和群组实用程序感知调度程序优化 RL 训练后",
+          "link": "https://arxiv.org/abs/2612.41639",
+          "summary": "arXiv:2612.41639v1 Announce Type: new\nAbstract: Large Language Models (LLMs) are post-trained with Reinforcement Learning (RL) to improve their performance on specific tasks. In group-based RL methods, rollout generates multiple trajectories per prompt, forming a group; during training, the model learns from differences in the rewards among trajectories in the same group. Prior systems reduce the time to complete a trajectory or a group, but groups where all trajectories succeed or all fail teach the model nothing. Post-training systems discard such groups after rollout, yet generating them costs as much as generating any other group.\n We present Tarot, a set of plugins to the rollout system that reduce wasted rollout work and improve post-training goodput. Tarot uses the initial trajectories of a group to predict whether the group is useful to the trainer and discards groups that are unlikely to be useful. The predictor is based on simple decision trees that are learned during rollout, so it adapts to both the current model and the dataset. Furthermore, Tarot prioritizes groups based on their arrival order and predicted usefulness, and schedules each trajectory with its group's priority. On up to 16 NVIDIA H100 GPUs, Tarot improves the end-to-end post-training time for the same training steps by 1.21x on average across four workloads compared to the state-of-the-art, while preserving accuracy. For Qwen3-8B on 8 H100 GPUs with the Terminal-Bench dataset, Tarot reaches the same accuracy level 1.52x faster, reducing the time to reach it from 29.6 hours to 19.5 hours.",
+          "summaryZh": "arXiv:2612.41639v1 公告类型：新\n摘要：大型语言模型（LLM）通过强化学习（RL）进行后训练，以提高其在特定任务上的表现。在基于组的 RL 方法中，rollout 会根据提示生成多个轨迹，形成一个组；在训练过程中，模型从同一组轨迹之间的奖励差异中学习。先前的系统减少了完成一条轨迹或一组的时间，但所有轨迹都成功或全部失败的组对模型没有任何指导。训练后系统在推出后会丢弃此类组，但生成它们的成本与生成任何其他组一样多。\n 我们推出了 Tarot，这是 rollout 系统的一组插件，可以减少浪费的 rollout 工作并提高训练后的有效产出。 Tarot 使用一组的初始轨迹来预测该组对训练者是否有用，并丢弃不太可能有用的组。预测器基于在推出期间学习的简单决策树，因此它适应当前模型和数据集。此外，塔罗牌根据组的到达顺序和预测的有用性对组进行优先级排序，并根据组的优先级安排每个轨迹。在多达 16 个 NVIDIA H100 GPU 上，与最先进的技术相比，Tarot 在四个工作负载中将相同训练步骤的端到端训练后时间平均缩短了 1.21 倍，同时保持了准确性。对于使用 Terminal-Bench 数据集的 8 H100 GPU 上的 Qwen3-8B，Tarot 达到相同准确度水平的速度提高了 1.52 倍，将达到该水平的时间从 29.6 小时减少到 19.5 小时。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Gangmuk Lim, Aneesh Durg, Brighten Godfrey, Christopher J. Rossbach, Aashaka Shah, Roshan Dathathri"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41648v1",
+          "title": "The Convex Hull of Scalar Softmax Attention",
+          "titleZh": "标量 Softmax Attention 的凸包",
+          "link": "https://arxiv.org/abs/2612.41648",
+          "summary": "arXiv:2612.41648v1 Announce Type: new\nAbstract: Which attention tables can be represented by mixtures of scalar softmax heads? We answer this for a fixed input, assuming full visibility, no score bias, and convex mixture weights shared across rows. The closed convex hull is a rational polytope generated by tables whose rows are uniform on all keys or on sets from two inclusion chains whose unions are disjoint. Finite-parameter mixtures fill exactly its relative interior. This finite description can fail once the heads are constrained. For two or more queries, fixing the key order makes the hull nonsemialgebraic from eight keys onward, and tying queries to keys does so from four tokens onward. We also determine when a sublinear number of heads suffices. At any fixed mean row total variation tolerance in $(0,1)$, the worst-case number of heads needed to approximate a table in the unrestricted hull is $o(m)$ if and only if $n=o(\\log^2 m)$, where $n$ and $m$ are the numbers of queries and keys. The same geometry gives lower bounds on the output error of a proposed replacement. On 72 text windows in one BERT Mini layer with fixed projected values, replacing one head by any scalar mixture costs over 22% mean relative output error, even if the other heads reroute. For another head, the mean errors are 14.69% with four fitted scalar components and 13.13% with a single fitted width-four head. Neither design dominates in general. We construct two eight-token targets with the same fixed projected values such that each design realizes one exactly and must incur over 20% relative output error on the other.",
+          "summaryZh": "arXiv:2612.41648v1 公告类型：新\n摘要：哪些注意力表可以用标量 softmax 头的混合来表示？我们针对固定输入回答这个问题，假设完全可见性，没有分数偏差，并且凸混合权重跨行共享。封闭凸包是由表生成的有理多面体，该表的行在所有键上或在来自两个并集不相交的包含链的集合上是一致的。有限参数混合物恰好填充其相对内部。一旦头部受到约束，这种有限的描述就会失败。对于两个或多个查询，固定键顺序会使外壳从八个键开始成为非半代数，而将查询与键联系起来则从四个标记开始成为非半代数。我们还确定何时次线性数量的磁头就足够了。在 $(0,1)$ 中的任何固定平均行总变异容差下，当且仅当 $n=o(\\log^2 m)$ 时，在无限制外壳中近似表所需的最坏情况头数为 $o(m)$，其中 $n$ 和 $m$ 是查询和键的数量。相同的几何形状给出了所建议的替代品的输出误差的下限。在具有固定投影值的 BERT Mini 层中的 72 个文本窗口上，用任何标量混合物替换一个头的平均相对输出误差将超过 22%，即使其他头重新路由也是如此。对于另一个头，四个拟合标量分量的平均误差为 14.69%，单个拟合宽度四头的平均误差为 13.13%。总的来说，这两种设计都不占主导地位。我们构建了两个具有相同固定投影值的八代币目标，以便每个设计都能准确实现一个目标，而另一个设计必须产生超过 20% 的相对输出误差。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Elena Raikova"
+        },
+        {
+          "id": "oai:arXiv.org:2612.41663v1",
+          "title": "Robust Bayesian-Informed Predict-Update Neural Filtering for Nonlinear Systems under Imperfect Dynamics",
+          "titleZh": "不完美动力学下非线性系统的鲁棒贝叶斯预测更新神经过滤",
+          "link": "https://arxiv.org/abs/2612.41663",
+          "summary": "arXiv:2612.41663v1 Announce Type: new\nAbstract: State estimation for real-world nonlinear systems is challenging when the system dynamics are imperfectly modeled and only limited reference trajectories are available. To address these challenges, we propose a robust prediction-update neural filtering framework (PUNF) grounded in Bayesian estimation theory. By explicitly decomposing the filtering process into prior prediction and posterior update, PUNF assigns each network a clear probabilistic role, thereby improving the interpretability of the filtering architecture. From a maximum a posteriori estimation perspective, we derive a hybrid loss that combines observation-likelihood and Chapman-Kolmogorov consistency terms with optional reference trajectory supervision. For imperfect dynamics, a dynamics-correction network is introduced to compensate for discrepancies between the mechanistic model and the underlying dynamics. Experiments on three representative nonlinear systems show that PUNF achieves competitive or superior estimation accuracy and generally exhibits more stable performance than the classical and learning-based baselines. Notably, PUNF remains robust to limited reference data and moderate misspecification of the process- and observation-noise covariances, as confirmed by additional ablation and sensitivity studies. These results demonstrate that PUNF provides an interpretable and robust framework for nonlinear filtering under imperfect dynamics.",
+          "summaryZh": "arXiv:2612.41663v1 公告类型：新\n摘要：当系统动力学建模不完善并且只有有限的参考轨迹可用时，现实非线性系统的状态估计具有挑战性。为了应对这些挑战，我们提出了一种基于贝叶斯估计理论的鲁棒预测更新神经过滤框架（PUNF）。通过将过滤过程显式分解为先验预测和后验更新，PUNF 为每个网络分配了明确的概率角色，从而提高了过滤架构的可解释性。从最大后验估计的角度来看，我们得出了一种混合损失，它将观察似然和 Chapman-Kolmogorov 一致性项与可选的参考轨迹监督相结合。对于不完美的动力学，引入动力学校正网络来补偿机械模型和基础动力学之间的差异。对三个代表性非线性系统的实验表明，PUNF 实现了有竞争力或优越的估计精度，并且通常比经典和基于学习的基线表现出更稳定的性能。值得注意的是，正如额外的消融和敏感性研究所证实的那样，PUNF 对于有限的参考数据以及过程和观察噪声协方差的中度错误指定仍然具有鲁棒性。这些结果表明，PUNF 为不完美动态下的非线性滤波提供了一个可解释且稳健的框架。",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "comments": null,
+          "author": "Ji Shi, Songlin Zhou, Xiaopei Jiao, Mingyuan Ma, Di Huang, Stephen S. -T. Yau"
+        }
+      ]
+    }
+  ]
+}
